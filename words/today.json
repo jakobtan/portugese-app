@@ -1,186 +1,186 @@
 {
-  "date": "2026-11-29",
+  "date": "2026-11-30",
   "sets": [
     {
-      "theme": "Vardagliga fraser",
+      "theme": "mat och dryck",
       "words": [
         {
-          "pt": "com licença",
-          "sv": "ursäkta mig",
-          "type": "fras",
-          "example_pt": "Com licença, pode ajudar-me?",
-          "example_sv": "Ursäkta mig, kan du hjälpa mig?"
+          "pt": "alho",
+          "sv": "vitlök",
+          "type": "substantiv",
+          "example_pt": "Eu uso muito alho na cozinha.",
+          "example_sv": "Jag använder mycket vitlök i köket."
         },
         {
-          "pt": "de nada",
-          "sv": "ingen orsak / varsågod",
-          "type": "fras",
-          "example_pt": "Obrigado! — De nada!",
-          "example_sv": "Tack! — Ingen orsak!"
+          "pt": "manteiga",
+          "sv": "smör",
+          "type": "substantiv",
+          "example_pt": "Coloca manteiga no pão.",
+          "example_sv": "Lägg smör på brödet."
         },
         {
-          "pt": "até logo",
-          "sv": "vi ses snart / hej då",
-          "type": "fras",
-          "example_pt": "Tenho de ir. Até logo!",
-          "example_sv": "Jag måste gå. Vi ses snart!"
+          "pt": "ananás",
+          "sv": "ananas",
+          "type": "substantiv",
+          "example_pt": "O ananás é uma fruta tropical.",
+          "example_sv": "Ananas är en tropisk frukt."
         },
         {
-          "pt": "com certeza",
-          "sv": "absolut / självklart",
-          "type": "fras",
-          "example_pt": "Podes vir amanhã? Com certeza!",
-          "example_sv": "Kan du komma imorgon? Absolut!"
+          "pt": "camarão",
+          "sv": "räka",
+          "type": "substantiv",
+          "example_pt": "Pedi camarão grelhado no restaurante.",
+          "example_sv": "Jag beställde grillad räka på restaurangen."
         },
         {
-          "pt": "tudo bem",
-          "sv": "allt bra / hur är läget",
-          "type": "fras",
-          "example_pt": "Olá, tudo bem contigo?",
-          "example_sv": "Hej, hur är läget med dig?"
+          "pt": "azeite",
+          "sv": "olivolja",
+          "type": "substantiv",
+          "example_pt": "O azeite é muito usado na culinária portuguesa.",
+          "example_sv": "Olivolja används mycket i det portugisiska köket."
         },
         {
-          "pt": "que pena",
-          "sv": "vad synd",
-          "type": "fras",
-          "example_pt": "Não posso ir à festa. Que pena!",
-          "example_sv": "Jag kan inte gå på festen. Vad synd!"
+          "pt": "mel",
+          "sv": "honung",
+          "type": "substantiv",
+          "example_pt": "Coloco mel no iogurte de manhã.",
+          "example_sv": "Jag lägger honung i yoghurten på morgonen."
         },
         {
-          "pt": "por favor",
-          "sv": "snälla / tack",
-          "type": "fras",
-          "example_pt": "Pode repetir, por favor?",
-          "example_sv": "Kan du upprepa, snälla?"
+          "pt": "cebola",
+          "sv": "lök",
+          "type": "substantiv",
+          "example_pt": "A cebola faz chorar os olhos.",
+          "example_sv": "Löken får ögonen att rinna."
         },
         {
-          "pt": "não faz mal",
-          "sv": "det gör ingenting / ingen fara",
-          "type": "fras",
-          "example_pt": "Esqueci-me do livro. — Não faz mal.",
-          "example_sv": "Jag glömde boken. — Det gör ingenting."
+          "pt": "iogurte",
+          "sv": "yoghurt",
+          "type": "substantiv",
+          "example_pt": "Comprei iogurte de morango no supermercado.",
+          "example_sv": "Jag köpte jordgubbsyoghurt i snabbköpet."
         }
       ]
     },
     {
-      "theme": "Tid och datum",
+      "theme": "resor och transport",
       "words": [
         {
-          "pt": "anteontem",
-          "sv": "i förrgår",
+          "pt": "autocarro",
+          "sv": "buss",
           "type": "substantiv",
-          "example_pt": "Anteontem fui ao cinema com a minha família.",
-          "example_sv": "I förrgår gick jag på bio med min familj."
+          "example_pt": "O autocarro chega às oito horas.",
+          "example_sv": "Bussen kommer klockan åtta."
         },
         {
-          "pt": "amanhã cedo",
-          "sv": "tidigt imorgon",
-          "type": "fras",
-          "example_pt": "Precisamos de sair amanhã cedo.",
-          "example_sv": "Vi måste ge oss av tidigt imorgon."
-        },
-        {
-          "pt": "trimestral",
-          "sv": "kvartalsvis",
-          "type": "adjektiv",
-          "example_pt": "O relatório trimestral está pronto.",
-          "example_sv": "Den kvartalsvisa rapporten är klar."
-        },
-        {
-          "pt": "pôr do sol",
-          "sv": "solnedgång",
+          "pt": "bilhete",
+          "sv": "biljett",
           "type": "substantiv",
-          "example_pt": "Vimos o pôr do sol na praia.",
-          "example_sv": "Vi såg solnedgången på stranden."
+          "example_pt": "Comprei um bilhete de ida e volta.",
+          "example_sv": "Jag köpte en tur- och returbiljett."
         },
         {
-          "pt": "a tempo",
-          "sv": "i tid",
-          "type": "fras",
-          "example_pt": "Chegámos a tempo para o comboio.",
-          "example_sv": "Vi kom i tid till tåget."
+          "pt": "comboio",
+          "sv": "tåg",
+          "type": "substantiv",
+          "example_pt": "O comboio parte da estação central.",
+          "example_sv": "Tåget avgår från centralstationen."
         },
         {
-          "pt": "mensal",
-          "sv": "månatlig",
-          "type": "adjektiv",
-          "example_pt": "O pagamento mensal é feito no primeiro dia.",
-          "example_sv": "Den månatliga betalningen görs den första dagen."
+          "pt": "aluguer de carro",
+          "sv": "biluthyrning",
+          "type": "substantiv",
+          "example_pt": "Fizemos o aluguer de carro no aeroporto.",
+          "example_sv": "Vi hyrde bil på flygplatsen."
         },
         {
-          "pt": "de repente",
-          "sv": "plötsligt",
-          "type": "fras",
-          "example_pt": "De repente, começou a chover muito.",
-          "example_sv": "Plötsligt började det regna mycket."
+          "pt": "mala",
+          "sv": "resväska",
+          "type": "substantiv",
+          "example_pt": "A minha mala pesa vinte quilos.",
+          "example_sv": "Min resväska väger tjugo kilo."
         },
         {
-          "pt": "ao anoitecer",
-          "sv": "vid skymningen",
-          "type": "fras",
-          "example_pt": "Voltámos para casa ao anoitecer.",
-          "example_sv": "Vi kom hem vid skymningen."
+          "pt": "mapa",
+          "sv": "karta",
+          "type": "substantiv",
+          "example_pt": "Precisamos de um mapa da cidade.",
+          "example_sv": "Vi behöver en karta över staden."
+        },
+        {
+          "pt": "viagem",
+          "sv": "resa",
+          "type": "substantiv",
+          "example_pt": "A viagem durou três horas.",
+          "example_sv": "Resan varade i tre timmar."
+        },
+        {
+          "pt": "hotel",
+          "sv": "hotell",
+          "type": "substantiv",
+          "example_pt": "Reservei um quarto num hotel no centro.",
+          "example_sv": "Jag bokade ett rum på ett hotell i centrum."
         }
       ]
     },
     {
-      "theme": "Stad och platser",
+      "theme": "familj och relationer",
       "words": [
         {
-          "pt": "mercado",
-          "sv": "marknad / torg",
+          "pt": "sogra",
+          "sv": "svärmor",
           "type": "substantiv",
-          "example_pt": "Comprei fruta fresca no mercado.",
-          "example_sv": "Jag köpte färsk frukt på marknaden."
+          "example_pt": "A minha sogra cozinha muito bem.",
+          "example_sv": "Min svärmor lagar mat väldigt bra."
         },
         {
-          "pt": "museu",
-          "sv": "museum",
+          "pt": "cunhado",
+          "sv": "svåger",
           "type": "substantiv",
-          "example_pt": "O museu está fechado às segundas-feiras.",
-          "example_sv": "Museet är stängt på måndagar."
+          "example_pt": "O meu cunhado mora em Lisboa.",
+          "example_sv": "Min svåger bor i Lissabon."
         },
         {
-          "pt": "parque de estacionamento",
-          "sv": "parkeringsplats",
+          "pt": "bisavó",
+          "sv": "gammelmormor/gammelfarmor",
           "type": "substantiv",
-          "example_pt": "Não encontrei lugar no parque de estacionamento.",
-          "example_sv": "Jag hittade ingen plats på parkeringsplatsen."
+          "example_pt": "A minha bisavó tem noventa anos.",
+          "example_sv": "Min gammelmormor är nittio år gammal."
         },
         {
-          "pt": "semáforo",
-          "sv": "trafikljus",
+          "pt": "namorado",
+          "sv": "pojkvän",
           "type": "substantiv",
-          "example_pt": "Para no semáforo vermelho, por favor.",
-          "example_sv": "Stanna vid det röda trafikljuset, tack."
+          "example_pt": "O namorado dela é muito simpático.",
+          "example_sv": "Hennes pojkvän är mycket trevlig."
         },
         {
-          "pt": "bairro",
-          "sv": "stadsdel / kvarter",
-          "type": "substantiv",
-          "example_pt": "Moro num bairro muito tranquilo.",
-          "example_sv": "Jag bor i ett väldigt lugnt kvarter."
+          "pt": "adotar",
+          "sv": "adoptera",
+          "type": "verb",
+          "example_pt": "Eles decidiram adotar uma criança.",
+          "example_sv": "De bestämde sig för att adoptera ett barn."
         },
         {
-          "pt": "passagem subterrânea",
-          "sv": "tunnel / gångtunnel",
+          "pt": "viúvo",
+          "sv": "änkling",
           "type": "substantiv",
-          "example_pt": "Atravessa a rua pela passagem subterrânea.",
-          "example_sv": "Kors gatan genom gångtunneln."
+          "example_pt": "O meu tio ficou viúvo há dois anos.",
+          "example_sv": "Min farbror blev änkling för två år sedan."
         },
         {
-          "pt": "porto",
-          "sv": "hamn",
-          "type": "substantiv",
-          "example_pt": "Os barcos chegam ao porto de manhã.",
-          "example_sv": "Båtarna anländer till hamnen på morgonen."
+          "pt": "casar",
+          "sv": "gifta sig",
+          "type": "verb",
+          "example_pt": "Eles vão casar no próximo verão.",
+          "example_sv": "De ska gifta sig nästa sommar."
         },
         {
-          "pt": "edifício",
-          "sv": "byggnad",
+          "pt": "sobrinho",
+          "sv": "nevö",
           "type": "substantiv",
-          "example_pt": "Aquele edifício tem vinte andares.",
-          "example_sv": "Den där byggnaden har tjugo våningar."
+          "example_pt": "O meu sobrinho tem cinco anos.",
+          "example_sv": "Min nevö är fem år gammal."
         }
       ]
     }

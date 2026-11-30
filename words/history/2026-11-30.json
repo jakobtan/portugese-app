@@ -1,0 +1,188 @@
+{
+  "date": "2026-11-30",
+  "sets": [
+    {
+      "theme": "mat och dryck",
+      "words": [
+        {
+          "pt": "alho",
+          "sv": "vitlök",
+          "type": "substantiv",
+          "example_pt": "Eu uso muito alho na cozinha.",
+          "example_sv": "Jag använder mycket vitlök i köket."
+        },
+        {
+          "pt": "manteiga",
+          "sv": "smör",
+          "type": "substantiv",
+          "example_pt": "Coloca manteiga no pão.",
+          "example_sv": "Lägg smör på brödet."
+        },
+        {
+          "pt": "ananás",
+          "sv": "ananas",
+          "type": "substantiv",
+          "example_pt": "O ananás é uma fruta tropical.",
+          "example_sv": "Ananas är en tropisk frukt."
+        },
+        {
+          "pt": "camarão",
+          "sv": "räka",
+          "type": "substantiv",
+          "example_pt": "Pedi camarão grelhado no restaurante.",
+          "example_sv": "Jag beställde grillad räka på restaurangen."
+        },
+        {
+          "pt": "azeite",
+          "sv": "olivolja",
+          "type": "substantiv",
+          "example_pt": "O azeite é muito usado na culinária portuguesa.",
+          "example_sv": "Olivolja används mycket i det portugisiska köket."
+        },
+        {
+          "pt": "mel",
+          "sv": "honung",
+          "type": "substantiv",
+          "example_pt": "Coloco mel no iogurte de manhã.",
+          "example_sv": "Jag lägger honung i yoghurten på morgonen."
+        },
+        {
+          "pt": "cebola",
+          "sv": "lök",
+          "type": "substantiv",
+          "example_pt": "A cebola faz chorar os olhos.",
+          "example_sv": "Löken får ögonen att rinna."
+        },
+        {
+          "pt": "iogurte",
+          "sv": "yoghurt",
+          "type": "substantiv",
+          "example_pt": "Comprei iogurte de morango no supermercado.",
+          "example_sv": "Jag köpte jordgubbsyoghurt i snabbköpet."
+        }
+      ]
+    },
+    {
+      "theme": "resor och transport",
+      "words": [
+        {
+          "pt": "autocarro",
+          "sv": "buss",
+          "type": "substantiv",
+          "example_pt": "O autocarro chega às oito horas.",
+          "example_sv": "Bussen kommer klockan åtta."
+        },
+        {
+          "pt": "bilhete",
+          "sv": "biljett",
+          "type": "substantiv",
+          "example_pt": "Comprei um bilhete de ida e volta.",
+          "example_sv": "Jag köpte en tur- och returbiljett."
+        },
+        {
+          "pt": "comboio",
+          "sv": "tåg",
+          "type": "substantiv",
+          "example_pt": "O comboio parte da estação central.",
+          "example_sv": "Tåget avgår från centralstationen."
+        },
+        {
+          "pt": "aluguer de carro",
+          "sv": "biluthyrning",
+          "type": "substantiv",
+          "example_pt": "Fizemos o aluguer de carro no aeroporto.",
+          "example_sv": "Vi hyrde bil på flygplatsen."
+        },
+        {
+          "pt": "mala",
+          "sv": "resväska",
+          "type": "substantiv",
+          "example_pt": "A minha mala pesa vinte quilos.",
+          "example_sv": "Min resväska väger tjugo kilo."
+        },
+        {
+          "pt": "mapa",
+          "sv": "karta",
+          "type": "substantiv",
+          "example_pt": "Precisamos de um mapa da cidade.",
+          "example_sv": "Vi behöver en karta över staden."
+        },
+        {
+          "pt": "viagem",
+          "sv": "resa",
+          "type": "substantiv",
+          "example_pt": "A viagem durou três horas.",
+          "example_sv": "Resan varade i tre timmar."
+        },
+        {
+          "pt": "hotel",
+          "sv": "hotell",
+          "type": "substantiv",
+          "example_pt": "Reservei um quarto num hotel no centro.",
+          "example_sv": "Jag bokade ett rum på ett hotell i centrum."
+        }
+      ]
+    },
+    {
+      "theme": "familj och relationer",
+      "words": [
+        {
+          "pt": "sogra",
+          "sv": "svärmor",
+          "type": "substantiv",
+          "example_pt": "A minha sogra cozinha muito bem.",
+          "example_sv": "Min svärmor lagar mat väldigt bra."
+        },
+        {
+          "pt": "cunhado",
+          "sv": "svåger",
+          "type": "substantiv",
+          "example_pt": "O meu cunhado mora em Lisboa.",
+          "example_sv": "Min svåger bor i Lissabon."
+        },
+        {
+          "pt": "bisavó",
+          "sv": "gammelmormor/gammelfarmor",
+          "type": "substantiv",
+          "example_pt": "A minha bisavó tem noventa anos.",
+          "example_sv": "Min gammelmormor är nittio år gammal."
+        },
+        {
+          "pt": "namorado",
+          "sv": "pojkvän",
+          "type": "substantiv",
+          "example_pt": "O namorado dela é muito simpático.",
+          "example_sv": "Hennes pojkvän är mycket trevlig."
+        },
+        {
+          "pt": "adotar",
+          "sv": "adoptera",
+          "type": "verb",
+          "example_pt": "Eles decidiram adotar uma criança.",
+          "example_sv": "De bestämde sig för att adoptera ett barn."
+        },
+        {
+          "pt": "viúvo",
+          "sv": "änkling",
+          "type": "substantiv",
+          "example_pt": "O meu tio ficou viúvo há dois anos.",
+          "example_sv": "Min farbror blev änkling för två år sedan."
+        },
+        {
+          "pt": "casar",
+          "sv": "gifta sig",
+          "type": "verb",
+          "example_pt": "Eles vão casar no próximo verão.",
+          "example_sv": "De ska gifta sig nästa sommar."
+        },
+        {
+          "pt": "sobrinho",
+          "sv": "nevö",
+          "type": "substantiv",
+          "example_pt": "O meu sobrinho tem cinco anos.",
+          "example_sv": "Min nevö är fem år gammal."
+        }
+      ]
+    }
+  ]
+}
