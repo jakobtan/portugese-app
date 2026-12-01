@@ -1,0 +1,188 @@
+{
+  "date": "2026-12-01",
+  "sets": [
+    {
+      "theme": "känslor och adjektiv",
+      "words": [
+        {
+          "pt": "melancólico",
+          "sv": "melankolisk",
+          "type": "adjektiv",
+          "example_pt": "Ele ficou melancólico depois da festa.",
+          "example_sv": "Han blev melankolisk efter festen."
+        },
+        {
+          "pt": "curioso",
+          "sv": "nyfiken",
+          "type": "adjektiv",
+          "example_pt": "A criança é muito curiosa.",
+          "example_sv": "Barnet är mycket nyfiket."
+        },
+        {
+          "pt": "grato",
+          "sv": "tacksam",
+          "type": "adjektiv",
+          "example_pt": "Estou grato pela tua ajuda.",
+          "example_sv": "Jag är tacksam för din hjälp."
+        },
+        {
+          "pt": "nervoso",
+          "sv": "nervös",
+          "type": "adjektiv",
+          "example_pt": "Ela estava nervosa antes do exame.",
+          "example_sv": "Hon var nervös inför provet."
+        },
+        {
+          "pt": "corajoso",
+          "sv": "modig",
+          "type": "adjektiv",
+          "example_pt": "O bombeiro foi muito corajoso.",
+          "example_sv": "Brandmannen var mycket modig."
+        },
+        {
+          "pt": "ciumento",
+          "sv": "svartsjuk",
+          "type": "adjektiv",
+          "example_pt": "Ele ficou ciumento quando ela falou com outro.",
+          "example_sv": "Han blev svartsjuk när hon pratade med någon annan."
+        },
+        {
+          "pt": "tranquilo",
+          "sv": "lugn",
+          "type": "adjektiv",
+          "example_pt": "O lago estava tranquilo ao amanhecer.",
+          "example_sv": "Sjön var lugn vid gryningen."
+        },
+        {
+          "pt": "desiludido",
+          "sv": "besviken",
+          "type": "adjektiv",
+          "example_pt": "Fiquei desiludido com o resultado.",
+          "example_sv": "Jag blev besviken på resultatet."
+        }
+      ]
+    },
+    {
+      "theme": "mat och dryck",
+      "words": [
+        {
+          "pt": "espinafre",
+          "sv": "spenat",
+          "type": "substantiv",
+          "example_pt": "A salada tem espinafre fresco.",
+          "example_sv": "Salladen innehåller färsk spenat."
+        },
+        {
+          "pt": "ameixa",
+          "sv": "plommon",
+          "type": "substantiv",
+          "example_pt": "As ameixas estão maduras no verão.",
+          "example_sv": "Plommonen är mogna på sommaren."
+        },
+        {
+          "pt": "bacalhau",
+          "sv": "torsk",
+          "type": "substantiv",
+          "example_pt": "O bacalhau é muito popular em Portugal.",
+          "example_sv": "Torsk är mycket populärt i Portugal."
+        },
+        {
+          "pt": "tâmara",
+          "sv": "dadel",
+          "type": "substantiv",
+          "example_pt": "Ela comeu tâmaras com chá.",
+          "example_sv": "Hon åt dadlar med te."
+        },
+        {
+          "pt": "alho-francês",
+          "sv": "purjolök",
+          "type": "substantiv",
+          "example_pt": "Adicionei alho-francês à sopa.",
+          "example_sv": "Jag tillsatte purjolök i soppan."
+        },
+        {
+          "pt": "framboesa",
+          "sv": "hallon",
+          "type": "substantiv",
+          "example_pt": "As framboesas são vermelhas e doces.",
+          "example_sv": "Hallonen är röda och söta."
+        },
+        {
+          "pt": "centeio",
+          "sv": "råg",
+          "type": "substantiv",
+          "example_pt": "O pão de centeio é mais escuro.",
+          "example_sv": "Rågbrödet är mörkare."
+        },
+        {
+          "pt": "cerveja artesanal",
+          "sv": "hantverksöl",
+          "type": "substantiv",
+          "example_pt": "Ele pediu uma cerveja artesanal no bar.",
+          "example_sv": "Han beställde ett hantverksöl på baren."
+        }
+      ]
+    },
+    {
+      "theme": "stad och platser",
+      "words": [
+        {
+          "pt": "tribunal",
+          "sv": "domstol",
+          "type": "substantiv",
+          "example_pt": "O julgamento acontece no tribunal amanhã.",
+          "example_sv": "Rättegången sker i domstolen imorgon."
+        },
+        {
+          "pt": "palácio",
+          "sv": "palats",
+          "type": "substantiv",
+          "example_pt": "O palácio fica no centro da cidade.",
+          "example_sv": "Palatset ligger i stadens centrum."
+        },
+        {
+          "pt": "catedral",
+          "sv": "katedral",
+          "type": "substantiv",
+          "example_pt": "A catedral foi construída no século XII.",
+          "example_sv": "Katedralen byggdes på 1100-talet."
+        },
+        {
+          "pt": "porto fluvial",
+          "sv": "flodhavn",
+          "type": "substantiv",
+          "example_pt": "Os barcos partem do porto fluvial.",
+          "example_sv": "Båtarna avgår från flodhamnen."
+        },
+        {
+          "pt": "liceu",
+          "sv": "gymnasium",
+          "type": "substantiv",
+          "example_pt": "Ela estuda no liceu da cidade.",
+          "example_sv": "Hon studerar på stadens gymnasium."
+        },
+        {
+          "pt": "aterro sanitário",
+          "sv": "soptipp",
+          "type": "substantiv",
+          "example_pt": "O aterro sanitário fica fora da cidade.",
+          "example_sv": "Soptippen ligger utanför staden."
+        },
+        {
+          "pt": "monumento",
+          "sv": "monument",
+          "type": "substantiv",
+          "example_pt": "Visitámos o monumento histórico.",
+          "example_sv": "Vi besökte det historiska monumentet."
+        },
+        {
+          "pt": "galeria de arte",
+          "sv": "konstgalleri",
+          "type": "substantiv",
+          "example_pt": "A galeria de arte está aberta ao fim de semana.",
+          "example_sv": "Konstgalleriet är öppet i helgen."
+        }
+      ]
+    }
+  ]
+}
