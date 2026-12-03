@@ -1,0 +1,188 @@
+{
+  "date": "2026-12-03",
+  "sets": [
+    {
+      "theme": "känslor och adjektiv",
+      "words": [
+        {
+          "pt": "envergonhado",
+          "sv": "skamsen",
+          "type": "adjektiv",
+          "example_pt": "Ele ficou envergonhado quando errou a resposta.",
+          "example_sv": "Han blev skamsen när han svarade fel."
+        },
+        {
+          "pt": "orgulhoso",
+          "sv": "stolt",
+          "type": "adjektiv",
+          "example_pt": "A mãe está orgulhosa do filho.",
+          "example_sv": "Mamman är stolt över sin son."
+        },
+        {
+          "pt": "aliviado",
+          "sv": "lättad",
+          "type": "adjektiv",
+          "example_pt": "Fiquei aliviado quando soube a boa notícia.",
+          "example_sv": "Jag kände mig lättad när jag fick höra den goda nyheten."
+        },
+        {
+          "pt": "entediado",
+          "sv": "uttråkad",
+          "type": "adjektiv",
+          "example_pt": "Os alunos estavam entediados durante a aula.",
+          "example_sv": "Eleverna var uttråkade under lektionen."
+        },
+        {
+          "pt": "confuso",
+          "sv": "förvirrad",
+          "type": "adjektiv",
+          "example_pt": "Fiquei confuso com as instruções.",
+          "example_sv": "Jag blev förvirrad av instruktionerna."
+        },
+        {
+          "pt": "esperançoso",
+          "sv": "hoppfull",
+          "type": "adjektiv",
+          "example_pt": "Ela está esperançosa quanto ao futuro.",
+          "example_sv": "Hon är hoppfull inför framtiden."
+        },
+        {
+          "pt": "magoado",
+          "sv": "sårad",
+          "type": "adjektiv",
+          "example_pt": "Ele ficou magoado com as palavras dela.",
+          "example_sv": "Han blev sårad av hennes ord."
+        },
+        {
+          "pt": "apaixonado",
+          "sv": "förälskad",
+          "type": "adjektiv",
+          "example_pt": "Ele está apaixonado pela música clássica.",
+          "example_sv": "Han är förälskad i klassisk musik."
+        }
+      ]
+    },
+    {
+      "theme": "teknik",
+      "words": [
+        {
+          "pt": "teclado",
+          "sv": "tangentbord",
+          "type": "substantiv",
+          "example_pt": "O teclado do computador está partido.",
+          "example_sv": "Datorns tangentbord är trasigt."
+        },
+        {
+          "pt": "rato",
+          "sv": "datormus",
+          "type": "substantiv",
+          "example_pt": "Preciso de um rato novo para o computador.",
+          "example_sv": "Jag behöver en ny datormus."
+        },
+        {
+          "pt": "carregador",
+          "sv": "laddare",
+          "type": "substantiv",
+          "example_pt": "Esqueci o carregador do telemóvel em casa.",
+          "example_sv": "Jag glömde mobilladdaren hemma."
+        },
+        {
+          "pt": "armazenamento",
+          "sv": "lagring",
+          "type": "substantiv",
+          "example_pt": "Este telemóvel tem muito armazenamento.",
+          "example_sv": "Den här telefonen har mycket lagring."
+        },
+        {
+          "pt": "atualização",
+          "sv": "uppdatering",
+          "type": "substantiv",
+          "example_pt": "Há uma nova atualização disponível para o sistema.",
+          "example_sv": "Det finns en ny uppdatering tillgänglig för systemet."
+        },
+        {
+          "pt": "palavra-passe",
+          "sv": "lösenord",
+          "type": "substantiv",
+          "example_pt": "Esqueci a minha palavra-passe do correio eletrónico.",
+          "example_sv": "Jag glömde mitt lösenord till e-posten."
+        },
+        {
+          "pt": "descarregar",
+          "sv": "ladda ner",
+          "type": "verb",
+          "example_pt": "Vou descarregar a aplicação agora.",
+          "example_sv": "Jag ska ladda ner appen nu."
+        },
+        {
+          "pt": "notificação",
+          "sv": "avisering",
+          "type": "substantiv",
+          "example_pt": "Recebi uma notificação no telemóvel.",
+          "example_sv": "Jag fick en avisering på telefonen."
+        }
+      ]
+    },
+    {
+      "theme": "natur och väder",
+      "words": [
+        {
+          "pt": "aguaceiro",
+          "sv": "skur",
+          "type": "substantiv",
+          "example_pt": "Apanhei um aguaceiro sem guarda-chuva.",
+          "example_sv": "Jag råkade ut för en skur utan paraply."
+        },
+        {
+          "pt": "nevoeiro",
+          "sv": "dimma",
+          "type": "substantiv",
+          "example_pt": "O nevoeiro era tão espesso que não víamos nada.",
+          "example_sv": "Dimman var så tät att vi inte såg någonting."
+        },
+        {
+          "pt": "ribeiro",
+          "sv": "bäck",
+          "type": "substantiv",
+          "example_pt": "As crianças brincavam junto ao ribeiro.",
+          "example_sv": "Barnen lekte vid bäcken."
+        },
+        {
+          "pt": "planície",
+          "sv": "slätt",
+          "type": "substantiv",
+          "example_pt": "A planície estendia-se até ao horizonte.",
+          "example_sv": "Slätten sträckte sig ända till horisonten."
+        },
+        {
+          "pt": "granizo",
+          "sv": "hagel",
+          "type": "substantiv",
+          "example_pt": "O granizo danificou os carros estacionados.",
+          "example_sv": "Haglet skadade de parkerade bilarna."
+        },
+        {
+          "pt": "floresta",
+          "sv": "skog",
+          "type": "substantiv",
+          "example_pt": "Fizemos uma caminhada pela floresta densa.",
+          "example_sv": "Vi promenerade genom den täta skogen."
+        },
+        {
+          "pt": "maré",
+          "sv": "tidvatten",
+          "type": "substantiv",
+          "example_pt": "A maré está alta esta manhã.",
+          "example_sv": "Tidvattnet är högt i morse."
+        },
+        {
+          "pt": "tempestade",
+          "sv": "storm",
+          "type": "substantiv",
+          "example_pt": "A tempestade destruiu várias árvores.",
+          "example_sv": "Stormen förstörde flera träd."
+        }
+      ]
+    }
+  ]
+}

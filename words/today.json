@@ -1,186 +1,186 @@
 {
-  "date": "2026-12-01",
+  "date": "2026-12-03",
   "sets": [
     {
       "theme": "känslor och adjektiv",
       "words": [
         {
-          "pt": "melancólico",
-          "sv": "melankolisk",
+          "pt": "envergonhado",
+          "sv": "skamsen",
           "type": "adjektiv",
-          "example_pt": "Ele ficou melancólico depois da festa.",
-          "example_sv": "Han blev melankolisk efter festen."
+          "example_pt": "Ele ficou envergonhado quando errou a resposta.",
+          "example_sv": "Han blev skamsen när han svarade fel."
         },
         {
-          "pt": "curioso",
-          "sv": "nyfiken",
+          "pt": "orgulhoso",
+          "sv": "stolt",
           "type": "adjektiv",
-          "example_pt": "A criança é muito curiosa.",
-          "example_sv": "Barnet är mycket nyfiket."
+          "example_pt": "A mãe está orgulhosa do filho.",
+          "example_sv": "Mamman är stolt över sin son."
         },
         {
-          "pt": "grato",
-          "sv": "tacksam",
+          "pt": "aliviado",
+          "sv": "lättad",
           "type": "adjektiv",
-          "example_pt": "Estou grato pela tua ajuda.",
-          "example_sv": "Jag är tacksam för din hjälp."
+          "example_pt": "Fiquei aliviado quando soube a boa notícia.",
+          "example_sv": "Jag kände mig lättad när jag fick höra den goda nyheten."
         },
         {
-          "pt": "nervoso",
-          "sv": "nervös",
+          "pt": "entediado",
+          "sv": "uttråkad",
           "type": "adjektiv",
-          "example_pt": "Ela estava nervosa antes do exame.",
-          "example_sv": "Hon var nervös inför provet."
+          "example_pt": "Os alunos estavam entediados durante a aula.",
+          "example_sv": "Eleverna var uttråkade under lektionen."
         },
         {
-          "pt": "corajoso",
-          "sv": "modig",
+          "pt": "confuso",
+          "sv": "förvirrad",
           "type": "adjektiv",
-          "example_pt": "O bombeiro foi muito corajoso.",
-          "example_sv": "Brandmannen var mycket modig."
+          "example_pt": "Fiquei confuso com as instruções.",
+          "example_sv": "Jag blev förvirrad av instruktionerna."
         },
         {
-          "pt": "ciumento",
-          "sv": "svartsjuk",
+          "pt": "esperançoso",
+          "sv": "hoppfull",
           "type": "adjektiv",
-          "example_pt": "Ele ficou ciumento quando ela falou com outro.",
-          "example_sv": "Han blev svartsjuk när hon pratade med någon annan."
+          "example_pt": "Ela está esperançosa quanto ao futuro.",
+          "example_sv": "Hon är hoppfull inför framtiden."
         },
         {
-          "pt": "tranquilo",
-          "sv": "lugn",
+          "pt": "magoado",
+          "sv": "sårad",
           "type": "adjektiv",
-          "example_pt": "O lago estava tranquilo ao amanhecer.",
-          "example_sv": "Sjön var lugn vid gryningen."
+          "example_pt": "Ele ficou magoado com as palavras dela.",
+          "example_sv": "Han blev sårad av hennes ord."
         },
         {
-          "pt": "desiludido",
-          "sv": "besviken",
+          "pt": "apaixonado",
+          "sv": "förälskad",
           "type": "adjektiv",
-          "example_pt": "Fiquei desiludido com o resultado.",
-          "example_sv": "Jag blev besviken på resultatet."
+          "example_pt": "Ele está apaixonado pela música clássica.",
+          "example_sv": "Han är förälskad i klassisk musik."
         }
       ]
     },
     {
-      "theme": "mat och dryck",
+      "theme": "teknik",
       "words": [
         {
-          "pt": "espinafre",
-          "sv": "spenat",
+          "pt": "teclado",
+          "sv": "tangentbord",
           "type": "substantiv",
-          "example_pt": "A salada tem espinafre fresco.",
-          "example_sv": "Salladen innehåller färsk spenat."
+          "example_pt": "O teclado do computador está partido.",
+          "example_sv": "Datorns tangentbord är trasigt."
         },
         {
-          "pt": "ameixa",
-          "sv": "plommon",
+          "pt": "rato",
+          "sv": "datormus",
           "type": "substantiv",
-          "example_pt": "As ameixas estão maduras no verão.",
-          "example_sv": "Plommonen är mogna på sommaren."
+          "example_pt": "Preciso de um rato novo para o computador.",
+          "example_sv": "Jag behöver en ny datormus."
         },
         {
-          "pt": "bacalhau",
-          "sv": "torsk",
+          "pt": "carregador",
+          "sv": "laddare",
           "type": "substantiv",
-          "example_pt": "O bacalhau é muito popular em Portugal.",
-          "example_sv": "Torsk är mycket populärt i Portugal."
+          "example_pt": "Esqueci o carregador do telemóvel em casa.",
+          "example_sv": "Jag glömde mobilladdaren hemma."
         },
         {
-          "pt": "tâmara",
-          "sv": "dadel",
+          "pt": "armazenamento",
+          "sv": "lagring",
           "type": "substantiv",
-          "example_pt": "Ela comeu tâmaras com chá.",
-          "example_sv": "Hon åt dadlar med te."
+          "example_pt": "Este telemóvel tem muito armazenamento.",
+          "example_sv": "Den här telefonen har mycket lagring."
         },
         {
-          "pt": "alho-francês",
-          "sv": "purjolök",
+          "pt": "atualização",
+          "sv": "uppdatering",
           "type": "substantiv",
-          "example_pt": "Adicionei alho-francês à sopa.",
-          "example_sv": "Jag tillsatte purjolök i soppan."
+          "example_pt": "Há uma nova atualização disponível para o sistema.",
+          "example_sv": "Det finns en ny uppdatering tillgänglig för systemet."
         },
         {
-          "pt": "framboesa",
-          "sv": "hallon",
+          "pt": "palavra-passe",
+          "sv": "lösenord",
           "type": "substantiv",
-          "example_pt": "As framboesas são vermelhas e doces.",
-          "example_sv": "Hallonen är röda och söta."
+          "example_pt": "Esqueci a minha palavra-passe do correio eletrónico.",
+          "example_sv": "Jag glömde mitt lösenord till e-posten."
         },
         {
-          "pt": "centeio",
-          "sv": "råg",
-          "type": "substantiv",
-          "example_pt": "O pão de centeio é mais escuro.",
-          "example_sv": "Rågbrödet är mörkare."
+          "pt": "descarregar",
+          "sv": "ladda ner",
+          "type": "verb",
+          "example_pt": "Vou descarregar a aplicação agora.",
+          "example_sv": "Jag ska ladda ner appen nu."
         },
         {
-          "pt": "cerveja artesanal",
-          "sv": "hantverksöl",
+          "pt": "notificação",
+          "sv": "avisering",
           "type": "substantiv",
-          "example_pt": "Ele pediu uma cerveja artesanal no bar.",
-          "example_sv": "Han beställde ett hantverksöl på baren."
+          "example_pt": "Recebi uma notificação no telemóvel.",
+          "example_sv": "Jag fick en avisering på telefonen."
         }
       ]
     },
     {
-      "theme": "stad och platser",
+      "theme": "natur och väder",
       "words": [
         {
-          "pt": "tribunal",
-          "sv": "domstol",
+          "pt": "aguaceiro",
+          "sv": "skur",
           "type": "substantiv",
-          "example_pt": "O julgamento acontece no tribunal amanhã.",
-          "example_sv": "Rättegången sker i domstolen imorgon."
+          "example_pt": "Apanhei um aguaceiro sem guarda-chuva.",
+          "example_sv": "Jag råkade ut för en skur utan paraply."
         },
         {
-          "pt": "palácio",
-          "sv": "palats",
+          "pt": "nevoeiro",
+          "sv": "dimma",
           "type": "substantiv",
-          "example_pt": "O palácio fica no centro da cidade.",
-          "example_sv": "Palatset ligger i stadens centrum."
+          "example_pt": "O nevoeiro era tão espesso que não víamos nada.",
+          "example_sv": "Dimman var så tät att vi inte såg någonting."
         },
         {
-          "pt": "catedral",
-          "sv": "katedral",
+          "pt": "ribeiro",
+          "sv": "bäck",
           "type": "substantiv",
-          "example_pt": "A catedral foi construída no século XII.",
-          "example_sv": "Katedralen byggdes på 1100-talet."
+          "example_pt": "As crianças brincavam junto ao ribeiro.",
+          "example_sv": "Barnen lekte vid bäcken."
         },
         {
-          "pt": "porto fluvial",
-          "sv": "flodhavn",
+          "pt": "planície",
+          "sv": "slätt",
           "type": "substantiv",
-          "example_pt": "Os barcos partem do porto fluvial.",
-          "example_sv": "Båtarna avgår från flodhamnen."
+          "example_pt": "A planície estendia-se até ao horizonte.",
+          "example_sv": "Slätten sträckte sig ända till horisonten."
         },
         {
-          "pt": "liceu",
-          "sv": "gymnasium",
+          "pt": "granizo",
+          "sv": "hagel",
           "type": "substantiv",
-          "example_pt": "Ela estuda no liceu da cidade.",
-          "example_sv": "Hon studerar på stadens gymnasium."
+          "example_pt": "O granizo danificou os carros estacionados.",
+          "example_sv": "Haglet skadade de parkerade bilarna."
         },
         {
-          "pt": "aterro sanitário",
-          "sv": "soptipp",
+          "pt": "floresta",
+          "sv": "skog",
           "type": "substantiv",
-          "example_pt": "O aterro sanitário fica fora da cidade.",
-          "example_sv": "Soptippen ligger utanför staden."
+          "example_pt": "Fizemos uma caminhada pela floresta densa.",
+          "example_sv": "Vi promenerade genom den täta skogen."
         },
         {
-          "pt": "monumento",
-          "sv": "monument",
+          "pt": "maré",
+          "sv": "tidvatten",
           "type": "substantiv",
-          "example_pt": "Visitámos o monumento histórico.",
-          "example_sv": "Vi besökte det historiska monumentet."
+          "example_pt": "A maré está alta esta manhã.",
+          "example_sv": "Tidvattnet är högt i morse."
         },
         {
-          "pt": "galeria de arte",
-          "sv": "konstgalleri",
+          "pt": "tempestade",
+          "sv": "storm",
           "type": "substantiv",
-          "example_pt": "A galeria de arte está aberta ao fim de semana.",
-          "example_sv": "Konstgalleriet är öppet i helgen."
+          "example_pt": "A tempestade destruiu várias árvores.",
+          "example_sv": "Stormen förstörde flera träd."
         }
       ]
     }
