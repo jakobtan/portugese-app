@@ -1,0 +1,188 @@
+{
+  "date": "2026-12-04",
+  "sets": [
+    {
+      "theme": "familj och relationer",
+      "words": [
+        {
+          "pt": "avô",
+          "sv": "morfar/farfar",
+          "type": "substantiv",
+          "example_pt": "O meu avô conta histórias incríveis.",
+          "example_sv": "Min morfar berättar otroliga historier."
+        },
+        {
+          "pt": "tia",
+          "sv": "faster/moster/tant",
+          "type": "substantiv",
+          "example_pt": "A minha tia mora em Lisboa.",
+          "example_sv": "Min faster bor i Lissabon."
+        },
+        {
+          "pt": "tio",
+          "sv": "farbror/morbror",
+          "type": "substantiv",
+          "example_pt": "O meu tio trabalha como médico.",
+          "example_sv": "Min farbror arbetar som läkare."
+        },
+        {
+          "pt": "nora",
+          "sv": "svärdotter",
+          "type": "substantiv",
+          "example_pt": "A nora preparou um jantar delicioso.",
+          "example_sv": "Svärdottern lagade en läcker middag."
+        },
+        {
+          "pt": "sogro",
+          "sv": "svärfar",
+          "type": "substantiv",
+          "example_pt": "O sogro dela é muito simpático.",
+          "example_sv": "Hennes svärfar är väldigt trevlig."
+        },
+        {
+          "pt": "gémeos",
+          "sv": "tvillingar",
+          "type": "substantiv",
+          "example_pt": "Os meus primos são gémeos.",
+          "example_sv": "Mina kusiner är tvillingar."
+        },
+        {
+          "pt": "divorciar-se",
+          "sv": "skiljas",
+          "type": "verb",
+          "example_pt": "Eles decidiram divorciar-se após dez anos.",
+          "example_sv": "De bestämde sig för att skiljas efter tio år."
+        },
+        {
+          "pt": "abraçar",
+          "sv": "krama",
+          "type": "verb",
+          "example_pt": "Ela abraçou o filho com carinho.",
+          "example_sv": "Hon kramade sin son kärleksfullt."
+        }
+      ]
+    },
+    {
+      "theme": "sport och fritid",
+      "words": [
+        {
+          "pt": "natação",
+          "sv": "simning",
+          "type": "substantiv",
+          "example_pt": "A natação é muito boa para a saúde.",
+          "example_sv": "Simning är mycket bra för hälsan."
+        },
+        {
+          "pt": "ginásio",
+          "sv": "gym",
+          "type": "substantiv",
+          "example_pt": "Vou ao ginásio três vezes por semana.",
+          "example_sv": "Jag går på gymmet tre gånger i veckan."
+        },
+        {
+          "pt": "ciclismo",
+          "sv": "cykling",
+          "type": "substantiv",
+          "example_pt": "O ciclismo é popular em Portugal.",
+          "example_sv": "Cykling är populärt i Portugal."
+        },
+        {
+          "pt": "mergulho",
+          "sv": "dykning",
+          "type": "substantiv",
+          "example_pt": "Fizemos mergulho no Algarve.",
+          "example_sv": "Vi dök i Algarve."
+        },
+        {
+          "pt": "marcador",
+          "sv": "poängtavla/resultattavla",
+          "type": "substantiv",
+          "example_pt": "O marcador estava empatado no final.",
+          "example_sv": "Resultattavlan visade oavgjort i slutet."
+        },
+        {
+          "pt": "atleta",
+          "sv": "atlet/idrottare",
+          "type": "substantiv",
+          "example_pt": "Ela é uma atleta muito dedicada.",
+          "example_sv": "Hon är en mycket hängiven idrottare."
+        },
+        {
+          "pt": "jogar",
+          "sv": "spela",
+          "type": "verb",
+          "example_pt": "Gosto de jogar futebol ao fim de semana.",
+          "example_sv": "Jag gillar att spela fotboll på helgen."
+        },
+        {
+          "pt": "vencer",
+          "sv": "vinna",
+          "type": "verb",
+          "example_pt": "A nossa equipa conseguiu vencer o jogo.",
+          "example_sv": "Vårt lag lyckades vinna matchen."
+        }
+      ]
+    },
+    {
+      "theme": "kläder och mode",
+      "words": [
+        {
+          "pt": "casaco",
+          "sv": "kappa/jacka",
+          "type": "substantiv",
+          "example_pt": "Preciso de um casaco novo para o inverno.",
+          "example_sv": "Jag behöver en ny jacka till vintern."
+        },
+        {
+          "pt": "cachecol",
+          "sv": "halsduk",
+          "type": "substantiv",
+          "example_pt": "Ela usa sempre um cachecol vermelho.",
+          "example_sv": "Hon bär alltid en röd halsduk."
+        },
+        {
+          "pt": "luvas",
+          "sv": "handskar",
+          "type": "substantiv",
+          "example_pt": "Esqueci as luvas em casa.",
+          "example_sv": "Jag glömde handskarna hemma."
+        },
+        {
+          "pt": "calças",
+          "sv": "byxor",
+          "type": "substantiv",
+          "example_pt": "Essas calças ficam muito bem em ti.",
+          "example_sv": "De där byxorna passar dig mycket bra."
+        },
+        {
+          "pt": "botas",
+          "sv": "stövlar",
+          "type": "substantiv",
+          "example_pt": "As botas de couro são muito duráveis.",
+          "example_sv": "Läderstövlar är väldigt hållbara."
+        },
+        {
+          "pt": "às flores",
+          "sv": "blommig (mönster)",
+          "type": "adjektiv",
+          "example_pt": "Comprei uma blusa às flores para o verão.",
+          "example_sv": "Jag köpte en blommig blus till sommaren."
+        },
+        {
+          "pt": "experimentar",
+          "sv": "prova (kläder)",
+          "type": "verb",
+          "example_pt": "Posso experimentar este vestido?",
+          "example_sv": "Får jag prova den här klänningen?"
+        },
+        {
+          "pt": "justo",
+          "sv": "åtsittande/tajt",
+          "type": "adjektiv",
+          "example_pt": "Esta camisa está demasiado justa.",
+          "example_sv": "Den här skjortan är för tajt."
+        }
+      ]
+    }
+  ]
+}

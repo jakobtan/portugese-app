@@ -1,186 +1,186 @@
 {
-  "date": "2026-12-03",
+  "date": "2026-12-04",
   "sets": [
     {
-      "theme": "känslor och adjektiv",
+      "theme": "familj och relationer",
       "words": [
         {
-          "pt": "envergonhado",
-          "sv": "skamsen",
-          "type": "adjektiv",
-          "example_pt": "Ele ficou envergonhado quando errou a resposta.",
-          "example_sv": "Han blev skamsen när han svarade fel."
-        },
-        {
-          "pt": "orgulhoso",
-          "sv": "stolt",
-          "type": "adjektiv",
-          "example_pt": "A mãe está orgulhosa do filho.",
-          "example_sv": "Mamman är stolt över sin son."
-        },
-        {
-          "pt": "aliviado",
-          "sv": "lättad",
-          "type": "adjektiv",
-          "example_pt": "Fiquei aliviado quando soube a boa notícia.",
-          "example_sv": "Jag kände mig lättad när jag fick höra den goda nyheten."
-        },
-        {
-          "pt": "entediado",
-          "sv": "uttråkad",
-          "type": "adjektiv",
-          "example_pt": "Os alunos estavam entediados durante a aula.",
-          "example_sv": "Eleverna var uttråkade under lektionen."
-        },
-        {
-          "pt": "confuso",
-          "sv": "förvirrad",
-          "type": "adjektiv",
-          "example_pt": "Fiquei confuso com as instruções.",
-          "example_sv": "Jag blev förvirrad av instruktionerna."
-        },
-        {
-          "pt": "esperançoso",
-          "sv": "hoppfull",
-          "type": "adjektiv",
-          "example_pt": "Ela está esperançosa quanto ao futuro.",
-          "example_sv": "Hon är hoppfull inför framtiden."
-        },
-        {
-          "pt": "magoado",
-          "sv": "sårad",
-          "type": "adjektiv",
-          "example_pt": "Ele ficou magoado com as palavras dela.",
-          "example_sv": "Han blev sårad av hennes ord."
-        },
-        {
-          "pt": "apaixonado",
-          "sv": "förälskad",
-          "type": "adjektiv",
-          "example_pt": "Ele está apaixonado pela música clássica.",
-          "example_sv": "Han är förälskad i klassisk musik."
-        }
-      ]
-    },
-    {
-      "theme": "teknik",
-      "words": [
-        {
-          "pt": "teclado",
-          "sv": "tangentbord",
+          "pt": "avô",
+          "sv": "morfar/farfar",
           "type": "substantiv",
-          "example_pt": "O teclado do computador está partido.",
-          "example_sv": "Datorns tangentbord är trasigt."
+          "example_pt": "O meu avô conta histórias incríveis.",
+          "example_sv": "Min morfar berättar otroliga historier."
         },
         {
-          "pt": "rato",
-          "sv": "datormus",
+          "pt": "tia",
+          "sv": "faster/moster/tant",
           "type": "substantiv",
-          "example_pt": "Preciso de um rato novo para o computador.",
-          "example_sv": "Jag behöver en ny datormus."
+          "example_pt": "A minha tia mora em Lisboa.",
+          "example_sv": "Min faster bor i Lissabon."
         },
         {
-          "pt": "carregador",
-          "sv": "laddare",
+          "pt": "tio",
+          "sv": "farbror/morbror",
           "type": "substantiv",
-          "example_pt": "Esqueci o carregador do telemóvel em casa.",
-          "example_sv": "Jag glömde mobilladdaren hemma."
+          "example_pt": "O meu tio trabalha como médico.",
+          "example_sv": "Min farbror arbetar som läkare."
         },
         {
-          "pt": "armazenamento",
-          "sv": "lagring",
+          "pt": "nora",
+          "sv": "svärdotter",
           "type": "substantiv",
-          "example_pt": "Este telemóvel tem muito armazenamento.",
-          "example_sv": "Den här telefonen har mycket lagring."
+          "example_pt": "A nora preparou um jantar delicioso.",
+          "example_sv": "Svärdottern lagade en läcker middag."
         },
         {
-          "pt": "atualização",
-          "sv": "uppdatering",
+          "pt": "sogro",
+          "sv": "svärfar",
           "type": "substantiv",
-          "example_pt": "Há uma nova atualização disponível para o sistema.",
-          "example_sv": "Det finns en ny uppdatering tillgänglig för systemet."
+          "example_pt": "O sogro dela é muito simpático.",
+          "example_sv": "Hennes svärfar är väldigt trevlig."
         },
         {
-          "pt": "palavra-passe",
-          "sv": "lösenord",
+          "pt": "gémeos",
+          "sv": "tvillingar",
           "type": "substantiv",
-          "example_pt": "Esqueci a minha palavra-passe do correio eletrónico.",
-          "example_sv": "Jag glömde mitt lösenord till e-posten."
+          "example_pt": "Os meus primos são gémeos.",
+          "example_sv": "Mina kusiner är tvillingar."
         },
         {
-          "pt": "descarregar",
-          "sv": "ladda ner",
+          "pt": "divorciar-se",
+          "sv": "skiljas",
           "type": "verb",
-          "example_pt": "Vou descarregar a aplicação agora.",
-          "example_sv": "Jag ska ladda ner appen nu."
+          "example_pt": "Eles decidiram divorciar-se após dez anos.",
+          "example_sv": "De bestämde sig för att skiljas efter tio år."
         },
         {
-          "pt": "notificação",
-          "sv": "avisering",
-          "type": "substantiv",
-          "example_pt": "Recebi uma notificação no telemóvel.",
-          "example_sv": "Jag fick en avisering på telefonen."
+          "pt": "abraçar",
+          "sv": "krama",
+          "type": "verb",
+          "example_pt": "Ela abraçou o filho com carinho.",
+          "example_sv": "Hon kramade sin son kärleksfullt."
         }
       ]
     },
     {
-      "theme": "natur och väder",
+      "theme": "sport och fritid",
       "words": [
         {
-          "pt": "aguaceiro",
-          "sv": "skur",
+          "pt": "natação",
+          "sv": "simning",
           "type": "substantiv",
-          "example_pt": "Apanhei um aguaceiro sem guarda-chuva.",
-          "example_sv": "Jag råkade ut för en skur utan paraply."
+          "example_pt": "A natação é muito boa para a saúde.",
+          "example_sv": "Simning är mycket bra för hälsan."
         },
         {
-          "pt": "nevoeiro",
-          "sv": "dimma",
+          "pt": "ginásio",
+          "sv": "gym",
           "type": "substantiv",
-          "example_pt": "O nevoeiro era tão espesso que não víamos nada.",
-          "example_sv": "Dimman var så tät att vi inte såg någonting."
+          "example_pt": "Vou ao ginásio três vezes por semana.",
+          "example_sv": "Jag går på gymmet tre gånger i veckan."
         },
         {
-          "pt": "ribeiro",
-          "sv": "bäck",
+          "pt": "ciclismo",
+          "sv": "cykling",
           "type": "substantiv",
-          "example_pt": "As crianças brincavam junto ao ribeiro.",
-          "example_sv": "Barnen lekte vid bäcken."
+          "example_pt": "O ciclismo é popular em Portugal.",
+          "example_sv": "Cykling är populärt i Portugal."
         },
         {
-          "pt": "planície",
-          "sv": "slätt",
+          "pt": "mergulho",
+          "sv": "dykning",
           "type": "substantiv",
-          "example_pt": "A planície estendia-se até ao horizonte.",
-          "example_sv": "Slätten sträckte sig ända till horisonten."
+          "example_pt": "Fizemos mergulho no Algarve.",
+          "example_sv": "Vi dök i Algarve."
         },
         {
-          "pt": "granizo",
-          "sv": "hagel",
+          "pt": "marcador",
+          "sv": "poängtavla/resultattavla",
           "type": "substantiv",
-          "example_pt": "O granizo danificou os carros estacionados.",
-          "example_sv": "Haglet skadade de parkerade bilarna."
+          "example_pt": "O marcador estava empatado no final.",
+          "example_sv": "Resultattavlan visade oavgjort i slutet."
         },
         {
-          "pt": "floresta",
-          "sv": "skog",
+          "pt": "atleta",
+          "sv": "atlet/idrottare",
           "type": "substantiv",
-          "example_pt": "Fizemos uma caminhada pela floresta densa.",
-          "example_sv": "Vi promenerade genom den täta skogen."
+          "example_pt": "Ela é uma atleta muito dedicada.",
+          "example_sv": "Hon är en mycket hängiven idrottare."
         },
         {
-          "pt": "maré",
-          "sv": "tidvatten",
-          "type": "substantiv",
-          "example_pt": "A maré está alta esta manhã.",
-          "example_sv": "Tidvattnet är högt i morse."
+          "pt": "jogar",
+          "sv": "spela",
+          "type": "verb",
+          "example_pt": "Gosto de jogar futebol ao fim de semana.",
+          "example_sv": "Jag gillar att spela fotboll på helgen."
         },
         {
-          "pt": "tempestade",
-          "sv": "storm",
+          "pt": "vencer",
+          "sv": "vinna",
+          "type": "verb",
+          "example_pt": "A nossa equipa conseguiu vencer o jogo.",
+          "example_sv": "Vårt lag lyckades vinna matchen."
+        }
+      ]
+    },
+    {
+      "theme": "kläder och mode",
+      "words": [
+        {
+          "pt": "casaco",
+          "sv": "kappa/jacka",
           "type": "substantiv",
-          "example_pt": "A tempestade destruiu várias árvores.",
-          "example_sv": "Stormen förstörde flera träd."
+          "example_pt": "Preciso de um casaco novo para o inverno.",
+          "example_sv": "Jag behöver en ny jacka till vintern."
+        },
+        {
+          "pt": "cachecol",
+          "sv": "halsduk",
+          "type": "substantiv",
+          "example_pt": "Ela usa sempre um cachecol vermelho.",
+          "example_sv": "Hon bär alltid en röd halsduk."
+        },
+        {
+          "pt": "luvas",
+          "sv": "handskar",
+          "type": "substantiv",
+          "example_pt": "Esqueci as luvas em casa.",
+          "example_sv": "Jag glömde handskarna hemma."
+        },
+        {
+          "pt": "calças",
+          "sv": "byxor",
+          "type": "substantiv",
+          "example_pt": "Essas calças ficam muito bem em ti.",
+          "example_sv": "De där byxorna passar dig mycket bra."
+        },
+        {
+          "pt": "botas",
+          "sv": "stövlar",
+          "type": "substantiv",
+          "example_pt": "As botas de couro são muito duráveis.",
+          "example_sv": "Läderstövlar är väldigt hållbara."
+        },
+        {
+          "pt": "às flores",
+          "sv": "blommig (mönster)",
+          "type": "adjektiv",
+          "example_pt": "Comprei uma blusa às flores para o verão.",
+          "example_sv": "Jag köpte en blommig blus till sommaren."
+        },
+        {
+          "pt": "experimentar",
+          "sv": "prova (kläder)",
+          "type": "verb",
+          "example_pt": "Posso experimentar este vestido?",
+          "example_sv": "Får jag prova den här klänningen?"
+        },
+        {
+          "pt": "justo",
+          "sv": "åtsittande/tajt",
+          "type": "adjektiv",
+          "example_pt": "Esta camisa está demasiado justa.",
+          "example_sv": "Den här skjortan är för tajt."
         }
       ]
     }
