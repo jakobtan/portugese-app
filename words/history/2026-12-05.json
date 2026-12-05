@@ -1,0 +1,188 @@
+{
+  "date": "2026-12-05",
+  "sets": [
+    {
+      "theme": "kropp och hälsa",
+      "words": [
+        {
+          "pt": "sobrancelha",
+          "sv": "ögonbryn",
+          "type": "substantiv",
+          "example_pt": "Ela tem sobrancelhas escuras e bonitas.",
+          "example_sv": "Hon har mörka och vackra ögonbryn."
+        },
+        {
+          "pt": "bocejo",
+          "sv": "gäspning",
+          "type": "substantiv",
+          "example_pt": "O bocejo dele acordou toda a gente.",
+          "example_sv": "Hans gäspning väckte alla."
+        },
+        {
+          "pt": "cicatriz",
+          "sv": "ärr",
+          "type": "substantiv",
+          "example_pt": "Ele tem uma cicatriz no joelho desde criança.",
+          "example_sv": "Han har ett ärr på knäet sedan barndomen."
+        },
+        {
+          "pt": "suor",
+          "sv": "svett",
+          "type": "substantiv",
+          "example_pt": "O suor escorria pelo rosto dele depois do exercício.",
+          "example_sv": "Svetten rann nerför hans ansikte efter träningen."
+        },
+        {
+          "pt": "espirrar",
+          "sv": "nysa",
+          "type": "verb",
+          "example_pt": "Ela começou a espirrar por causa do pó.",
+          "example_sv": "Hon började nysa på grund av dammet."
+        },
+        {
+          "pt": "cãibra",
+          "sv": "kramp",
+          "type": "substantiv",
+          "example_pt": "Tive uma cãibra na perna durante a noite.",
+          "example_sv": "Jag fick en kramp i benet under natten."
+        },
+        {
+          "pt": "receita médica",
+          "sv": "recept",
+          "type": "substantiv",
+          "example_pt": "O médico deu-me uma receita médica para os antibióticos.",
+          "example_sv": "Läkaren gav mig ett recept för antibiotikan."
+        },
+        {
+          "pt": "tontura",
+          "sv": "yrsel",
+          "type": "substantiv",
+          "example_pt": "Sinto tontura quando me levanto depressa.",
+          "example_sv": "Jag känner yrsel när jag reser mig snabbt."
+        }
+      ]
+    },
+    {
+      "theme": "hem och möbler",
+      "words": [
+        {
+          "pt": "dobradiça",
+          "sv": "gångjärn",
+          "type": "substantiv",
+          "example_pt": "A dobradiça da porta está enferrujada.",
+          "example_sv": "Gångjärnet på dörren är rostat."
+        },
+        {
+          "pt": "candeeiro",
+          "sv": "lampa",
+          "type": "substantiv",
+          "example_pt": "Comprei um candeeiro novo para a sala.",
+          "example_sv": "Jag köpte en ny lampa till vardagsrummet."
+        },
+        {
+          "pt": "lençol",
+          "sv": "lakan",
+          "type": "substantiv",
+          "example_pt": "Os lençóis foram lavados ontem.",
+          "example_sv": "Lakanen tvättades igår."
+        },
+        {
+          "pt": "torneira",
+          "sv": "kran",
+          "type": "substantiv",
+          "example_pt": "A torneira da cozinha está a pingar.",
+          "example_sv": "Kranen i köket droppar."
+        },
+        {
+          "pt": "almofada",
+          "sv": "kudde",
+          "type": "substantiv",
+          "example_pt": "Ela tem muitas almofadas coloridas no sofá.",
+          "example_sv": "Hon har många färgglada kuddar i soffan."
+        },
+        {
+          "pt": "varanda",
+          "sv": "balkong",
+          "type": "substantiv",
+          "example_pt": "Tomamos o pequeno-almoço na varanda.",
+          "example_sv": "Vi åt frukost på balkongen."
+        },
+        {
+          "pt": "sótão",
+          "sv": "vind",
+          "type": "substantiv",
+          "example_pt": "Guardamos as caixas velhas no sótão.",
+          "example_sv": "Vi förvarar de gamla lådorna på vinden."
+        },
+        {
+          "pt": "colchão",
+          "sv": "madrass",
+          "type": "substantiv",
+          "example_pt": "Precisamos de comprar um colchão novo para a cama.",
+          "example_sv": "Vi behöver köpa en ny madrass till sängen."
+        }
+      ]
+    },
+    {
+      "theme": "arbete och karriär",
+      "words": [
+        {
+          "pt": "candidatura",
+          "sv": "ansökan",
+          "type": "substantiv",
+          "example_pt": "Enviei a minha candidatura ontem.",
+          "example_sv": "Jag skickade min ansökan igår."
+        },
+        {
+          "pt": "entrevista",
+          "sv": "intervju",
+          "type": "substantiv",
+          "example_pt": "Tenho uma entrevista de emprego amanhã.",
+          "example_sv": "Jag har en jobbintervju imorgon."
+        },
+        {
+          "pt": "salário",
+          "sv": "lön",
+          "type": "substantiv",
+          "example_pt": "O salário foi aumentado este ano.",
+          "example_sv": "Lönen höjdes i år."
+        },
+        {
+          "pt": "chefe",
+          "sv": "chef",
+          "type": "substantiv",
+          "example_pt": "O meu chefe é muito exigente.",
+          "example_sv": "Min chef är mycket krävande."
+        },
+        {
+          "pt": "escritório",
+          "sv": "kontor",
+          "type": "substantiv",
+          "example_pt": "Trabalho num escritório no centro da cidade.",
+          "example_sv": "Jag arbetar på ett kontor i stadens centrum."
+        },
+        {
+          "pt": "projeto",
+          "sv": "projekt",
+          "type": "substantiv",
+          "example_pt": "Estamos a trabalhar num projeto importante.",
+          "example_sv": "Vi arbetar på ett viktigt projekt."
+        },
+        {
+          "pt": "demitir-se",
+          "sv": "säga upp sig",
+          "type": "verb",
+          "example_pt": "Ela decidiu demitir-se do seu emprego.",
+          "example_sv": "Hon bestämde sig för att säga upp sig från sitt jobb."
+        },
+        {
+          "pt": "formação",
+          "sv": "utbildning",
+          "type": "substantiv",
+          "example_pt": "A empresa oferece formação contínua aos funcionários.",
+          "example_sv": "Företaget erbjuder löpande utbildning för de anställda."
+        }
+      ]
+    }
+  ]
+}
