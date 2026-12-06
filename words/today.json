@@ -1,186 +1,186 @@
 {
-  "date": "2026-12-05",
+  "date": "2026-12-06",
   "sets": [
     {
-      "theme": "kropp och hälsa",
+      "theme": "mat och dryck",
       "words": [
         {
-          "pt": "sobrancelha",
-          "sv": "ögonbryn",
+          "pt": "cogumelo",
+          "sv": "svamp",
           "type": "substantiv",
-          "example_pt": "Ela tem sobrancelhas escuras e bonitas.",
-          "example_sv": "Hon har mörka och vackra ögonbryn."
+          "example_pt": "Eu adoro cogumelos na pizza.",
+          "example_sv": "Jag älskar svamp på pizzan."
         },
         {
-          "pt": "bocejo",
-          "sv": "gäspning",
+          "pt": "atum",
+          "sv": "tonfisk",
           "type": "substantiv",
-          "example_pt": "O bocejo dele acordou toda a gente.",
-          "example_sv": "Hans gäspning väckte alla."
+          "example_pt": "O atum é rico em proteínas.",
+          "example_sv": "Tonfisk är rikt på protein."
         },
         {
-          "pt": "cicatriz",
-          "sv": "ärr",
+          "pt": "pera",
+          "sv": "päron",
           "type": "substantiv",
-          "example_pt": "Ele tem uma cicatriz no joelho desde criança.",
-          "example_sv": "Han har ett ärr på knäet sedan barndomen."
+          "example_pt": "Ela comeu uma pera ao pequeno-almoço.",
+          "example_sv": "Hon åt ett päron till frukost."
         },
         {
-          "pt": "suor",
-          "sv": "svett",
+          "pt": "vinagre",
+          "sv": "vinäger",
           "type": "substantiv",
-          "example_pt": "O suor escorria pelo rosto dele depois do exercício.",
-          "example_sv": "Svetten rann nerför hans ansikte efter träningen."
+          "example_pt": "Adiciona vinagre à salada.",
+          "example_sv": "Lägg till vinäger i salladen."
         },
         {
-          "pt": "espirrar",
-          "sv": "nysa",
-          "type": "verb",
-          "example_pt": "Ela começou a espirrar por causa do pó.",
-          "example_sv": "Hon började nysa på grund av dammet."
+          "pt": "grão-de-bico",
+          "sv": "kikärta",
+          "type": "substantiv",
+          "example_pt": "O hummus é feito com grão-de-bico.",
+          "example_sv": "Hummus är gjord av kikärtor."
         },
         {
-          "pt": "cãibra",
-          "sv": "kramp",
+          "pt": "canela",
+          "sv": "kanel",
           "type": "substantiv",
-          "example_pt": "Tive uma cãibra na perna durante a noite.",
-          "example_sv": "Jag fick en kramp i benet under natten."
+          "example_pt": "Coloquei canela no café.",
+          "example_sv": "Jag lade kanel i kaffet."
         },
         {
-          "pt": "receita médica",
-          "sv": "recept",
+          "pt": "lentilha",
+          "sv": "lins",
           "type": "substantiv",
-          "example_pt": "O médico deu-me uma receita médica para os antibióticos.",
-          "example_sv": "Läkaren gav mig ett recept för antibiotikan."
+          "example_pt": "A sopa de lentilhas é muito nutritiva.",
+          "example_sv": "Linssoppen är mycket näringsrik."
         },
         {
-          "pt": "tontura",
-          "sv": "yrsel",
+          "pt": "nata",
+          "sv": "grädde",
           "type": "substantiv",
-          "example_pt": "Sinto tontura quando me levanto depressa.",
-          "example_sv": "Jag känner yrsel när jag reser mig snabbt."
+          "example_pt": "A receita precisa de nata fresca.",
+          "example_sv": "Receptet behöver färsk grädde."
         }
       ]
     },
     {
-      "theme": "hem och möbler",
+      "theme": "teknik",
       "words": [
         {
-          "pt": "dobradiça",
-          "sv": "gångjärn",
+          "pt": "microfone",
+          "sv": "mikrofon",
           "type": "substantiv",
-          "example_pt": "A dobradiça da porta está enferrujada.",
-          "example_sv": "Gångjärnet på dörren är rostat."
+          "example_pt": "O microfone não está a funcionar.",
+          "example_sv": "Mikrofonen fungerar inte."
         },
         {
-          "pt": "candeeiro",
-          "sv": "lampa",
+          "pt": "servidor",
+          "sv": "server",
           "type": "substantiv",
-          "example_pt": "Comprei um candeeiro novo para a sala.",
-          "example_sv": "Jag köpte en ny lampa till vardagsrummet."
+          "example_pt": "O servidor caiu ontem à noite.",
+          "example_sv": "Servern kraschade igår kväll."
         },
         {
-          "pt": "lençol",
-          "sv": "lakan",
+          "pt": "suporte técnico",
+          "sv": "teknisk support",
           "type": "substantiv",
-          "example_pt": "Os lençóis foram lavados ontem.",
-          "example_sv": "Lakanen tvättades igår."
+          "example_pt": "Liguei ao suporte técnico para resolver o problema.",
+          "example_sv": "Jag ringde teknisk support för att lösa problemet."
         },
         {
-          "pt": "torneira",
-          "sv": "kran",
+          "pt": "encriptação",
+          "sv": "kryptering",
           "type": "substantiv",
-          "example_pt": "A torneira da cozinha está a pingar.",
-          "example_sv": "Kranen i köket droppar."
+          "example_pt": "A encriptação protege os teus dados.",
+          "example_sv": "Kryptering skyddar dina data."
         },
         {
-          "pt": "almofada",
-          "sv": "kudde",
+          "pt": "interface",
+          "sv": "gränssnitt",
           "type": "substantiv",
-          "example_pt": "Ela tem muitas almofadas coloridas no sofá.",
-          "example_sv": "Hon har många färgglada kuddar i soffan."
+          "example_pt": "A interface deste programa é muito intuitiva.",
+          "example_sv": "Gränssnittet i det här programmet är mycket intuitivt."
         },
         {
-          "pt": "varanda",
-          "sv": "balkong",
+          "pt": "rede",
+          "sv": "nätverk",
           "type": "substantiv",
-          "example_pt": "Tomamos o pequeno-almoço na varanda.",
-          "example_sv": "Vi åt frukost på balkongen."
+          "example_pt": "A rede está lenta hoje.",
+          "example_sv": "Nätverket är långsamt idag."
         },
         {
-          "pt": "sótão",
-          "sv": "vind",
+          "pt": "cópia de segurança",
+          "sv": "säkerhetskopia",
           "type": "substantiv",
-          "example_pt": "Guardamos as caixas velhas no sótão.",
-          "example_sv": "Vi förvarar de gamla lådorna på vinden."
+          "example_pt": "Faz sempre uma cópia de segurança dos teus ficheiros.",
+          "example_sv": "Gör alltid en säkerhetskopia av dina filer."
         },
         {
-          "pt": "colchão",
-          "sv": "madrass",
+          "pt": "sensor",
+          "sv": "sensor",
           "type": "substantiv",
-          "example_pt": "Precisamos de comprar um colchão novo para a cama.",
-          "example_sv": "Vi behöver köpa en ny madrass till sängen."
+          "example_pt": "O sensor de movimento ativou o alarme.",
+          "example_sv": "Rörelsesensorn aktiverade larmet."
         }
       ]
     },
     {
-      "theme": "arbete och karriär",
+      "theme": "familj och relationer",
       "words": [
         {
-          "pt": "candidatura",
-          "sv": "ansökan",
+          "pt": "madrinha",
+          "sv": "gudmor",
           "type": "substantiv",
-          "example_pt": "Enviei a minha candidatura ontem.",
-          "example_sv": "Jag skickade min ansökan igår."
+          "example_pt": "A minha madrinha ofereceu-me um presente lindo.",
+          "example_sv": "Min gudmor gav mig en fin present."
         },
         {
-          "pt": "entrevista",
-          "sv": "intervju",
+          "pt": "enteada",
+          "sv": "styvdotter",
           "type": "substantiv",
-          "example_pt": "Tenho uma entrevista de emprego amanhã.",
-          "example_sv": "Jag har en jobbintervju imorgon."
+          "example_pt": "A enteada dele tem dez anos.",
+          "example_sv": "Hans styvdotter är tio år gammal."
         },
         {
-          "pt": "salário",
-          "sv": "lön",
+          "pt": "padrasto",
+          "sv": "styvfar",
           "type": "substantiv",
-          "example_pt": "O salário foi aumentado este ano.",
-          "example_sv": "Lönen höjdes i år."
+          "example_pt": "O meu padrasto é muito simpático.",
+          "example_sv": "Min styvfar är mycket trevlig."
         },
         {
-          "pt": "chefe",
-          "sv": "chef",
+          "pt": "bisneto",
+          "sv": "barnbarnsbarn",
           "type": "substantiv",
-          "example_pt": "O meu chefe é muito exigente.",
-          "example_sv": "Min chef är mycket krävande."
+          "example_pt": "A avó ficou feliz ao ver o bisneto.",
+          "example_sv": "Farmor blev glad när hon såg barnbarnsbarnet."
         },
         {
-          "pt": "escritório",
-          "sv": "kontor",
+          "pt": "cônjuge",
+          "sv": "make/maka",
           "type": "substantiv",
-          "example_pt": "Trabalho num escritório no centro da cidade.",
-          "example_sv": "Jag arbetar på ett kontor i stadens centrum."
+          "example_pt": "O cônjuge deve assinar o documento.",
+          "example_sv": "Make/makan måste skriva under dokumentet."
         },
         {
-          "pt": "projeto",
-          "sv": "projekt",
-          "type": "substantiv",
-          "example_pt": "Estamos a trabalhar num projeto importante.",
-          "example_sv": "Vi arbetar på ett viktigt projekt."
-        },
-        {
-          "pt": "demitir-se",
-          "sv": "säga upp sig",
+          "pt": "trair",
+          "sv": "svika",
           "type": "verb",
-          "example_pt": "Ela decidiu demitir-se do seu emprego.",
-          "example_sv": "Hon bestämde sig för att säga upp sig från sitt jobb."
+          "example_pt": "Ela sentiu que ele a tinha traído.",
+          "example_sv": "Hon kände att han hade svikit henne."
         },
         {
-          "pt": "formação",
-          "sv": "utbildning",
+          "pt": "ciúmes",
+          "sv": "svartsjuka",
           "type": "substantiv",
-          "example_pt": "A empresa oferece formação contínua aos funcionários.",
-          "example_sv": "Företaget erbjuder löpande utbildning för de anställda."
+          "example_pt": "Os ciúmes podem destruir um relacionamento.",
+          "example_sv": "Svartsjuka kan förstöra ett förhållande."
+        },
+        {
+          "pt": "confiança",
+          "sv": "förtroende",
+          "type": "substantiv",
+          "example_pt": "A confiança é a base de qualquer relação.",
+          "example_sv": "Förtroende är grunden i varje relation."
         }
       ]
     }
