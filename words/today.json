@@ -1,186 +1,186 @@
 {
-  "date": "2026-12-06",
+  "date": "2026-12-07",
   "sets": [
     {
-      "theme": "mat och dryck",
+      "theme": "Mat och dryck",
       "words": [
         {
-          "pt": "cogumelo",
-          "sv": "svamp",
+          "pt": "abacate",
+          "sv": "avokado",
           "type": "substantiv",
-          "example_pt": "Eu adoro cogumelos na pizza.",
-          "example_sv": "Jag älskar svamp på pizzan."
+          "example_pt": "O abacate está maduro e pronto para comer.",
+          "example_sv": "Avokadon är mogen och redo att ätas."
         },
         {
-          "pt": "atum",
-          "sv": "tonfisk",
+          "pt": "farinha",
+          "sv": "mjöl",
           "type": "substantiv",
-          "example_pt": "O atum é rico em proteínas.",
-          "example_sv": "Tonfisk är rikt på protein."
+          "example_pt": "Preciso de farinha para fazer o bolo.",
+          "example_sv": "Jag behöver mjöl för att baka kakan."
         },
         {
-          "pt": "pera",
-          "sv": "päron",
+          "pt": "azeitona",
+          "sv": "oliv",
           "type": "substantiv",
-          "example_pt": "Ela comeu uma pera ao pequeno-almoço.",
-          "example_sv": "Hon åt ett päron till frukost."
+          "example_pt": "As azeitonas verdes são muito saborosas.",
+          "example_sv": "De gröna oliverna är mycket smakrika."
         },
         {
-          "pt": "vinagre",
-          "sv": "vinäger",
+          "pt": "leite",
+          "sv": "mjölk",
           "type": "substantiv",
-          "example_pt": "Adiciona vinagre à salada.",
-          "example_sv": "Lägg till vinäger i salladen."
+          "example_pt": "Bebo um copo de leite todas as manhãs.",
+          "example_sv": "Jag dricker ett glas mjölk varje morgon."
         },
         {
-          "pt": "grão-de-bico",
-          "sv": "kikärta",
+          "pt": "pimento",
+          "sv": "paprika",
           "type": "substantiv",
-          "example_pt": "O hummus é feito com grão-de-bico.",
-          "example_sv": "Hummus är gjord av kikärtor."
+          "example_pt": "O pimento vermelho dá cor à salada.",
+          "example_sv": "Den röda paprikan ger färg åt salladen."
         },
         {
-          "pt": "canela",
-          "sv": "kanel",
+          "pt": "ovo",
+          "sv": "ägg",
           "type": "substantiv",
-          "example_pt": "Coloquei canela no café.",
-          "example_sv": "Jag lade kanel i kaffet."
+          "example_pt": "Fritei dois ovos para o pequeno-almoço.",
+          "example_sv": "Jag stekte två ägg till frukost."
         },
         {
-          "pt": "lentilha",
-          "sv": "lins",
+          "pt": "tarte",
+          "sv": "tårta/paj",
           "type": "substantiv",
-          "example_pt": "A sopa de lentilhas é muito nutritiva.",
-          "example_sv": "Linssoppen är mycket näringsrik."
+          "example_pt": "A tarte de maçã cheirava muito bem.",
+          "example_sv": "Äppelpajen doftade mycket gott."
         },
         {
-          "pt": "nata",
-          "sv": "grädde",
+          "pt": "cenoura",
+          "sv": "morot",
           "type": "substantiv",
-          "example_pt": "A receita precisa de nata fresca.",
-          "example_sv": "Receptet behöver färsk grädde."
+          "example_pt": "As cenouras são ricas em vitaminas.",
+          "example_sv": "Morötter är rika på vitaminer."
         }
       ]
     },
     {
-      "theme": "teknik",
+      "theme": "Stad och platser",
       "words": [
         {
-          "pt": "microfone",
-          "sv": "mikrofon",
+          "pt": "ponte",
+          "sv": "bro",
           "type": "substantiv",
-          "example_pt": "O microfone não está a funcionar.",
-          "example_sv": "Mikrofonen fungerar inte."
+          "example_pt": "A ponte sobre o rio foi construída há cem anos.",
+          "example_sv": "Bron över floden byggdes för hundra år sedan."
         },
         {
-          "pt": "servidor",
-          "sv": "server",
+          "pt": "praça",
+          "sv": "torg",
           "type": "substantiv",
-          "example_pt": "O servidor caiu ontem à noite.",
-          "example_sv": "Servern kraschade igår kväll."
+          "example_pt": "Encontramo-nos na praça principal da cidade.",
+          "example_sv": "Vi möts på stadens huvudtorg."
         },
         {
-          "pt": "suporte técnico",
-          "sv": "teknisk support",
+          "pt": "fábrica",
+          "sv": "fabrik",
           "type": "substantiv",
-          "example_pt": "Liguei ao suporte técnico para resolver o problema.",
-          "example_sv": "Jag ringde teknisk support för att lösa problemet."
+          "example_pt": "A fábrica produz automóveis desde 1980.",
+          "example_sv": "Fabriken tillverkar bilar sedan 1980."
         },
         {
-          "pt": "encriptação",
-          "sv": "kryptering",
+          "pt": "cemitério",
+          "sv": "kyrkogård",
           "type": "substantiv",
-          "example_pt": "A encriptação protege os teus dados.",
-          "example_sv": "Kryptering skyddar dina data."
+          "example_pt": "O cemitério fica no extremo norte da cidade.",
+          "example_sv": "Kyrkogården ligger i norra utkanten av staden."
         },
         {
-          "pt": "interface",
-          "sv": "gränssnitt",
+          "pt": "cais",
+          "sv": "kaj",
           "type": "substantiv",
-          "example_pt": "A interface deste programa é muito intuitiva.",
-          "example_sv": "Gränssnittet i det här programmet är mycket intuitivt."
+          "example_pt": "Os pescadores voltaram ao cais ao amanhecer.",
+          "example_sv": "Fiskarna återvände till kajen vid gryningen."
         },
         {
-          "pt": "rede",
-          "sv": "nätverk",
+          "pt": "estádio",
+          "sv": "stadion",
           "type": "substantiv",
-          "example_pt": "A rede está lenta hoje.",
-          "example_sv": "Nätverket är långsamt idag."
+          "example_pt": "O estádio pode receber cinquenta mil pessoas.",
+          "example_sv": "Stadion kan ta emot femtiotusen personer."
         },
         {
-          "pt": "cópia de segurança",
-          "sv": "säkerhetskopia",
+          "pt": "rotunda",
+          "sv": "rondell/cirkulationsplats",
           "type": "substantiv",
-          "example_pt": "Faz sempre uma cópia de segurança dos teus ficheiros.",
-          "example_sv": "Gör alltid en säkerhetskopia av dina filer."
+          "example_pt": "Vira à esquerda na rotunda.",
+          "example_sv": "Sväng vänster i rondellen."
         },
         {
-          "pt": "sensor",
-          "sv": "sensor",
+          "pt": "pastelaria",
+          "sv": "konditori/bageri",
           "type": "substantiv",
-          "example_pt": "O sensor de movimento ativou o alarme.",
-          "example_sv": "Rörelsesensorn aktiverade larmet."
+          "example_pt": "A pastelaria da esquina vende pastéis de nata.",
+          "example_sv": "Konditoriet på hörnet säljer vaniljkrämskakor."
         }
       ]
     },
     {
-      "theme": "familj och relationer",
+      "theme": "Djur",
       "words": [
         {
-          "pt": "madrinha",
-          "sv": "gudmor",
+          "pt": "corvo",
+          "sv": "korp",
           "type": "substantiv",
-          "example_pt": "A minha madrinha ofereceu-me um presente lindo.",
-          "example_sv": "Min gudmor gav mig en fin present."
+          "example_pt": "O corvo pousou no topo da árvore.",
+          "example_sv": "Korpen landade på toppen av trädet."
         },
         {
-          "pt": "enteada",
-          "sv": "styvdotter",
+          "pt": "lobo",
+          "sv": "varg",
           "type": "substantiv",
-          "example_pt": "A enteada dele tem dez anos.",
-          "example_sv": "Hans styvdotter är tio år gammal."
+          "example_pt": "O lobo uivou durante a noite.",
+          "example_sv": "Vargen ylade under natten."
         },
         {
-          "pt": "padrasto",
-          "sv": "styvfar",
+          "pt": "pato",
+          "sv": "anka",
           "type": "substantiv",
-          "example_pt": "O meu padrasto é muito simpático.",
-          "example_sv": "Min styvfar är mycket trevlig."
+          "example_pt": "Os patos nadavam tranquilamente no lago.",
+          "example_sv": "Ankorna simmade lugnt på sjön."
         },
         {
-          "pt": "bisneto",
-          "sv": "barnbarnsbarn",
+          "pt": "raposa",
+          "sv": "räv",
           "type": "substantiv",
-          "example_pt": "A avó ficou feliz ao ver o bisneto.",
-          "example_sv": "Farmor blev glad när hon såg barnbarnsbarnet."
+          "example_pt": "A raposa roubou uma galinha do galinheiro.",
+          "example_sv": "Räven stjal en höna från hönshuset."
         },
         {
-          "pt": "cônjuge",
-          "sv": "make/maka",
+          "pt": "urso",
+          "sv": "björn",
           "type": "substantiv",
-          "example_pt": "O cônjuge deve assinar o documento.",
-          "example_sv": "Make/makan måste skriva under dokumentet."
+          "example_pt": "O urso hibernou durante o inverno.",
+          "example_sv": "Björnen övervintrade under vintern."
         },
         {
-          "pt": "trair",
-          "sv": "svika",
-          "type": "verb",
-          "example_pt": "Ela sentiu que ele a tinha traído.",
-          "example_sv": "Hon kände att han hade svikit henne."
+          "pt": "cobra",
+          "sv": "orm",
+          "type": "substantiv",
+          "example_pt": "A cobra deslizou pela pedra quente.",
+          "example_sv": "Ormen gled över den varma stenen."
         },
         {
-          "pt": "ciúmes",
-          "sv": "svartsjuka",
+          "pt": "aguia",
+          "sv": "örn",
           "type": "substantiv",
-          "example_pt": "Os ciúmes podem destruir um relacionamento.",
-          "example_sv": "Svartsjuka kan förstöra ett förhållande."
+          "example_pt": "A águia sobrevoou as montanhas com elegância.",
+          "example_sv": "Örnen svävade elegant över bergen."
         },
         {
-          "pt": "confiança",
-          "sv": "förtroende",
+          "pt": "sapo",
+          "sv": "groda",
           "type": "substantiv",
-          "example_pt": "A confiança é a base de qualquer relação.",
-          "example_sv": "Förtroende är grunden i varje relation."
+          "example_pt": "O sapo saltou para dentro do charco.",
+          "example_sv": "Grodan hoppade ner i pölen."
         }
       ]
     }

@@ -1,0 +1,188 @@
+{
+  "date": "2026-12-07",
+  "sets": [
+    {
+      "theme": "Mat och dryck",
+      "words": [
+        {
+          "pt": "abacate",
+          "sv": "avokado",
+          "type": "substantiv",
+          "example_pt": "O abacate está maduro e pronto para comer.",
+          "example_sv": "Avokadon är mogen och redo att ätas."
+        },
+        {
+          "pt": "farinha",
+          "sv": "mjöl",
+          "type": "substantiv",
+          "example_pt": "Preciso de farinha para fazer o bolo.",
+          "example_sv": "Jag behöver mjöl för att baka kakan."
+        },
+        {
+          "pt": "azeitona",
+          "sv": "oliv",
+          "type": "substantiv",
+          "example_pt": "As azeitonas verdes são muito saborosas.",
+          "example_sv": "De gröna oliverna är mycket smakrika."
+        },
+        {
+          "pt": "leite",
+          "sv": "mjölk",
+          "type": "substantiv",
+          "example_pt": "Bebo um copo de leite todas as manhãs.",
+          "example_sv": "Jag dricker ett glas mjölk varje morgon."
+        },
+        {
+          "pt": "pimento",
+          "sv": "paprika",
+          "type": "substantiv",
+          "example_pt": "O pimento vermelho dá cor à salada.",
+          "example_sv": "Den röda paprikan ger färg åt salladen."
+        },
+        {
+          "pt": "ovo",
+          "sv": "ägg",
+          "type": "substantiv",
+          "example_pt": "Fritei dois ovos para o pequeno-almoço.",
+          "example_sv": "Jag stekte två ägg till frukost."
+        },
+        {
+          "pt": "tarte",
+          "sv": "tårta/paj",
+          "type": "substantiv",
+          "example_pt": "A tarte de maçã cheirava muito bem.",
+          "example_sv": "Äppelpajen doftade mycket gott."
+        },
+        {
+          "pt": "cenoura",
+          "sv": "morot",
+          "type": "substantiv",
+          "example_pt": "As cenouras são ricas em vitaminas.",
+          "example_sv": "Morötter är rika på vitaminer."
+        }
+      ]
+    },
+    {
+      "theme": "Stad och platser",
+      "words": [
+        {
+          "pt": "ponte",
+          "sv": "bro",
+          "type": "substantiv",
+          "example_pt": "A ponte sobre o rio foi construída há cem anos.",
+          "example_sv": "Bron över floden byggdes för hundra år sedan."
+        },
+        {
+          "pt": "praça",
+          "sv": "torg",
+          "type": "substantiv",
+          "example_pt": "Encontramo-nos na praça principal da cidade.",
+          "example_sv": "Vi möts på stadens huvudtorg."
+        },
+        {
+          "pt": "fábrica",
+          "sv": "fabrik",
+          "type": "substantiv",
+          "example_pt": "A fábrica produz automóveis desde 1980.",
+          "example_sv": "Fabriken tillverkar bilar sedan 1980."
+        },
+        {
+          "pt": "cemitério",
+          "sv": "kyrkogård",
+          "type": "substantiv",
+          "example_pt": "O cemitério fica no extremo norte da cidade.",
+          "example_sv": "Kyrkogården ligger i norra utkanten av staden."
+        },
+        {
+          "pt": "cais",
+          "sv": "kaj",
+          "type": "substantiv",
+          "example_pt": "Os pescadores voltaram ao cais ao amanhecer.",
+          "example_sv": "Fiskarna återvände till kajen vid gryningen."
+        },
+        {
+          "pt": "estádio",
+          "sv": "stadion",
+          "type": "substantiv",
+          "example_pt": "O estádio pode receber cinquenta mil pessoas.",
+          "example_sv": "Stadion kan ta emot femtiotusen personer."
+        },
+        {
+          "pt": "rotunda",
+          "sv": "rondell/cirkulationsplats",
+          "type": "substantiv",
+          "example_pt": "Vira à esquerda na rotunda.",
+          "example_sv": "Sväng vänster i rondellen."
+        },
+        {
+          "pt": "pastelaria",
+          "sv": "konditori/bageri",
+          "type": "substantiv",
+          "example_pt": "A pastelaria da esquina vende pastéis de nata.",
+          "example_sv": "Konditoriet på hörnet säljer vaniljkrämskakor."
+        }
+      ]
+    },
+    {
+      "theme": "Djur",
+      "words": [
+        {
+          "pt": "corvo",
+          "sv": "korp",
+          "type": "substantiv",
+          "example_pt": "O corvo pousou no topo da árvore.",
+          "example_sv": "Korpen landade på toppen av trädet."
+        },
+        {
+          "pt": "lobo",
+          "sv": "varg",
+          "type": "substantiv",
+          "example_pt": "O lobo uivou durante a noite.",
+          "example_sv": "Vargen ylade under natten."
+        },
+        {
+          "pt": "pato",
+          "sv": "anka",
+          "type": "substantiv",
+          "example_pt": "Os patos nadavam tranquilamente no lago.",
+          "example_sv": "Ankorna simmade lugnt på sjön."
+        },
+        {
+          "pt": "raposa",
+          "sv": "räv",
+          "type": "substantiv",
+          "example_pt": "A raposa roubou uma galinha do galinheiro.",
+          "example_sv": "Räven stjal en höna från hönshuset."
+        },
+        {
+          "pt": "urso",
+          "sv": "björn",
+          "type": "substantiv",
+          "example_pt": "O urso hibernou durante o inverno.",
+          "example_sv": "Björnen övervintrade under vintern."
+        },
+        {
+          "pt": "cobra",
+          "sv": "orm",
+          "type": "substantiv",
+          "example_pt": "A cobra deslizou pela pedra quente.",
+          "example_sv": "Ormen gled över den varma stenen."
+        },
+        {
+          "pt": "aguia",
+          "sv": "örn",
+          "type": "substantiv",
+          "example_pt": "A águia sobrevoou as montanhas com elegância.",
+          "example_sv": "Örnen svävade elegant över bergen."
+        },
+        {
+          "pt": "sapo",
+          "sv": "groda",
+          "type": "substantiv",
+          "example_pt": "O sapo saltou para dentro do charco.",
+          "example_sv": "Grodan hoppade ner i pölen."
+        }
+      ]
+    }
+  ]
+}
