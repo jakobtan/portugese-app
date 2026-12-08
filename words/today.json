@@ -1,186 +1,186 @@
 {
-  "date": "2026-12-07",
+  "date": "2026-12-08",
   "sets": [
     {
       "theme": "Mat och dryck",
       "words": [
         {
-          "pt": "abacate",
-          "sv": "avokado",
+          "pt": "morango",
+          "sv": "jordgubbe",
           "type": "substantiv",
-          "example_pt": "O abacate está maduro e pronto para comer.",
-          "example_sv": "Avokadon är mogen och redo att ätas."
+          "example_pt": "Eu como morangos no verão.",
+          "example_sv": "Jag äter jordgubbar på sommaren."
         },
         {
-          "pt": "farinha",
-          "sv": "mjöl",
+          "pt": "alheira",
+          "sv": "vitlökskorv",
           "type": "substantiv",
-          "example_pt": "Preciso de farinha para fazer o bolo.",
-          "example_sv": "Jag behöver mjöl för att baka kakan."
+          "example_pt": "A alheira é um prato típico português.",
+          "example_sv": "Vitlökskorven är en typisk portugisisk rätt."
         },
         {
-          "pt": "azeitona",
-          "sv": "oliv",
+          "pt": "feijão",
+          "sv": "böna",
           "type": "substantiv",
-          "example_pt": "As azeitonas verdes são muito saborosas.",
-          "example_sv": "De gröna oliverna är mycket smakrika."
+          "example_pt": "O feijão é rico em proteína.",
+          "example_sv": "Bönan är rik på protein."
         },
         {
-          "pt": "leite",
-          "sv": "mjölk",
+          "pt": "torrada",
+          "sv": "rostat bröd",
           "type": "substantiv",
-          "example_pt": "Bebo um copo de leite todas as manhãs.",
-          "example_sv": "Jag dricker ett glas mjölk varje morgon."
+          "example_pt": "Quero uma torrada com manteiga ao pequeno-almoço.",
+          "example_sv": "Jag vill ha rostat bröd med smör till frukost."
         },
         {
-          "pt": "pimento",
-          "sv": "paprika",
+          "pt": "requeijão",
+          "sv": "färskost",
           "type": "substantiv",
-          "example_pt": "O pimento vermelho dá cor à salada.",
-          "example_sv": "Den röda paprikan ger färg åt salladen."
+          "example_pt": "O requeijão é suave e cremoso.",
+          "example_sv": "Färskosten är mild och krämig."
         },
         {
-          "pt": "ovo",
-          "sv": "ägg",
+          "pt": "sardinhas",
+          "sv": "sardiner",
           "type": "substantiv",
-          "example_pt": "Fritei dois ovos para o pequeno-almoço.",
-          "example_sv": "Jag stekte två ägg till frukost."
+          "example_pt": "As sardinhas grelhadas são deliciosas.",
+          "example_sv": "Grillad sardiner är läckra."
         },
         {
-          "pt": "tarte",
-          "sv": "tårta/paj",
+          "pt": "papaia",
+          "sv": "papaya",
           "type": "substantiv",
-          "example_pt": "A tarte de maçã cheirava muito bem.",
-          "example_sv": "Äppelpajen doftade mycket gott."
+          "example_pt": "A papaia tem um sabor tropical.",
+          "example_sv": "Papayan har en tropisk smak."
         },
         {
-          "pt": "cenoura",
-          "sv": "morot",
+          "pt": "água com gás",
+          "sv": "kolsyrat vatten",
           "type": "substantiv",
-          "example_pt": "As cenouras são ricas em vitaminas.",
-          "example_sv": "Morötter är rika på vitaminer."
+          "example_pt": "Prefiro água com gás ao refrigerante.",
+          "example_sv": "Jag föredrar kolsyrat vatten framför läsk."
         }
       ]
     },
     {
-      "theme": "Stad och platser",
+      "theme": "Arbete och karriär",
       "words": [
         {
-          "pt": "ponte",
-          "sv": "bro",
+          "pt": "prazo",
+          "sv": "deadline",
           "type": "substantiv",
-          "example_pt": "A ponte sobre o rio foi construída há cem anos.",
-          "example_sv": "Bron över floden byggdes för hundra år sedan."
+          "example_pt": "Temos de cumprir o prazo amanhã.",
+          "example_sv": "Vi måste hålla deadline imorgon."
         },
         {
-          "pt": "praça",
-          "sv": "torg",
+          "pt": "auditoria",
+          "sv": "revision",
           "type": "substantiv",
-          "example_pt": "Encontramo-nos na praça principal da cidade.",
-          "example_sv": "Vi möts på stadens huvudtorg."
+          "example_pt": "A empresa passa por uma auditoria anual.",
+          "example_sv": "Företaget genomgår en årlig revision."
         },
         {
-          "pt": "fábrica",
-          "sv": "fabrik",
+          "pt": "orçamento",
+          "sv": "budget",
           "type": "substantiv",
-          "example_pt": "A fábrica produz automóveis desde 1980.",
-          "example_sv": "Fabriken tillverkar bilar sedan 1980."
+          "example_pt": "O orçamento para o próximo ano foi aprovado.",
+          "example_sv": "Budgeten för nästa år godkändes."
         },
         {
-          "pt": "cemitério",
-          "sv": "kyrkogård",
+          "pt": "licença de maternidade",
+          "sv": "mammaledighet",
           "type": "substantiv",
-          "example_pt": "O cemitério fica no extremo norte da cidade.",
-          "example_sv": "Kyrkogården ligger i norra utkanten av staden."
+          "example_pt": "Ela está de licença de maternidade há três meses.",
+          "example_sv": "Hon har varit på mammaledighet i tre månader."
         },
         {
-          "pt": "cais",
-          "sv": "kaj",
-          "type": "substantiv",
-          "example_pt": "Os pescadores voltaram ao cais ao amanhecer.",
-          "example_sv": "Fiskarna återvände till kajen vid gryningen."
+          "pt": "negociar",
+          "sv": "förhandla",
+          "type": "verb",
+          "example_pt": "Precisamos de negociar um novo contrato.",
+          "example_sv": "Vi behöver förhandla om ett nytt kontrakt."
         },
         {
-          "pt": "estádio",
-          "sv": "stadion",
+          "pt": "empreendedor",
+          "sv": "entreprenör",
           "type": "substantiv",
-          "example_pt": "O estádio pode receber cinquenta mil pessoas.",
-          "example_sv": "Stadion kan ta emot femtiotusen personer."
+          "example_pt": "Ele é um empreendedor de sucesso.",
+          "example_sv": "Han är en framgångsrik entreprenör."
         },
         {
-          "pt": "rotunda",
-          "sv": "rondell/cirkulationsplats",
+          "pt": "turno",
+          "sv": "skift",
           "type": "substantiv",
-          "example_pt": "Vira à esquerda na rotunda.",
-          "example_sv": "Sväng vänster i rondellen."
+          "example_pt": "Trabalho no turno da noite esta semana.",
+          "example_sv": "Jag jobbar nattskift den här veckan."
         },
         {
-          "pt": "pastelaria",
-          "sv": "konditori/bageri",
+          "pt": "reconhecimento",
+          "sv": "erkännande",
           "type": "substantiv",
-          "example_pt": "A pastelaria da esquina vende pastéis de nata.",
-          "example_sv": "Konditoriet på hörnet säljer vaniljkrämskakor."
+          "example_pt": "O seu trabalho merece reconhecimento.",
+          "example_sv": "Hans arbete förtjänar erkännande."
         }
       ]
     },
     {
-      "theme": "Djur",
+      "theme": "Kläder och mode",
       "words": [
         {
-          "pt": "corvo",
-          "sv": "korp",
+          "pt": "gravata",
+          "sv": "slips",
           "type": "substantiv",
-          "example_pt": "O corvo pousou no topo da árvore.",
-          "example_sv": "Korpen landade på toppen av trädet."
+          "example_pt": "Ele usa gravata todos os dias no trabalho.",
+          "example_sv": "Han bär slips varje dag på jobbet."
         },
         {
-          "pt": "lobo",
-          "sv": "varg",
+          "pt": "saia",
+          "sv": "kjol",
           "type": "substantiv",
-          "example_pt": "O lobo uivou durante a noite.",
-          "example_sv": "Vargen ylade under natten."
+          "example_pt": "Ela comprou uma saia nova para a festa.",
+          "example_sv": "Hon köpte en ny kjol till festen."
         },
         {
-          "pt": "pato",
-          "sv": "anka",
+          "pt": "sandálias",
+          "sv": "sandaler",
           "type": "substantiv",
-          "example_pt": "Os patos nadavam tranquilamente no lago.",
-          "example_sv": "Ankorna simmade lugnt på sjön."
+          "example_pt": "No verão uso sempre sandálias.",
+          "example_sv": "På sommaren använder jag alltid sandaler."
         },
         {
-          "pt": "raposa",
-          "sv": "räv",
+          "pt": "fato",
+          "sv": "kostym",
           "type": "substantiv",
-          "example_pt": "A raposa roubou uma galinha do galinheiro.",
-          "example_sv": "Räven stjal en höna från hönshuset."
+          "example_pt": "Ele vestiu o fato para a entrevista.",
+          "example_sv": "Han tog på sig kostymen till intervjun."
         },
         {
-          "pt": "urso",
-          "sv": "björn",
+          "pt": "cinto",
+          "sv": "bälte",
           "type": "substantiv",
-          "example_pt": "O urso hibernou durante o inverno.",
-          "example_sv": "Björnen övervintrade under vintern."
+          "example_pt": "O cinto combina com os sapatos.",
+          "example_sv": "Bältet matchar skorna."
         },
         {
-          "pt": "cobra",
-          "sv": "orm",
+          "pt": "chapéu",
+          "sv": "hatt",
           "type": "substantiv",
-          "example_pt": "A cobra deslizou pela pedra quente.",
-          "example_sv": "Ormen gled över den varma stenen."
+          "example_pt": "Ela usa chapéu quando está sol.",
+          "example_sv": "Hon bär hatt när det är soligt."
         },
         {
-          "pt": "aguia",
-          "sv": "örn",
+          "pt": "meias",
+          "sv": "strumpor",
           "type": "substantiv",
-          "example_pt": "A águia sobrevoou as montanhas com elegância.",
-          "example_sv": "Örnen svävade elegant över bergen."
+          "example_pt": "Esqueci-me de pôr meias hoje.",
+          "example_sv": "Jag glömde att ta på mig strumpor idag."
         },
         {
-          "pt": "sapo",
-          "sv": "groda",
+          "pt": "camisa",
+          "sv": "skjorta",
           "type": "substantiv",
-          "example_pt": "O sapo saltou para dentro do charco.",
-          "example_sv": "Grodan hoppade ner i pölen."
+          "example_pt": "Esta camisa é de algodão puro.",
+          "example_sv": "Den här skjortan är av ren bomull."
         }
       ]
     }
