@@ -1,0 +1,188 @@
+{
+  "date": "2026-12-09",
+  "sets": [
+    {
+      "theme": "Teknik",
+      "words": [
+        {
+          "pt": "ecrã",
+          "sv": "skärm",
+          "type": "substantiv",
+          "example_pt": "O ecrã do meu telemóvel está partido.",
+          "example_sv": "Skärmen på min mobiltelefon är trasig."
+        },
+        {
+          "pt": "aplicação",
+          "sv": "app/applikation",
+          "type": "substantiv",
+          "example_pt": "Descarreguei uma nova aplicação para aprender português.",
+          "example_sv": "Jag laddade ner en ny app för att lära mig portugisiska."
+        },
+        {
+          "pt": "bluetooth",
+          "sv": "bluetooth",
+          "type": "substantiv",
+          "example_pt": "Liga os auscultadores pelo bluetooth.",
+          "example_sv": "Anslut hörlurarna via bluetooth."
+        },
+        {
+          "pt": "bateria",
+          "sv": "batteri",
+          "type": "substantiv",
+          "example_pt": "A bateria do meu portátil está quase esgotada.",
+          "example_sv": "Batteriet i min bärbara dator är nästan slut."
+        },
+        {
+          "pt": "programar",
+          "sv": "programmera",
+          "type": "verb",
+          "example_pt": "Ele aprendeu a programar quando tinha quinze anos.",
+          "example_sv": "Han lärde sig att programmera när han var femton år."
+        },
+        {
+          "pt": "ligação",
+          "sv": "anslutning/uppkoppling",
+          "type": "substantiv",
+          "example_pt": "A ligação à internet está muito lenta hoje.",
+          "example_sv": "Internetanslutningen är väldigt långsam idag."
+        },
+        {
+          "pt": "ficheiro",
+          "sv": "fil",
+          "type": "substantiv",
+          "example_pt": "Envia-me o ficheiro por correio eletrónico.",
+          "example_sv": "Skicka filen till mig via e-post."
+        },
+        {
+          "pt": "impressora",
+          "sv": "skrivare",
+          "type": "substantiv",
+          "example_pt": "A impressora ficou sem tinta.",
+          "example_sv": "Skrivaren tog slut på bläck."
+        }
+      ]
+    },
+    {
+      "theme": "Tid och datum",
+      "words": [
+        {
+          "pt": "século",
+          "sv": "århundrade",
+          "type": "substantiv",
+          "example_pt": "Estamos no século vinte e um.",
+          "example_sv": "Vi befinner oss i det tjugoförsta århundradet."
+        },
+        {
+          "pt": "quinzena",
+          "sv": "fjortondagarsperiod/två veckor",
+          "type": "substantiv",
+          "example_pt": "O projeto dura uma quinzena.",
+          "example_sv": "Projektet varar i två veckor."
+        },
+        {
+          "pt": "madrugada",
+          "sv": "tidig morgon/gryning",
+          "type": "substantiv",
+          "example_pt": "Ele chegou a casa de madrugada.",
+          "example_sv": "Han kom hem tidigt på morgonen."
+        },
+        {
+          "pt": "anoitecer",
+          "sv": "skymning/när det skymmer",
+          "type": "substantiv",
+          "example_pt": "Vamos jantar ao anoitecer.",
+          "example_sv": "Vi ska äta middag i skymningen."
+        },
+        {
+          "pt": "calendário",
+          "sv": "kalender",
+          "type": "substantiv",
+          "example_pt": "Verifica o calendário para ver quando é a reunião.",
+          "example_sv": "Kolla i kalendern för att se när mötet är."
+        },
+        {
+          "pt": "fuso horário",
+          "sv": "tidszon",
+          "type": "substantiv",
+          "example_pt": "Portugal e a Suécia têm fusos horários diferentes.",
+          "example_sv": "Portugal och Sverige har olika tidszoner."
+        },
+        {
+          "pt": "bissemanalmente",
+          "sv": "två gånger i veckan",
+          "type": "fras",
+          "example_pt": "Faço exercício bissemanalmente para me manter saudável.",
+          "example_sv": "Jag tränar två gånger i veckan för att hålla mig frisk."
+        },
+        {
+          "pt": "prazo limite",
+          "sv": "sista deadline/tidsgräns",
+          "type": "substantiv",
+          "example_pt": "O prazo limite para a entrega é amanhã.",
+          "example_sv": "Sista inlämningsdagen är imorgon."
+        }
+      ]
+    },
+    {
+      "theme": "Kropp och hälsa",
+      "words": [
+        {
+          "pt": "joelho",
+          "sv": "knä",
+          "type": "substantiv",
+          "example_pt": "Ele magoou o joelho a jogar futebol.",
+          "example_sv": "Han skadade knät när han spelade fotboll."
+        },
+        {
+          "pt": "coluna vertebral",
+          "sv": "ryggrad",
+          "type": "substantiv",
+          "example_pt": "É importante ter uma boa postura para a coluna vertebral.",
+          "example_sv": "Det är viktigt att ha en bra hållning för ryggraden."
+        },
+        {
+          "pt": "alergia",
+          "sv": "allergi",
+          "type": "substantiv",
+          "example_pt": "Tenho alergia ao pólen na primavera.",
+          "example_sv": "Jag har pollenallergi på våren."
+        },
+        {
+          "pt": "comprimido",
+          "sv": "tablett/piller",
+          "type": "substantiv",
+          "example_pt": "O médico receitou-me um comprimido para a dor de cabeça.",
+          "example_sv": "Läkaren ordinerade en tablett mot huvudvärken."
+        },
+        {
+          "pt": "respirar",
+          "sv": "andas",
+          "type": "verb",
+          "example_pt": "Respira fundo e relaxa.",
+          "example_sv": "Andas djupt och slappna av."
+        },
+        {
+          "pt": "consulta",
+          "sv": "läkarbesök/konsultation",
+          "type": "substantiv",
+          "example_pt": "Tenho uma consulta no médico na sexta-feira.",
+          "example_sv": "Jag har ett läkarbesök på fredag."
+        },
+        {
+          "pt": "ferida",
+          "sv": "sår/skada",
+          "type": "substantiv",
+          "example_pt": "A ferida no braço está a cicatrizar bem.",
+          "example_sv": "Såret på armen läker bra."
+        },
+        {
+          "pt": "dieta",
+          "sv": "diet/kost",
+          "type": "substantiv",
+          "example_pt": "O médico recomendou uma dieta equilibrada.",
+          "example_sv": "Läkaren rekommenderade en balanserad kost."
+        }
+      ]
+    }
+  ]
+}
