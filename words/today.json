@@ -1,186 +1,186 @@
 {
-  "date": "2026-12-09",
+  "date": "2026-12-10",
   "sets": [
     {
-      "theme": "Teknik",
+      "theme": "natur och väder",
       "words": [
         {
-          "pt": "ecrã",
-          "sv": "skärm",
+          "pt": "vulcão",
+          "sv": "vulkan",
           "type": "substantiv",
-          "example_pt": "O ecrã do meu telemóvel está partido.",
-          "example_sv": "Skärmen på min mobiltelefon är trasig."
+          "example_pt": "O vulcão entrou em erupção ontem.",
+          "example_sv": "Vulkanen utbröt igår."
         },
         {
-          "pt": "aplicação",
-          "sv": "app/applikation",
+          "pt": "pântano",
+          "sv": "kärr",
           "type": "substantiv",
-          "example_pt": "Descarreguei uma nova aplicação para aprender português.",
-          "example_sv": "Jag laddade ner en ny app för att lära mig portugisiska."
+          "example_pt": "O pântano está cheio de vida selvagem.",
+          "example_sv": "Kärret är fullt av vilda djur."
         },
         {
-          "pt": "bluetooth",
-          "sv": "bluetooth",
+          "pt": "cume",
+          "sv": "bergstoppar",
           "type": "substantiv",
-          "example_pt": "Liga os auscultadores pelo bluetooth.",
-          "example_sv": "Anslut hörlurarna via bluetooth."
+          "example_pt": "Chegámos ao cume da montanha ao meio-dia.",
+          "example_sv": "Vi nådde bergtoppen vid middagstid."
         },
         {
-          "pt": "bateria",
-          "sv": "batteri",
+          "pt": "brisa",
+          "sv": "bris",
           "type": "substantiv",
-          "example_pt": "A bateria do meu portátil está quase esgotada.",
-          "example_sv": "Batteriet i min bärbara dator är nästan slut."
+          "example_pt": "Sinto uma brisa fresca vinda do mar.",
+          "example_sv": "Jag känner en sval bris från havet."
         },
         {
-          "pt": "programar",
-          "sv": "programmera",
-          "type": "verb",
-          "example_pt": "Ele aprendeu a programar quando tinha quinze anos.",
-          "example_sv": "Han lärde sig att programmera när han var femton år."
+          "pt": "geada",
+          "sv": "frost",
+          "type": "substantiv",
+          "example_pt": "A geada cobriu o jardim esta manhã.",
+          "example_sv": "Frosten täckte trädgården i morse."
         },
         {
-          "pt": "ligação",
-          "sv": "anslutning/uppkoppling",
+          "pt": "relâmpago",
+          "sv": "blixt",
           "type": "substantiv",
-          "example_pt": "A ligação à internet está muito lenta hoje.",
-          "example_sv": "Internetanslutningen är väldigt långsam idag."
+          "example_pt": "O relâmpago iluminou o céu escuro.",
+          "example_sv": "Blixten lyste upp den mörka himlen."
         },
         {
-          "pt": "ficheiro",
-          "sv": "fil",
+          "pt": "seca",
+          "sv": "torka",
           "type": "substantiv",
-          "example_pt": "Envia-me o ficheiro por correio eletrónico.",
-          "example_sv": "Skicka filen till mig via e-post."
+          "example_pt": "A seca destruiu as colheitas este ano.",
+          "example_sv": "Torkan förstörde skördarna i år."
         },
         {
-          "pt": "impressora",
-          "sv": "skrivare",
+          "pt": "vale",
+          "sv": "dal",
           "type": "substantiv",
-          "example_pt": "A impressora ficou sem tinta.",
-          "example_sv": "Skrivaren tog slut på bläck."
+          "example_pt": "O vale verde ficava entre duas montanhas.",
+          "example_sv": "Den gröna dalen låg mellan två berg."
         }
       ]
     },
     {
-      "theme": "Tid och datum",
+      "theme": "stad och platser",
       "words": [
         {
-          "pt": "século",
-          "sv": "århundrade",
+          "pt": "armazém",
+          "sv": "lagerbyggnad",
           "type": "substantiv",
-          "example_pt": "Estamos no século vinte e um.",
-          "example_sv": "Vi befinner oss i det tjugoförsta århundradet."
+          "example_pt": "O armazém antigo foi convertido em apartamentos.",
+          "example_sv": "Den gamla lagerbyggnaden omvandlades till lägenheter."
         },
         {
-          "pt": "quinzena",
-          "sv": "fjortondagarsperiod/två veckor",
+          "pt": "calçada",
+          "sv": "trottoir",
           "type": "substantiv",
-          "example_pt": "O projeto dura uma quinzena.",
-          "example_sv": "Projektet varar i två veckor."
+          "example_pt": "As crianças brincam na calçada em frente à escola.",
+          "example_sv": "Barnen leker på trottoaren framför skolan."
         },
         {
-          "pt": "madrugada",
-          "sv": "tidig morgon/gryning",
+          "pt": "jardim botânico",
+          "sv": "botanisk trädgård",
           "type": "substantiv",
-          "example_pt": "Ele chegou a casa de madrugada.",
-          "example_sv": "Han kom hem tidigt på morgonen."
+          "example_pt": "Visitámos o jardim botânico no fim de semana.",
+          "example_sv": "Vi besökte den botaniska trädgården i helgen."
         },
         {
-          "pt": "anoitecer",
-          "sv": "skymning/när det skymmer",
+          "pt": "câmara municipal",
+          "sv": "stadshus",
           "type": "substantiv",
-          "example_pt": "Vamos jantar ao anoitecer.",
-          "example_sv": "Vi ska äta middag i skymningen."
+          "example_pt": "A câmara municipal fica no centro da cidade.",
+          "example_sv": "Stadshuset ligger i stadens centrum."
         },
         {
-          "pt": "calendário",
-          "sv": "kalender",
+          "pt": "anfiteatro",
+          "sv": "amfiteater",
           "type": "substantiv",
-          "example_pt": "Verifica o calendário para ver quando é a reunião.",
-          "example_sv": "Kolla i kalendern för att se när mötet är."
+          "example_pt": "O espetáculo foi realizado num anfiteatro ao ar livre.",
+          "example_sv": "Föreställningen hölls i en amfiteater utomhus."
         },
         {
-          "pt": "fuso horário",
-          "sv": "tidszon",
+          "pt": "esquina",
+          "sv": "gathörn",
           "type": "substantiv",
-          "example_pt": "Portugal e a Suécia têm fusos horários diferentes.",
-          "example_sv": "Portugal och Sverige har olika tidszoner."
+          "example_pt": "Encontramo-nos na esquina às três da tarde.",
+          "example_sv": "Vi möts på gathörnet klockan tre på eftermiddagen."
         },
         {
-          "pt": "bissemanalmente",
-          "sv": "två gånger i veckan",
-          "type": "fras",
-          "example_pt": "Faço exercício bissemanalmente para me manter saudável.",
-          "example_sv": "Jag tränar två gånger i veckan för att hålla mig frisk."
+          "pt": "habitação",
+          "sv": "bostad",
+          "type": "substantiv",
+          "example_pt": "O custo da habitação aumentou muito este ano.",
+          "example_sv": "Boendekostnaderna ökade mycket i år."
         },
         {
-          "pt": "prazo limite",
-          "sv": "sista deadline/tidsgräns",
+          "pt": "ateragem",
+          "sv": "landningsbana",
           "type": "substantiv",
-          "example_pt": "O prazo limite para a entrega é amanhã.",
-          "example_sv": "Sista inlämningsdagen är imorgon."
+          "example_pt": "O avião pousou na ateragem principal do aeroporto.",
+          "example_sv": "Flygplanet landade på flygplatsens huvudlandningsbana."
         }
       ]
     },
     {
-      "theme": "Kropp och hälsa",
+      "theme": "sport och fritid",
       "words": [
         {
-          "pt": "joelho",
-          "sv": "knä",
+          "pt": "alpinismo",
+          "sv": "bergsklättring",
           "type": "substantiv",
-          "example_pt": "Ele magoou o joelho a jogar futebol.",
-          "example_sv": "Han skadade knät när han spelade fotboll."
+          "example_pt": "O alpinismo exige muito treino físico.",
+          "example_sv": "Bergsklättring kräver mycket fysisk träning."
         },
         {
-          "pt": "coluna vertebral",
-          "sv": "ryggrad",
-          "type": "substantiv",
-          "example_pt": "É importante ter uma boa postura para a coluna vertebral.",
-          "example_sv": "Det är viktigt att ha en bra hållning för ryggraden."
-        },
-        {
-          "pt": "alergia",
-          "sv": "allergi",
-          "type": "substantiv",
-          "example_pt": "Tenho alergia ao pólen na primavera.",
-          "example_sv": "Jag har pollenallergi på våren."
-        },
-        {
-          "pt": "comprimido",
-          "sv": "tablett/piller",
-          "type": "substantiv",
-          "example_pt": "O médico receitou-me um comprimido para a dor de cabeça.",
-          "example_sv": "Läkaren ordinerade en tablett mot huvudvärken."
-        },
-        {
-          "pt": "respirar",
-          "sv": "andas",
+          "pt": "acampar",
+          "sv": "campa",
           "type": "verb",
-          "example_pt": "Respira fundo e relaxa.",
-          "example_sv": "Andas djupt och slappna av."
+          "example_pt": "Gostamos de acampar no verão.",
+          "example_sv": "Vi gillar att campa på sommaren."
         },
         {
-          "pt": "consulta",
-          "sv": "läkarbesök/konsultation",
+          "pt": "torneio",
+          "sv": "turnering",
           "type": "substantiv",
-          "example_pt": "Tenho uma consulta no médico na sexta-feira.",
-          "example_sv": "Jag har ett läkarbesök på fredag."
+          "example_pt": "A equipa ganhou o torneio regional.",
+          "example_sv": "Laget vann den regionala turneringen."
         },
         {
-          "pt": "ferida",
-          "sv": "sår/skada",
+          "pt": "árbitro",
+          "sv": "domare",
           "type": "substantiv",
-          "example_pt": "A ferida no braço está a cicatrizar bem.",
-          "example_sv": "Såret på armen läker bra."
+          "example_pt": "O árbitro apitou o fim do jogo.",
+          "example_sv": "Domaren blåste av matchens slut."
         },
         {
-          "pt": "dieta",
-          "sv": "diet/kost",
+          "pt": "tabuleiro",
+          "sv": "bräda",
           "type": "substantiv",
-          "example_pt": "O médico recomendou uma dieta equilibrada.",
-          "example_sv": "Läkaren rekommenderade en balanserad kost."
+          "example_pt": "Jogámos xadrez num tabuleiro de madeira.",
+          "example_sv": "Vi spelade schack på en träbräda."
+        },
+        {
+          "pt": "treinar",
+          "sv": "träna",
+          "type": "verb",
+          "example_pt": "Ele treina todos os dias de manhã.",
+          "example_sv": "Han tränar varje morgon."
+        },
+        {
+          "pt": "classificação",
+          "sv": "ranglista",
+          "type": "substantiv",
+          "example_pt": "A nossa equipa subiu na classificação esta semana.",
+          "example_sv": "Vårt lag klättrade i ranglistan den här veckan."
+        },
+        {
+          "pt": "desportista",
+          "sv": "idrottare",
+          "type": "substantiv",
+          "example_pt": "Ela é uma desportista muito talentosa.",
+          "example_sv": "Hon är en mycket talangfull idrottare."
         }
       ]
     }

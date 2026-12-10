@@ -1,0 +1,188 @@
+{
+  "date": "2026-12-10",
+  "sets": [
+    {
+      "theme": "natur och väder",
+      "words": [
+        {
+          "pt": "vulcão",
+          "sv": "vulkan",
+          "type": "substantiv",
+          "example_pt": "O vulcão entrou em erupção ontem.",
+          "example_sv": "Vulkanen utbröt igår."
+        },
+        {
+          "pt": "pântano",
+          "sv": "kärr",
+          "type": "substantiv",
+          "example_pt": "O pântano está cheio de vida selvagem.",
+          "example_sv": "Kärret är fullt av vilda djur."
+        },
+        {
+          "pt": "cume",
+          "sv": "bergstoppar",
+          "type": "substantiv",
+          "example_pt": "Chegámos ao cume da montanha ao meio-dia.",
+          "example_sv": "Vi nådde bergtoppen vid middagstid."
+        },
+        {
+          "pt": "brisa",
+          "sv": "bris",
+          "type": "substantiv",
+          "example_pt": "Sinto uma brisa fresca vinda do mar.",
+          "example_sv": "Jag känner en sval bris från havet."
+        },
+        {
+          "pt": "geada",
+          "sv": "frost",
+          "type": "substantiv",
+          "example_pt": "A geada cobriu o jardim esta manhã.",
+          "example_sv": "Frosten täckte trädgården i morse."
+        },
+        {
+          "pt": "relâmpago",
+          "sv": "blixt",
+          "type": "substantiv",
+          "example_pt": "O relâmpago iluminou o céu escuro.",
+          "example_sv": "Blixten lyste upp den mörka himlen."
+        },
+        {
+          "pt": "seca",
+          "sv": "torka",
+          "type": "substantiv",
+          "example_pt": "A seca destruiu as colheitas este ano.",
+          "example_sv": "Torkan förstörde skördarna i år."
+        },
+        {
+          "pt": "vale",
+          "sv": "dal",
+          "type": "substantiv",
+          "example_pt": "O vale verde ficava entre duas montanhas.",
+          "example_sv": "Den gröna dalen låg mellan två berg."
+        }
+      ]
+    },
+    {
+      "theme": "stad och platser",
+      "words": [
+        {
+          "pt": "armazém",
+          "sv": "lagerbyggnad",
+          "type": "substantiv",
+          "example_pt": "O armazém antigo foi convertido em apartamentos.",
+          "example_sv": "Den gamla lagerbyggnaden omvandlades till lägenheter."
+        },
+        {
+          "pt": "calçada",
+          "sv": "trottoir",
+          "type": "substantiv",
+          "example_pt": "As crianças brincam na calçada em frente à escola.",
+          "example_sv": "Barnen leker på trottoaren framför skolan."
+        },
+        {
+          "pt": "jardim botânico",
+          "sv": "botanisk trädgård",
+          "type": "substantiv",
+          "example_pt": "Visitámos o jardim botânico no fim de semana.",
+          "example_sv": "Vi besökte den botaniska trädgården i helgen."
+        },
+        {
+          "pt": "câmara municipal",
+          "sv": "stadshus",
+          "type": "substantiv",
+          "example_pt": "A câmara municipal fica no centro da cidade.",
+          "example_sv": "Stadshuset ligger i stadens centrum."
+        },
+        {
+          "pt": "anfiteatro",
+          "sv": "amfiteater",
+          "type": "substantiv",
+          "example_pt": "O espetáculo foi realizado num anfiteatro ao ar livre.",
+          "example_sv": "Föreställningen hölls i en amfiteater utomhus."
+        },
+        {
+          "pt": "esquina",
+          "sv": "gathörn",
+          "type": "substantiv",
+          "example_pt": "Encontramo-nos na esquina às três da tarde.",
+          "example_sv": "Vi möts på gathörnet klockan tre på eftermiddagen."
+        },
+        {
+          "pt": "habitação",
+          "sv": "bostad",
+          "type": "substantiv",
+          "example_pt": "O custo da habitação aumentou muito este ano.",
+          "example_sv": "Boendekostnaderna ökade mycket i år."
+        },
+        {
+          "pt": "ateragem",
+          "sv": "landningsbana",
+          "type": "substantiv",
+          "example_pt": "O avião pousou na ateragem principal do aeroporto.",
+          "example_sv": "Flygplanet landade på flygplatsens huvudlandningsbana."
+        }
+      ]
+    },
+    {
+      "theme": "sport och fritid",
+      "words": [
+        {
+          "pt": "alpinismo",
+          "sv": "bergsklättring",
+          "type": "substantiv",
+          "example_pt": "O alpinismo exige muito treino físico.",
+          "example_sv": "Bergsklättring kräver mycket fysisk träning."
+        },
+        {
+          "pt": "acampar",
+          "sv": "campa",
+          "type": "verb",
+          "example_pt": "Gostamos de acampar no verão.",
+          "example_sv": "Vi gillar att campa på sommaren."
+        },
+        {
+          "pt": "torneio",
+          "sv": "turnering",
+          "type": "substantiv",
+          "example_pt": "A equipa ganhou o torneio regional.",
+          "example_sv": "Laget vann den regionala turneringen."
+        },
+        {
+          "pt": "árbitro",
+          "sv": "domare",
+          "type": "substantiv",
+          "example_pt": "O árbitro apitou o fim do jogo.",
+          "example_sv": "Domaren blåste av matchens slut."
+        },
+        {
+          "pt": "tabuleiro",
+          "sv": "bräda",
+          "type": "substantiv",
+          "example_pt": "Jogámos xadrez num tabuleiro de madeira.",
+          "example_sv": "Vi spelade schack på en träbräda."
+        },
+        {
+          "pt": "treinar",
+          "sv": "träna",
+          "type": "verb",
+          "example_pt": "Ele treina todos os dias de manhã.",
+          "example_sv": "Han tränar varje morgon."
+        },
+        {
+          "pt": "classificação",
+          "sv": "ranglista",
+          "type": "substantiv",
+          "example_pt": "A nossa equipa subiu na classificação esta semana.",
+          "example_sv": "Vårt lag klättrade i ranglistan den här veckan."
+        },
+        {
+          "pt": "desportista",
+          "sv": "idrottare",
+          "type": "substantiv",
+          "example_pt": "Ela é uma desportista muito talentosa.",
+          "example_sv": "Hon är en mycket talangfull idrottare."
+        }
+      ]
+    }
+  ]
+}
