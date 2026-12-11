@@ -1,0 +1,188 @@
+{
+  "date": "2026-12-11",
+  "sets": [
+    {
+      "theme": "Familj och relationer",
+      "words": [
+        {
+          "pt": "primo",
+          "sv": "kusin",
+          "type": "substantiv",
+          "example_pt": "O meu primo mora em Lisboa.",
+          "example_sv": "Min kusin bor i Lissabon."
+        },
+        {
+          "pt": "irmã",
+          "sv": "syster",
+          "type": "substantiv",
+          "example_pt": "A minha irmã estuda medicina.",
+          "example_sv": "Min syster studerar medicin."
+        },
+        {
+          "pt": "padrinho",
+          "sv": "gudfar",
+          "type": "substantiv",
+          "example_pt": "O meu padrinho é muito generoso.",
+          "example_sv": "Min gudfar är mycket generös."
+        },
+        {
+          "pt": "enteado",
+          "sv": "styvson",
+          "type": "substantiv",
+          "example_pt": "O enteado dela tem dez anos.",
+          "example_sv": "Hennes styvson är tio år gammal."
+        },
+        {
+          "pt": "reconciliar",
+          "sv": "försonas",
+          "type": "verb",
+          "example_pt": "Eles decidiram reconciliar após a discussão.",
+          "example_sv": "De bestämde sig för att försonas efter grälet."
+        },
+        {
+          "pt": "noivo",
+          "sv": "fästman",
+          "type": "substantiv",
+          "example_pt": "O noivo dela é muito simpático.",
+          "example_sv": "Hennes fästman är mycket trevlig."
+        },
+        {
+          "pt": "adultério",
+          "sv": "otrohet",
+          "type": "substantiv",
+          "example_pt": "O adultério destruiu o casamento deles.",
+          "example_sv": "Otroheten förstörde deras äktenskap."
+        },
+        {
+          "pt": "afetuoso",
+          "sv": "kärleksfull",
+          "type": "adjektiv",
+          "example_pt": "Ele é muito afetuoso com os filhos.",
+          "example_sv": "Han är mycket kärleksfull mot sina barn."
+        }
+      ]
+    },
+    {
+      "theme": "Mat och dryck",
+      "words": [
+        {
+          "pt": "linguiça",
+          "sv": "kryddkorv",
+          "type": "substantiv",
+          "example_pt": "A linguiça grelhada é deliciosa.",
+          "example_sv": "Den grillade kryddkorven är läcker."
+        },
+        {
+          "pt": "noz",
+          "sv": "valnöt",
+          "type": "substantiv",
+          "example_pt": "Coloquei nozes na salada.",
+          "example_sv": "Jag lade valnötter i salladen."
+        },
+        {
+          "pt": "pêssego",
+          "sv": "persika",
+          "type": "substantiv",
+          "example_pt": "O pêssego está muito doce hoje.",
+          "example_sv": "Persikan är mycket söt idag."
+        },
+        {
+          "pt": "figo",
+          "sv": "fikon",
+          "type": "substantiv",
+          "example_pt": "Os figos são típicos do Algarve.",
+          "example_sv": "Fikon är typiska för Algarve."
+        },
+        {
+          "pt": "caldo",
+          "sv": "buljong",
+          "type": "substantiv",
+          "example_pt": "O caldo de galinha aquece no inverno.",
+          "example_sv": "Hönsbuljongen värmer på vintern."
+        },
+        {
+          "pt": "toucinho",
+          "sv": "sidfläsk",
+          "type": "substantiv",
+          "example_pt": "O toucinho é usado em muitos pratos tradicionais.",
+          "example_sv": "Sidfläsk används i många traditionella rätter."
+        },
+        {
+          "pt": "arroz doce",
+          "sv": "risgrynsgröt",
+          "type": "substantiv",
+          "example_pt": "O arroz doce é uma sobremesa portuguesa clássica.",
+          "example_sv": "Risgrynsgröt är en klassisk portugisisk dessert."
+        },
+        {
+          "pt": "sumo de laranja",
+          "sv": "apelsinjuice",
+          "type": "substantiv",
+          "example_pt": "Bebo sumo de laranja todas as manhãs.",
+          "example_sv": "Jag dricker apelsinjuice varje morgon."
+        }
+      ]
+    },
+    {
+      "theme": "Stad och platser",
+      "words": [
+        {
+          "pt": "livraria",
+          "sv": "bokhandel",
+          "type": "substantiv",
+          "example_pt": "Comprei um livro na livraria do centro.",
+          "example_sv": "Jag köpte en bok i bokhandeln i centrum."
+        },
+        {
+          "pt": "farmácia",
+          "sv": "apotek",
+          "type": "substantiv",
+          "example_pt": "A farmácia fecha às vinte e duas horas.",
+          "example_sv": "Apoteket stänger klockan tjugotvå."
+        },
+        {
+          "pt": "sapataria",
+          "sv": "skoaffär",
+          "type": "substantiv",
+          "example_pt": "Encontrei ótimas botas na sapataria nova.",
+          "example_sv": "Jag hittade fantastiska stövlar i den nya skoaffären."
+        },
+        {
+          "pt": "oficina",
+          "sv": "verkstad",
+          "type": "substantiv",
+          "example_pt": "O meu carro está na oficina esta semana.",
+          "example_sv": "Min bil är på verkstaden den här veckan."
+        },
+        {
+          "pt": "lago",
+          "sv": "sjö",
+          "type": "substantiv",
+          "example_pt": "O lago no parque é muito bonito.",
+          "example_sv": "Sjön i parken är mycket vacker."
+        },
+        {
+          "pt": "miradouro",
+          "sv": "utsiktsplats",
+          "type": "substantiv",
+          "example_pt": "O miradouro oferece uma vista incrível da cidade.",
+          "example_sv": "Utsiktsplatsen erbjuder en otrolig utsikt över staden."
+        },
+        {
+          "pt": "ilha",
+          "sv": "ö",
+          "type": "substantiv",
+          "example_pt": "Visitámos uma ilha pequena no fim de semana.",
+          "example_sv": "Vi besökte en liten ö under helgen."
+        },
+        {
+          "pt": "periferia",
+          "sv": "förort",
+          "type": "substantiv",
+          "example_pt": "Ele mora na periferia da cidade.",
+          "example_sv": "Han bor i förorten till staden."
+        }
+      ]
+    }
+  ]
+}

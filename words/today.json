@@ -1,186 +1,186 @@
 {
-  "date": "2026-12-10",
+  "date": "2026-12-11",
   "sets": [
     {
-      "theme": "natur och väder",
+      "theme": "Familj och relationer",
       "words": [
         {
-          "pt": "vulcão",
-          "sv": "vulkan",
+          "pt": "primo",
+          "sv": "kusin",
           "type": "substantiv",
-          "example_pt": "O vulcão entrou em erupção ontem.",
-          "example_sv": "Vulkanen utbröt igår."
+          "example_pt": "O meu primo mora em Lisboa.",
+          "example_sv": "Min kusin bor i Lissabon."
         },
         {
-          "pt": "pântano",
-          "sv": "kärr",
+          "pt": "irmã",
+          "sv": "syster",
           "type": "substantiv",
-          "example_pt": "O pântano está cheio de vida selvagem.",
-          "example_sv": "Kärret är fullt av vilda djur."
+          "example_pt": "A minha irmã estuda medicina.",
+          "example_sv": "Min syster studerar medicin."
         },
         {
-          "pt": "cume",
-          "sv": "bergstoppar",
+          "pt": "padrinho",
+          "sv": "gudfar",
           "type": "substantiv",
-          "example_pt": "Chegámos ao cume da montanha ao meio-dia.",
-          "example_sv": "Vi nådde bergtoppen vid middagstid."
+          "example_pt": "O meu padrinho é muito generoso.",
+          "example_sv": "Min gudfar är mycket generös."
         },
         {
-          "pt": "brisa",
-          "sv": "bris",
+          "pt": "enteado",
+          "sv": "styvson",
           "type": "substantiv",
-          "example_pt": "Sinto uma brisa fresca vinda do mar.",
-          "example_sv": "Jag känner en sval bris från havet."
+          "example_pt": "O enteado dela tem dez anos.",
+          "example_sv": "Hennes styvson är tio år gammal."
         },
         {
-          "pt": "geada",
-          "sv": "frost",
-          "type": "substantiv",
-          "example_pt": "A geada cobriu o jardim esta manhã.",
-          "example_sv": "Frosten täckte trädgården i morse."
+          "pt": "reconciliar",
+          "sv": "försonas",
+          "type": "verb",
+          "example_pt": "Eles decidiram reconciliar após a discussão.",
+          "example_sv": "De bestämde sig för att försonas efter grälet."
         },
         {
-          "pt": "relâmpago",
-          "sv": "blixt",
+          "pt": "noivo",
+          "sv": "fästman",
           "type": "substantiv",
-          "example_pt": "O relâmpago iluminou o céu escuro.",
-          "example_sv": "Blixten lyste upp den mörka himlen."
+          "example_pt": "O noivo dela é muito simpático.",
+          "example_sv": "Hennes fästman är mycket trevlig."
         },
         {
-          "pt": "seca",
-          "sv": "torka",
+          "pt": "adultério",
+          "sv": "otrohet",
           "type": "substantiv",
-          "example_pt": "A seca destruiu as colheitas este ano.",
-          "example_sv": "Torkan förstörde skördarna i år."
+          "example_pt": "O adultério destruiu o casamento deles.",
+          "example_sv": "Otroheten förstörde deras äktenskap."
         },
         {
-          "pt": "vale",
-          "sv": "dal",
-          "type": "substantiv",
-          "example_pt": "O vale verde ficava entre duas montanhas.",
-          "example_sv": "Den gröna dalen låg mellan två berg."
+          "pt": "afetuoso",
+          "sv": "kärleksfull",
+          "type": "adjektiv",
+          "example_pt": "Ele é muito afetuoso com os filhos.",
+          "example_sv": "Han är mycket kärleksfull mot sina barn."
         }
       ]
     },
     {
-      "theme": "stad och platser",
+      "theme": "Mat och dryck",
       "words": [
         {
-          "pt": "armazém",
-          "sv": "lagerbyggnad",
+          "pt": "linguiça",
+          "sv": "kryddkorv",
           "type": "substantiv",
-          "example_pt": "O armazém antigo foi convertido em apartamentos.",
-          "example_sv": "Den gamla lagerbyggnaden omvandlades till lägenheter."
+          "example_pt": "A linguiça grelhada é deliciosa.",
+          "example_sv": "Den grillade kryddkorven är läcker."
         },
         {
-          "pt": "calçada",
-          "sv": "trottoir",
+          "pt": "noz",
+          "sv": "valnöt",
           "type": "substantiv",
-          "example_pt": "As crianças brincam na calçada em frente à escola.",
-          "example_sv": "Barnen leker på trottoaren framför skolan."
+          "example_pt": "Coloquei nozes na salada.",
+          "example_sv": "Jag lade valnötter i salladen."
         },
         {
-          "pt": "jardim botânico",
-          "sv": "botanisk trädgård",
+          "pt": "pêssego",
+          "sv": "persika",
           "type": "substantiv",
-          "example_pt": "Visitámos o jardim botânico no fim de semana.",
-          "example_sv": "Vi besökte den botaniska trädgården i helgen."
+          "example_pt": "O pêssego está muito doce hoje.",
+          "example_sv": "Persikan är mycket söt idag."
         },
         {
-          "pt": "câmara municipal",
-          "sv": "stadshus",
+          "pt": "figo",
+          "sv": "fikon",
           "type": "substantiv",
-          "example_pt": "A câmara municipal fica no centro da cidade.",
-          "example_sv": "Stadshuset ligger i stadens centrum."
+          "example_pt": "Os figos são típicos do Algarve.",
+          "example_sv": "Fikon är typiska för Algarve."
         },
         {
-          "pt": "anfiteatro",
-          "sv": "amfiteater",
+          "pt": "caldo",
+          "sv": "buljong",
           "type": "substantiv",
-          "example_pt": "O espetáculo foi realizado num anfiteatro ao ar livre.",
-          "example_sv": "Föreställningen hölls i en amfiteater utomhus."
+          "example_pt": "O caldo de galinha aquece no inverno.",
+          "example_sv": "Hönsbuljongen värmer på vintern."
         },
         {
-          "pt": "esquina",
-          "sv": "gathörn",
+          "pt": "toucinho",
+          "sv": "sidfläsk",
           "type": "substantiv",
-          "example_pt": "Encontramo-nos na esquina às três da tarde.",
-          "example_sv": "Vi möts på gathörnet klockan tre på eftermiddagen."
+          "example_pt": "O toucinho é usado em muitos pratos tradicionais.",
+          "example_sv": "Sidfläsk används i många traditionella rätter."
         },
         {
-          "pt": "habitação",
-          "sv": "bostad",
+          "pt": "arroz doce",
+          "sv": "risgrynsgröt",
           "type": "substantiv",
-          "example_pt": "O custo da habitação aumentou muito este ano.",
-          "example_sv": "Boendekostnaderna ökade mycket i år."
+          "example_pt": "O arroz doce é uma sobremesa portuguesa clássica.",
+          "example_sv": "Risgrynsgröt är en klassisk portugisisk dessert."
         },
         {
-          "pt": "ateragem",
-          "sv": "landningsbana",
+          "pt": "sumo de laranja",
+          "sv": "apelsinjuice",
           "type": "substantiv",
-          "example_pt": "O avião pousou na ateragem principal do aeroporto.",
-          "example_sv": "Flygplanet landade på flygplatsens huvudlandningsbana."
+          "example_pt": "Bebo sumo de laranja todas as manhãs.",
+          "example_sv": "Jag dricker apelsinjuice varje morgon."
         }
       ]
     },
     {
-      "theme": "sport och fritid",
+      "theme": "Stad och platser",
       "words": [
         {
-          "pt": "alpinismo",
-          "sv": "bergsklättring",
+          "pt": "livraria",
+          "sv": "bokhandel",
           "type": "substantiv",
-          "example_pt": "O alpinismo exige muito treino físico.",
-          "example_sv": "Bergsklättring kräver mycket fysisk träning."
+          "example_pt": "Comprei um livro na livraria do centro.",
+          "example_sv": "Jag köpte en bok i bokhandeln i centrum."
         },
         {
-          "pt": "acampar",
-          "sv": "campa",
-          "type": "verb",
-          "example_pt": "Gostamos de acampar no verão.",
-          "example_sv": "Vi gillar att campa på sommaren."
-        },
-        {
-          "pt": "torneio",
-          "sv": "turnering",
+          "pt": "farmácia",
+          "sv": "apotek",
           "type": "substantiv",
-          "example_pt": "A equipa ganhou o torneio regional.",
-          "example_sv": "Laget vann den regionala turneringen."
+          "example_pt": "A farmácia fecha às vinte e duas horas.",
+          "example_sv": "Apoteket stänger klockan tjugotvå."
         },
         {
-          "pt": "árbitro",
-          "sv": "domare",
+          "pt": "sapataria",
+          "sv": "skoaffär",
           "type": "substantiv",
-          "example_pt": "O árbitro apitou o fim do jogo.",
-          "example_sv": "Domaren blåste av matchens slut."
+          "example_pt": "Encontrei ótimas botas na sapataria nova.",
+          "example_sv": "Jag hittade fantastiska stövlar i den nya skoaffären."
         },
         {
-          "pt": "tabuleiro",
-          "sv": "bräda",
+          "pt": "oficina",
+          "sv": "verkstad",
           "type": "substantiv",
-          "example_pt": "Jogámos xadrez num tabuleiro de madeira.",
-          "example_sv": "Vi spelade schack på en träbräda."
+          "example_pt": "O meu carro está na oficina esta semana.",
+          "example_sv": "Min bil är på verkstaden den här veckan."
         },
         {
-          "pt": "treinar",
-          "sv": "träna",
-          "type": "verb",
-          "example_pt": "Ele treina todos os dias de manhã.",
-          "example_sv": "Han tränar varje morgon."
-        },
-        {
-          "pt": "classificação",
-          "sv": "ranglista",
+          "pt": "lago",
+          "sv": "sjö",
           "type": "substantiv",
-          "example_pt": "A nossa equipa subiu na classificação esta semana.",
-          "example_sv": "Vårt lag klättrade i ranglistan den här veckan."
+          "example_pt": "O lago no parque é muito bonito.",
+          "example_sv": "Sjön i parken är mycket vacker."
         },
         {
-          "pt": "desportista",
-          "sv": "idrottare",
+          "pt": "miradouro",
+          "sv": "utsiktsplats",
           "type": "substantiv",
-          "example_pt": "Ela é uma desportista muito talentosa.",
-          "example_sv": "Hon är en mycket talangfull idrottare."
+          "example_pt": "O miradouro oferece uma vista incrível da cidade.",
+          "example_sv": "Utsiktsplatsen erbjuder en otrolig utsikt över staden."
+        },
+        {
+          "pt": "ilha",
+          "sv": "ö",
+          "type": "substantiv",
+          "example_pt": "Visitámos uma ilha pequena no fim de semana.",
+          "example_sv": "Vi besökte en liten ö under helgen."
+        },
+        {
+          "pt": "periferia",
+          "sv": "förort",
+          "type": "substantiv",
+          "example_pt": "Ele mora na periferia da cidade.",
+          "example_sv": "Han bor i förorten till staden."
         }
       ]
     }
