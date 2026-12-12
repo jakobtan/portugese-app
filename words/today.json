@@ -1,186 +1,186 @@
 {
-  "date": "2026-12-11",
+  "date": "2026-12-12",
   "sets": [
     {
-      "theme": "Familj och relationer",
+      "theme": "kläder och mode",
       "words": [
         {
-          "pt": "primo",
-          "sv": "kusin",
+          "pt": "vestido",
+          "sv": "klänning",
           "type": "substantiv",
-          "example_pt": "O meu primo mora em Lisboa.",
-          "example_sv": "Min kusin bor i Lissabon."
+          "example_pt": "Ela comprou um vestido vermelho para a festa.",
+          "example_sv": "Hon köpte en röd klänning till festen."
         },
         {
-          "pt": "irmã",
-          "sv": "syster",
+          "pt": "bolsa",
+          "sv": "väska",
           "type": "substantiv",
-          "example_pt": "A minha irmã estuda medicina.",
-          "example_sv": "Min syster studerar medicin."
+          "example_pt": "A bolsa dela é de couro castanho.",
+          "example_sv": "Hennes väska är av brunt läder."
         },
         {
-          "pt": "padrinho",
-          "sv": "gudfar",
+          "pt": "colar",
+          "sv": "halsband",
           "type": "substantiv",
-          "example_pt": "O meu padrinho é muito generoso.",
-          "example_sv": "Min gudfar är mycket generös."
+          "example_pt": "O colar de ouro brilhava ao sol.",
+          "example_sv": "Halsbandskedjan av guld glänste i solen."
         },
         {
-          "pt": "enteado",
-          "sv": "styvson",
+          "pt": "pulseira",
+          "sv": "armband",
           "type": "substantiv",
-          "example_pt": "O enteado dela tem dez anos.",
-          "example_sv": "Hennes styvson är tio år gammal."
+          "example_pt": "Ela usa uma pulseira de prata no pulso.",
+          "example_sv": "Hon bär ett silverarmband på handleden."
         },
         {
-          "pt": "reconciliar",
-          "sv": "försonas",
-          "type": "verb",
-          "example_pt": "Eles decidiram reconciliar após a discussão.",
-          "example_sv": "De bestämde sig för att försonas efter grälet."
-        },
-        {
-          "pt": "noivo",
-          "sv": "fästman",
+          "pt": "blusão",
+          "sv": "jacka",
           "type": "substantiv",
-          "example_pt": "O noivo dela é muito simpático.",
-          "example_sv": "Hennes fästman är mycket trevlig."
+          "example_pt": "Ele vestiu o blusão antes de sair.",
+          "example_sv": "Han tog på sig jackan innan han gick ut."
         },
         {
-          "pt": "adultério",
-          "sv": "otrohet",
+          "pt": "calções",
+          "sv": "shorts",
           "type": "substantiv",
-          "example_pt": "O adultério destruiu o casamento deles.",
-          "example_sv": "Otroheten förstörde deras äktenskap."
+          "example_pt": "No verão uso calções todos os dias.",
+          "example_sv": "På sommaren bär jag shorts varje dag."
         },
         {
-          "pt": "afetuoso",
-          "sv": "kärleksfull",
+          "pt": "riscas",
+          "sv": "ränder",
+          "type": "substantiv",
+          "example_pt": "A camisola às riscas é muito moderna.",
+          "example_sv": "Den randiga tröjan är väldigt modern."
+        },
+        {
+          "pt": "malha",
+          "sv": "stickad tröja",
+          "type": "substantiv",
+          "example_pt": "A malha de lã mantém o calor no inverno.",
+          "example_sv": "Den stickade ylletröjan håller värmen på vintern."
+        }
+      ]
+    },
+    {
+      "theme": "djur",
+      "words": [
+        {
+          "pt": "lontra",
+          "sv": "utter",
+          "type": "substantiv",
+          "example_pt": "A lontra nada muito bem nos rios.",
+          "example_sv": "Uttern simmar mycket bra i floderna."
+        },
+        {
+          "pt": "javali",
+          "sv": "vildsvin",
+          "type": "substantiv",
+          "example_pt": "O javali foi visto na floresta esta manhã.",
+          "example_sv": "Vildsvinet siktades i skogen den här morgonen."
+        },
+        {
+          "pt": "cegonha",
+          "sv": "stork",
+          "type": "substantiv",
+          "example_pt": "A cegonha faz o ninho em cima dos postes.",
+          "example_sv": "Storken bygger sitt bo uppe på stolpar."
+        },
+        {
+          "pt": "lince",
+          "sv": "lodjur",
+          "type": "substantiv",
+          "example_pt": "O lince ibérico está em perigo de extinção.",
+          "example_sv": "Det iberiska lodjuret är utrotningshotat."
+        },
+        {
+          "pt": "tartaruga",
+          "sv": "sköldpadda",
+          "type": "substantiv",
+          "example_pt": "A tartaruga vive muitos anos.",
+          "example_sv": "Sköldpaddan lever i många år."
+        },
+        {
+          "pt": "morcego",
+          "sv": "fladdermus",
+          "type": "substantiv",
+          "example_pt": "Os morcegos saem à noite para caçar insetos.",
+          "example_sv": "Fladdermössen flyger ut på natten för att jaga insekter."
+        },
+        {
+          "pt": "golfinho",
+          "sv": "delfin",
+          "type": "substantiv",
+          "example_pt": "Vimos um golfinho a saltar no mar.",
+          "example_sv": "Vi såg en delfin hoppa i havet."
+        },
+        {
+          "pt": "esquilo",
+          "sv": "ekorre",
+          "type": "substantiv",
+          "example_pt": "O esquilo escondeu as nozes na árvore.",
+          "example_sv": "Ekorren gömde nötterna i trädet."
+        }
+      ]
+    },
+    {
+      "theme": "tid och datum",
+      "words": [
+        {
+          "pt": "amanhecer",
+          "sv": "gryning",
+          "type": "substantiv",
+          "example_pt": "Acordei ao amanhecer para ver o sol nascer.",
+          "example_sv": "Jag vaknade i gryningen för att se soluppgången."
+        },
+        {
+          "pt": "meia-noite",
+          "sv": "midnatt",
+          "type": "substantiv",
+          "example_pt": "O comboio chegou à meia-noite.",
+          "example_sv": "Tåget anlände vid midnatt."
+        },
+        {
+          "pt": "quinzenal",
+          "sv": "varannan vecka",
           "type": "adjektiv",
-          "example_pt": "Ele é muito afetuoso com os filhos.",
-          "example_sv": "Han är mycket kärleksfull mot sina barn."
-        }
-      ]
-    },
-    {
-      "theme": "Mat och dryck",
-      "words": [
-        {
-          "pt": "linguiça",
-          "sv": "kryddkorv",
-          "type": "substantiv",
-          "example_pt": "A linguiça grelhada é deliciosa.",
-          "example_sv": "Den grillade kryddkorven är läcker."
+          "example_pt": "Temos reuniões quinzenais na empresa.",
+          "example_sv": "Vi har möten varannan vecka på företaget."
         },
         {
-          "pt": "noz",
-          "sv": "valnöt",
-          "type": "substantiv",
-          "example_pt": "Coloquei nozes na salada.",
-          "example_sv": "Jag lade valnötter i salladen."
+          "pt": "entretanto",
+          "sv": "under tiden",
+          "type": "fras",
+          "example_pt": "Entretanto, ele preparou o jantar.",
+          "example_sv": "Under tiden lagade han middag."
         },
         {
-          "pt": "pêssego",
-          "sv": "persika",
+          "pt": "época",
+          "sv": "säsong",
           "type": "substantiv",
-          "example_pt": "O pêssego está muito doce hoje.",
-          "example_sv": "Persikan är mycket söt idag."
+          "example_pt": "A época de verão começa em junho.",
+          "example_sv": "Sommarsäsongen börjar i juni."
         },
         {
-          "pt": "figo",
-          "sv": "fikon",
-          "type": "substantiv",
-          "example_pt": "Os figos são típicos do Algarve.",
-          "example_sv": "Fikon är typiska för Algarve."
+          "pt": "semana passada",
+          "sv": "förra veckan",
+          "type": "fras",
+          "example_pt": "Semana passada fui ao médico.",
+          "example_sv": "Förra veckan gick jag till läkaren."
         },
         {
-          "pt": "caldo",
-          "sv": "buljong",
-          "type": "substantiv",
-          "example_pt": "O caldo de galinha aquece no inverno.",
-          "example_sv": "Hönsbuljongen värmer på vintern."
+          "pt": "daqui a pouco",
+          "sv": "om en stund",
+          "type": "fras",
+          "example_pt": "Daqui a pouco chegamos ao destino.",
+          "example_sv": "Om en stund är vi framme vid målet."
         },
         {
-          "pt": "toucinho",
-          "sv": "sidfläsk",
+          "pt": "duração",
+          "sv": "varaktighet",
           "type": "substantiv",
-          "example_pt": "O toucinho é usado em muitos pratos tradicionais.",
-          "example_sv": "Sidfläsk används i många traditionella rätter."
-        },
-        {
-          "pt": "arroz doce",
-          "sv": "risgrynsgröt",
-          "type": "substantiv",
-          "example_pt": "O arroz doce é uma sobremesa portuguesa clássica.",
-          "example_sv": "Risgrynsgröt är en klassisk portugisisk dessert."
-        },
-        {
-          "pt": "sumo de laranja",
-          "sv": "apelsinjuice",
-          "type": "substantiv",
-          "example_pt": "Bebo sumo de laranja todas as manhãs.",
-          "example_sv": "Jag dricker apelsinjuice varje morgon."
-        }
-      ]
-    },
-    {
-      "theme": "Stad och platser",
-      "words": [
-        {
-          "pt": "livraria",
-          "sv": "bokhandel",
-          "type": "substantiv",
-          "example_pt": "Comprei um livro na livraria do centro.",
-          "example_sv": "Jag köpte en bok i bokhandeln i centrum."
-        },
-        {
-          "pt": "farmácia",
-          "sv": "apotek",
-          "type": "substantiv",
-          "example_pt": "A farmácia fecha às vinte e duas horas.",
-          "example_sv": "Apoteket stänger klockan tjugotvå."
-        },
-        {
-          "pt": "sapataria",
-          "sv": "skoaffär",
-          "type": "substantiv",
-          "example_pt": "Encontrei ótimas botas na sapataria nova.",
-          "example_sv": "Jag hittade fantastiska stövlar i den nya skoaffären."
-        },
-        {
-          "pt": "oficina",
-          "sv": "verkstad",
-          "type": "substantiv",
-          "example_pt": "O meu carro está na oficina esta semana.",
-          "example_sv": "Min bil är på verkstaden den här veckan."
-        },
-        {
-          "pt": "lago",
-          "sv": "sjö",
-          "type": "substantiv",
-          "example_pt": "O lago no parque é muito bonito.",
-          "example_sv": "Sjön i parken är mycket vacker."
-        },
-        {
-          "pt": "miradouro",
-          "sv": "utsiktsplats",
-          "type": "substantiv",
-          "example_pt": "O miradouro oferece uma vista incrível da cidade.",
-          "example_sv": "Utsiktsplatsen erbjuder en otrolig utsikt över staden."
-        },
-        {
-          "pt": "ilha",
-          "sv": "ö",
-          "type": "substantiv",
-          "example_pt": "Visitámos uma ilha pequena no fim de semana.",
-          "example_sv": "Vi besökte en liten ö under helgen."
-        },
-        {
-          "pt": "periferia",
-          "sv": "förort",
-          "type": "substantiv",
-          "example_pt": "Ele mora na periferia da cidade.",
-          "example_sv": "Han bor i förorten till staden."
+          "example_pt": "A duração do filme é de duas horas.",
+          "example_sv": "Filmens varaktighet är två timmar."
         }
       ]
     }

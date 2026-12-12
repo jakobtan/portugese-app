@@ -1,0 +1,188 @@
+{
+  "date": "2026-12-12",
+  "sets": [
+    {
+      "theme": "kläder och mode",
+      "words": [
+        {
+          "pt": "vestido",
+          "sv": "klänning",
+          "type": "substantiv",
+          "example_pt": "Ela comprou um vestido vermelho para a festa.",
+          "example_sv": "Hon köpte en röd klänning till festen."
+        },
+        {
+          "pt": "bolsa",
+          "sv": "väska",
+          "type": "substantiv",
+          "example_pt": "A bolsa dela é de couro castanho.",
+          "example_sv": "Hennes väska är av brunt läder."
+        },
+        {
+          "pt": "colar",
+          "sv": "halsband",
+          "type": "substantiv",
+          "example_pt": "O colar de ouro brilhava ao sol.",
+          "example_sv": "Halsbandskedjan av guld glänste i solen."
+        },
+        {
+          "pt": "pulseira",
+          "sv": "armband",
+          "type": "substantiv",
+          "example_pt": "Ela usa uma pulseira de prata no pulso.",
+          "example_sv": "Hon bär ett silverarmband på handleden."
+        },
+        {
+          "pt": "blusão",
+          "sv": "jacka",
+          "type": "substantiv",
+          "example_pt": "Ele vestiu o blusão antes de sair.",
+          "example_sv": "Han tog på sig jackan innan han gick ut."
+        },
+        {
+          "pt": "calções",
+          "sv": "shorts",
+          "type": "substantiv",
+          "example_pt": "No verão uso calções todos os dias.",
+          "example_sv": "På sommaren bär jag shorts varje dag."
+        },
+        {
+          "pt": "riscas",
+          "sv": "ränder",
+          "type": "substantiv",
+          "example_pt": "A camisola às riscas é muito moderna.",
+          "example_sv": "Den randiga tröjan är väldigt modern."
+        },
+        {
+          "pt": "malha",
+          "sv": "stickad tröja",
+          "type": "substantiv",
+          "example_pt": "A malha de lã mantém o calor no inverno.",
+          "example_sv": "Den stickade ylletröjan håller värmen på vintern."
+        }
+      ]
+    },
+    {
+      "theme": "djur",
+      "words": [
+        {
+          "pt": "lontra",
+          "sv": "utter",
+          "type": "substantiv",
+          "example_pt": "A lontra nada muito bem nos rios.",
+          "example_sv": "Uttern simmar mycket bra i floderna."
+        },
+        {
+          "pt": "javali",
+          "sv": "vildsvin",
+          "type": "substantiv",
+          "example_pt": "O javali foi visto na floresta esta manhã.",
+          "example_sv": "Vildsvinet siktades i skogen den här morgonen."
+        },
+        {
+          "pt": "cegonha",
+          "sv": "stork",
+          "type": "substantiv",
+          "example_pt": "A cegonha faz o ninho em cima dos postes.",
+          "example_sv": "Storken bygger sitt bo uppe på stolpar."
+        },
+        {
+          "pt": "lince",
+          "sv": "lodjur",
+          "type": "substantiv",
+          "example_pt": "O lince ibérico está em perigo de extinção.",
+          "example_sv": "Det iberiska lodjuret är utrotningshotat."
+        },
+        {
+          "pt": "tartaruga",
+          "sv": "sköldpadda",
+          "type": "substantiv",
+          "example_pt": "A tartaruga vive muitos anos.",
+          "example_sv": "Sköldpaddan lever i många år."
+        },
+        {
+          "pt": "morcego",
+          "sv": "fladdermus",
+          "type": "substantiv",
+          "example_pt": "Os morcegos saem à noite para caçar insetos.",
+          "example_sv": "Fladdermössen flyger ut på natten för att jaga insekter."
+        },
+        {
+          "pt": "golfinho",
+          "sv": "delfin",
+          "type": "substantiv",
+          "example_pt": "Vimos um golfinho a saltar no mar.",
+          "example_sv": "Vi såg en delfin hoppa i havet."
+        },
+        {
+          "pt": "esquilo",
+          "sv": "ekorre",
+          "type": "substantiv",
+          "example_pt": "O esquilo escondeu as nozes na árvore.",
+          "example_sv": "Ekorren gömde nötterna i trädet."
+        }
+      ]
+    },
+    {
+      "theme": "tid och datum",
+      "words": [
+        {
+          "pt": "amanhecer",
+          "sv": "gryning",
+          "type": "substantiv",
+          "example_pt": "Acordei ao amanhecer para ver o sol nascer.",
+          "example_sv": "Jag vaknade i gryningen för att se soluppgången."
+        },
+        {
+          "pt": "meia-noite",
+          "sv": "midnatt",
+          "type": "substantiv",
+          "example_pt": "O comboio chegou à meia-noite.",
+          "example_sv": "Tåget anlände vid midnatt."
+        },
+        {
+          "pt": "quinzenal",
+          "sv": "varannan vecka",
+          "type": "adjektiv",
+          "example_pt": "Temos reuniões quinzenais na empresa.",
+          "example_sv": "Vi har möten varannan vecka på företaget."
+        },
+        {
+          "pt": "entretanto",
+          "sv": "under tiden",
+          "type": "fras",
+          "example_pt": "Entretanto, ele preparou o jantar.",
+          "example_sv": "Under tiden lagade han middag."
+        },
+        {
+          "pt": "época",
+          "sv": "säsong",
+          "type": "substantiv",
+          "example_pt": "A época de verão começa em junho.",
+          "example_sv": "Sommarsäsongen börjar i juni."
+        },
+        {
+          "pt": "semana passada",
+          "sv": "förra veckan",
+          "type": "fras",
+          "example_pt": "Semana passada fui ao médico.",
+          "example_sv": "Förra veckan gick jag till läkaren."
+        },
+        {
+          "pt": "daqui a pouco",
+          "sv": "om en stund",
+          "type": "fras",
+          "example_pt": "Daqui a pouco chegamos ao destino.",
+          "example_sv": "Om en stund är vi framme vid målet."
+        },
+        {
+          "pt": "duração",
+          "sv": "varaktighet",
+          "type": "substantiv",
+          "example_pt": "A duração do filme é de duas horas.",
+          "example_sv": "Filmens varaktighet är två timmar."
+        }
+      ]
+    }
+  ]
+}
