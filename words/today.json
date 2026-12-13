@@ -1,186 +1,186 @@
 {
-  "date": "2026-12-12",
+  "date": "2026-12-13",
   "sets": [
     {
-      "theme": "kläder och mode",
+      "theme": "Kropp och hälsa",
       "words": [
         {
-          "pt": "vestido",
-          "sv": "klänning",
+          "pt": "pulso",
+          "sv": "handled",
           "type": "substantiv",
-          "example_pt": "Ela comprou um vestido vermelho para a festa.",
-          "example_sv": "Hon köpte en röd klänning till festen."
+          "example_pt": "Ele partiu o pulso a jogar futebol.",
+          "example_sv": "Han bröt handleden när han spelade fotboll."
         },
         {
-          "pt": "bolsa",
-          "sv": "väska",
+          "pt": "têmpora",
+          "sv": "tinning",
           "type": "substantiv",
-          "example_pt": "A bolsa dela é de couro castanho.",
-          "example_sv": "Hennes väska är av brunt läder."
+          "example_pt": "Sinto uma dor na têmpora direita.",
+          "example_sv": "Jag känner en smärta i höger tinning."
         },
         {
-          "pt": "colar",
-          "sv": "halsband",
+          "pt": "nuca",
+          "sv": "nacke",
           "type": "substantiv",
-          "example_pt": "O colar de ouro brilhava ao sol.",
-          "example_sv": "Halsbandskedjan av guld glänste i solen."
+          "example_pt": "A massagem na nuca aliviou a tensão.",
+          "example_sv": "Massagen i nacken lättade på spänningen."
         },
         {
-          "pt": "pulseira",
-          "sv": "armband",
-          "type": "substantiv",
-          "example_pt": "Ela usa uma pulseira de prata no pulso.",
-          "example_sv": "Hon bär ett silverarmband på handleden."
+          "pt": "sangrar",
+          "sv": "blöda",
+          "type": "verb",
+          "example_pt": "O corte no dedo começou a sangrar.",
+          "example_sv": "Snittet på fingret började blöda."
         },
         {
-          "pt": "blusão",
-          "sv": "jacka",
+          "pt": "inchaço",
+          "sv": "svullnad",
           "type": "substantiv",
-          "example_pt": "Ele vestiu o blusão antes de sair.",
-          "example_sv": "Han tog på sig jackan innan han gick ut."
+          "example_pt": "O médico examinou o inchaço no tornozelo.",
+          "example_sv": "Läkaren undersökte svullnaden i ankeln."
         },
         {
-          "pt": "calções",
-          "sv": "shorts",
+          "pt": "vacina",
+          "sv": "vaccin",
           "type": "substantiv",
-          "example_pt": "No verão uso calções todos os dias.",
-          "example_sv": "På sommaren bär jag shorts varje dag."
+          "example_pt": "A vacina contra a gripe é recomendada no inverno.",
+          "example_sv": "Influensavaccinet rekommenderas på vintern."
         },
         {
-          "pt": "riscas",
-          "sv": "ränder",
-          "type": "substantiv",
-          "example_pt": "A camisola às riscas é muito moderna.",
-          "example_sv": "Den randiga tröjan är väldigt modern."
+          "pt": "torcer",
+          "sv": "stuka",
+          "type": "verb",
+          "example_pt": "Ela torceu o tornozelo ao descer as escadas.",
+          "example_sv": "Hon stukade ankeln när hon gick nerför trapporna."
         },
         {
-          "pt": "malha",
-          "sv": "stickad tröja",
-          "type": "substantiv",
-          "example_pt": "A malha de lã mantém o calor no inverno.",
-          "example_sv": "Den stickade ylletröjan håller värmen på vintern."
-        }
-      ]
-    },
-    {
-      "theme": "djur",
-      "words": [
-        {
-          "pt": "lontra",
-          "sv": "utter",
-          "type": "substantiv",
-          "example_pt": "A lontra nada muito bem nos rios.",
-          "example_sv": "Uttern simmar mycket bra i floderna."
-        },
-        {
-          "pt": "javali",
-          "sv": "vildsvin",
-          "type": "substantiv",
-          "example_pt": "O javali foi visto na floresta esta manhã.",
-          "example_sv": "Vildsvinet siktades i skogen den här morgonen."
-        },
-        {
-          "pt": "cegonha",
-          "sv": "stork",
-          "type": "substantiv",
-          "example_pt": "A cegonha faz o ninho em cima dos postes.",
-          "example_sv": "Storken bygger sitt bo uppe på stolpar."
-        },
-        {
-          "pt": "lince",
-          "sv": "lodjur",
-          "type": "substantiv",
-          "example_pt": "O lince ibérico está em perigo de extinção.",
-          "example_sv": "Det iberiska lodjuret är utrotningshotat."
-        },
-        {
-          "pt": "tartaruga",
-          "sv": "sköldpadda",
-          "type": "substantiv",
-          "example_pt": "A tartaruga vive muitos anos.",
-          "example_sv": "Sköldpaddan lever i många år."
-        },
-        {
-          "pt": "morcego",
-          "sv": "fladdermus",
-          "type": "substantiv",
-          "example_pt": "Os morcegos saem à noite para caçar insetos.",
-          "example_sv": "Fladdermössen flyger ut på natten för att jaga insekter."
-        },
-        {
-          "pt": "golfinho",
-          "sv": "delfin",
-          "type": "substantiv",
-          "example_pt": "Vimos um golfinho a saltar no mar.",
-          "example_sv": "Vi såg en delfin hoppa i havet."
-        },
-        {
-          "pt": "esquilo",
-          "sv": "ekorre",
-          "type": "substantiv",
-          "example_pt": "O esquilo escondeu as nozes na árvore.",
-          "example_sv": "Ekorren gömde nötterna i trädet."
-        }
-      ]
-    },
-    {
-      "theme": "tid och datum",
-      "words": [
-        {
-          "pt": "amanhecer",
-          "sv": "gryning",
-          "type": "substantiv",
-          "example_pt": "Acordei ao amanhecer para ver o sol nascer.",
-          "example_sv": "Jag vaknade i gryningen för att se soluppgången."
-        },
-        {
-          "pt": "meia-noite",
-          "sv": "midnatt",
-          "type": "substantiv",
-          "example_pt": "O comboio chegou à meia-noite.",
-          "example_sv": "Tåget anlände vid midnatt."
-        },
-        {
-          "pt": "quinzenal",
-          "sv": "varannan vecka",
+          "pt": "consciente",
+          "sv": "medveten",
           "type": "adjektiv",
-          "example_pt": "Temos reuniões quinzenais na empresa.",
-          "example_sv": "Vi har möten varannan vecka på företaget."
-        },
+          "example_pt": "O doente estava consciente depois da operação.",
+          "example_sv": "Patienten var medveten efter operationen."
+        }
+      ]
+    },
+    {
+      "theme": "Hem och möbler",
+      "words": [
         {
-          "pt": "entretanto",
-          "sv": "under tiden",
-          "type": "fras",
-          "example_pt": "Entretanto, ele preparou o jantar.",
-          "example_sv": "Under tiden lagade han middag."
-        },
-        {
-          "pt": "época",
-          "sv": "säsong",
+          "pt": "gaveta",
+          "sv": "låda",
           "type": "substantiv",
-          "example_pt": "A época de verão começa em junho.",
-          "example_sv": "Sommarsäsongen börjar i juni."
+          "example_pt": "As meias estão na gaveta de baixo.",
+          "example_sv": "Strumporna ligger i den nedre lådan."
         },
         {
-          "pt": "semana passada",
-          "sv": "förra veckan",
-          "type": "fras",
-          "example_pt": "Semana passada fui ao médico.",
-          "example_sv": "Förra veckan gick jag till läkaren."
-        },
-        {
-          "pt": "daqui a pouco",
-          "sv": "om en stund",
-          "type": "fras",
-          "example_pt": "Daqui a pouco chegamos ao destino.",
-          "example_sv": "Om en stund är vi framme vid målet."
-        },
-        {
-          "pt": "duração",
-          "sv": "varaktighet",
+          "pt": "prateleira",
+          "sv": "hylla",
           "type": "substantiv",
-          "example_pt": "A duração do filme é de duas horas.",
-          "example_sv": "Filmens varaktighet är två timmar."
+          "example_pt": "Os livros estão organizados na prateleira.",
+          "example_sv": "Böckerna är ordnade på hyllan."
+        },
+        {
+          "pt": "azulejo",
+          "sv": "kakel",
+          "type": "substantiv",
+          "example_pt": "Os azulejos da cozinha são brancos e azuis.",
+          "example_sv": "Kaklet i köket är vitt och blått."
+        },
+        {
+          "pt": "cortina",
+          "sv": "gardin",
+          "type": "substantiv",
+          "example_pt": "Fecha as cortinas porque o sol está muito forte.",
+          "example_sv": "Stäng gardinerna för solen är väldigt stark."
+        },
+        {
+          "pt": "espelho",
+          "sv": "spegel",
+          "type": "substantiv",
+          "example_pt": "Há um grande espelho no corredor.",
+          "example_sv": "Det finns en stor spegel i korridoren."
+        },
+        {
+          "pt": "aspirar",
+          "sv": "dammsuga",
+          "type": "verb",
+          "example_pt": "Ela aspira a sala todos os sábados.",
+          "example_sv": "Hon dammsugrar vardagsrummet varje lördag."
+        },
+        {
+          "pt": "armário",
+          "sv": "garderob",
+          "type": "substantiv",
+          "example_pt": "O armário do quarto está cheio de roupa.",
+          "example_sv": "Garderoben i sovrummet är full med kläder."
+        },
+        {
+          "pt": "lareira",
+          "sv": "eldstad",
+          "type": "substantiv",
+          "example_pt": "Ligámos a lareira porque estava muito frio.",
+          "example_sv": "Vi tände eldstaden eftersom det var mycket kallt."
+        }
+      ]
+    },
+    {
+      "theme": "Känslor och adjektiv",
+      "words": [
+        {
+          "pt": "acolhedor",
+          "sv": "välkomnande",
+          "type": "adjektiv",
+          "example_pt": "O apartamento tem uma atmosfera muito acolhedora.",
+          "example_sv": "Lägenheten har en mycket välkomnande atmosfär."
+        },
+        {
+          "pt": "angustiado",
+          "sv": "plågad",
+          "type": "adjektiv",
+          "example_pt": "Ele ficou angustiado ao ouvir a notícia.",
+          "example_sv": "Han blev plågad när han hörde nyheten."
+        },
+        {
+          "pt": "deslumbrado",
+          "sv": "hänförd",
+          "type": "adjektiv",
+          "example_pt": "Ficámos deslumbrados com a paisagem da serra.",
+          "example_sv": "Vi blev hänförda av bergsutsikten."
+        },
+        {
+          "pt": "arrependido",
+          "sv": "ångerfull",
+          "type": "adjektiv",
+          "example_pt": "Ela estava arrependida do que disse.",
+          "example_sv": "Hon var ångerfull över vad hon hade sagt."
+        },
+        {
+          "pt": "animado",
+          "sv": "upprymd",
+          "type": "adjektiv",
+          "example_pt": "Os alunos estavam muito animados antes das férias.",
+          "example_sv": "Eleverna var väldigt upprymdda inför loven."
+        },
+        {
+          "pt": "perturbado",
+          "sv": "störd",
+          "type": "adjektiv",
+          "example_pt": "Ele ficou perturbado com o comportamento do colega.",
+          "example_sv": "Han blev störd av kollegan beteende."
+        },
+        {
+          "pt": "encantado",
+          "sv": "förtjust",
+          "type": "adjektiv",
+          "example_pt": "A criança ficou encantada com os presentes.",
+          "example_sv": "Barnet var förtjust i presenterana."
+        },
+        {
+          "pt": "inseguro",
+          "sv": "osäker",
+          "type": "adjektiv",
+          "example_pt": "Sentia-me inseguro no primeiro dia de trabalho.",
+          "example_sv": "Jag kände mig osäker på min första arbetsdag."
         }
       ]
     }

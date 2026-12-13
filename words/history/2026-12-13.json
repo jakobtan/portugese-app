@@ -1,0 +1,188 @@
+{
+  "date": "2026-12-13",
+  "sets": [
+    {
+      "theme": "Kropp och hälsa",
+      "words": [
+        {
+          "pt": "pulso",
+          "sv": "handled",
+          "type": "substantiv",
+          "example_pt": "Ele partiu o pulso a jogar futebol.",
+          "example_sv": "Han bröt handleden när han spelade fotboll."
+        },
+        {
+          "pt": "têmpora",
+          "sv": "tinning",
+          "type": "substantiv",
+          "example_pt": "Sinto uma dor na têmpora direita.",
+          "example_sv": "Jag känner en smärta i höger tinning."
+        },
+        {
+          "pt": "nuca",
+          "sv": "nacke",
+          "type": "substantiv",
+          "example_pt": "A massagem na nuca aliviou a tensão.",
+          "example_sv": "Massagen i nacken lättade på spänningen."
+        },
+        {
+          "pt": "sangrar",
+          "sv": "blöda",
+          "type": "verb",
+          "example_pt": "O corte no dedo começou a sangrar.",
+          "example_sv": "Snittet på fingret började blöda."
+        },
+        {
+          "pt": "inchaço",
+          "sv": "svullnad",
+          "type": "substantiv",
+          "example_pt": "O médico examinou o inchaço no tornozelo.",
+          "example_sv": "Läkaren undersökte svullnaden i ankeln."
+        },
+        {
+          "pt": "vacina",
+          "sv": "vaccin",
+          "type": "substantiv",
+          "example_pt": "A vacina contra a gripe é recomendada no inverno.",
+          "example_sv": "Influensavaccinet rekommenderas på vintern."
+        },
+        {
+          "pt": "torcer",
+          "sv": "stuka",
+          "type": "verb",
+          "example_pt": "Ela torceu o tornozelo ao descer as escadas.",
+          "example_sv": "Hon stukade ankeln när hon gick nerför trapporna."
+        },
+        {
+          "pt": "consciente",
+          "sv": "medveten",
+          "type": "adjektiv",
+          "example_pt": "O doente estava consciente depois da operação.",
+          "example_sv": "Patienten var medveten efter operationen."
+        }
+      ]
+    },
+    {
+      "theme": "Hem och möbler",
+      "words": [
+        {
+          "pt": "gaveta",
+          "sv": "låda",
+          "type": "substantiv",
+          "example_pt": "As meias estão na gaveta de baixo.",
+          "example_sv": "Strumporna ligger i den nedre lådan."
+        },
+        {
+          "pt": "prateleira",
+          "sv": "hylla",
+          "type": "substantiv",
+          "example_pt": "Os livros estão organizados na prateleira.",
+          "example_sv": "Böckerna är ordnade på hyllan."
+        },
+        {
+          "pt": "azulejo",
+          "sv": "kakel",
+          "type": "substantiv",
+          "example_pt": "Os azulejos da cozinha são brancos e azuis.",
+          "example_sv": "Kaklet i köket är vitt och blått."
+        },
+        {
+          "pt": "cortina",
+          "sv": "gardin",
+          "type": "substantiv",
+          "example_pt": "Fecha as cortinas porque o sol está muito forte.",
+          "example_sv": "Stäng gardinerna för solen är väldigt stark."
+        },
+        {
+          "pt": "espelho",
+          "sv": "spegel",
+          "type": "substantiv",
+          "example_pt": "Há um grande espelho no corredor.",
+          "example_sv": "Det finns en stor spegel i korridoren."
+        },
+        {
+          "pt": "aspirar",
+          "sv": "dammsuga",
+          "type": "verb",
+          "example_pt": "Ela aspira a sala todos os sábados.",
+          "example_sv": "Hon dammsugrar vardagsrummet varje lördag."
+        },
+        {
+          "pt": "armário",
+          "sv": "garderob",
+          "type": "substantiv",
+          "example_pt": "O armário do quarto está cheio de roupa.",
+          "example_sv": "Garderoben i sovrummet är full med kläder."
+        },
+        {
+          "pt": "lareira",
+          "sv": "eldstad",
+          "type": "substantiv",
+          "example_pt": "Ligámos a lareira porque estava muito frio.",
+          "example_sv": "Vi tände eldstaden eftersom det var mycket kallt."
+        }
+      ]
+    },
+    {
+      "theme": "Känslor och adjektiv",
+      "words": [
+        {
+          "pt": "acolhedor",
+          "sv": "välkomnande",
+          "type": "adjektiv",
+          "example_pt": "O apartamento tem uma atmosfera muito acolhedora.",
+          "example_sv": "Lägenheten har en mycket välkomnande atmosfär."
+        },
+        {
+          "pt": "angustiado",
+          "sv": "plågad",
+          "type": "adjektiv",
+          "example_pt": "Ele ficou angustiado ao ouvir a notícia.",
+          "example_sv": "Han blev plågad när han hörde nyheten."
+        },
+        {
+          "pt": "deslumbrado",
+          "sv": "hänförd",
+          "type": "adjektiv",
+          "example_pt": "Ficámos deslumbrados com a paisagem da serra.",
+          "example_sv": "Vi blev hänförda av bergsutsikten."
+        },
+        {
+          "pt": "arrependido",
+          "sv": "ångerfull",
+          "type": "adjektiv",
+          "example_pt": "Ela estava arrependida do que disse.",
+          "example_sv": "Hon var ångerfull över vad hon hade sagt."
+        },
+        {
+          "pt": "animado",
+          "sv": "upprymd",
+          "type": "adjektiv",
+          "example_pt": "Os alunos estavam muito animados antes das férias.",
+          "example_sv": "Eleverna var väldigt upprymdda inför loven."
+        },
+        {
+          "pt": "perturbado",
+          "sv": "störd",
+          "type": "adjektiv",
+          "example_pt": "Ele ficou perturbado com o comportamento do colega.",
+          "example_sv": "Han blev störd av kollegan beteende."
+        },
+        {
+          "pt": "encantado",
+          "sv": "förtjust",
+          "type": "adjektiv",
+          "example_pt": "A criança ficou encantada com os presentes.",
+          "example_sv": "Barnet var förtjust i presenterana."
+        },
+        {
+          "pt": "inseguro",
+          "sv": "osäker",
+          "type": "adjektiv",
+          "example_pt": "Sentia-me inseguro no primeiro dia de trabalho.",
+          "example_sv": "Jag kände mig osäker på min första arbetsdag."
+        }
+      ]
+    }
+  ]
+}
