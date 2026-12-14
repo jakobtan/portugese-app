@@ -1,0 +1,188 @@
+{
+  "date": "2026-12-14",
+  "sets": [
+    {
+      "theme": "Kropp och hälsa",
+      "words": [
+        {
+          "pt": "tornozelo",
+          "sv": "fotled",
+          "type": "substantiv",
+          "example_pt": "Torci o tornozelo a correr.",
+          "example_sv": "Jag vrickade fotleden när jag sprang."
+        },
+        {
+          "pt": "cotovelo",
+          "sv": "armbåge",
+          "type": "substantiv",
+          "example_pt": "Ele bateu o cotovelo na mesa.",
+          "example_sv": "Han slog armbågen i bordet."
+        },
+        {
+          "pt": "testa",
+          "sv": "panna",
+          "type": "substantiv",
+          "example_pt": "Ela tem febre, a testa está quente.",
+          "example_sv": "Hon har feber, pannan är varm."
+        },
+        {
+          "pt": "punho",
+          "sv": "handled",
+          "type": "substantiv",
+          "example_pt": "O punho dele ficou inchado após a queda.",
+          "example_sv": "Hans handled svullnade upp efter fallet."
+        },
+        {
+          "pt": "engolir",
+          "sv": "svälja",
+          "type": "verb",
+          "example_pt": "É difícil engolir este comprimido.",
+          "example_sv": "Det är svårt att svälja den här tabletten."
+        },
+        {
+          "pt": "cicatrizar",
+          "sv": "läka",
+          "type": "verb",
+          "example_pt": "A ferida vai cicatrizar em poucos dias.",
+          "example_sv": "Såret kommer att läka på några dagar."
+        },
+        {
+          "pt": "resfriado",
+          "sv": "förkylning",
+          "type": "substantiv",
+          "example_pt": "Fiquei com um resfriado por causa do frio.",
+          "example_sv": "Jag fick en förkylning på grund av kylan."
+        },
+        {
+          "pt": "internamento",
+          "sv": "sjukhusvistelse",
+          "type": "substantiv",
+          "example_pt": "O internamento durou três dias.",
+          "example_sv": "Sjukhusvistelsen varade i tre dagar."
+        }
+      ]
+    },
+    {
+      "theme": "Arbete och karriär",
+      "words": [
+        {
+          "pt": "reunião",
+          "sv": "möte",
+          "type": "substantiv",
+          "example_pt": "Temos uma reunião importante amanhã de manhã.",
+          "example_sv": "Vi har ett viktigt möte imorgon bitti."
+        },
+        {
+          "pt": "contrato",
+          "sv": "kontrakt",
+          "type": "substantiv",
+          "example_pt": "Assinei o contrato de trabalho hoje.",
+          "example_sv": "Jag skrev under arbetsavtalet idag."
+        },
+        {
+          "pt": "prazo",
+          "sv": "deadline",
+          "type": "substantiv",
+          "example_pt": "O prazo para entregar o relatório é sexta-feira.",
+          "example_sv": "Deadlinen för att lämna in rapporten är på fredag."
+        },
+        {
+          "pt": "colega",
+          "sv": "kollega",
+          "type": "substantiv",
+          "example_pt": "O meu colega ajudou-me com o projeto.",
+          "example_sv": "Min kollega hjälpte mig med projektet."
+        },
+        {
+          "pt": "promover",
+          "sv": "befordra",
+          "type": "verb",
+          "example_pt": "A empresa decidiu promover-me este ano.",
+          "example_sv": "Företaget bestämde sig för att befordra mig i år."
+        },
+        {
+          "pt": "fatura",
+          "sv": "faktura",
+          "type": "substantiv",
+          "example_pt": "Enviei a fatura ao cliente ontem.",
+          "example_sv": "Jag skickade fakturan till kunden igår."
+        },
+        {
+          "pt": "candidato",
+          "sv": "kandidat",
+          "type": "substantiv",
+          "example_pt": "Há muitos candidatos para este cargo.",
+          "example_sv": "Det finns många kandidater till den här tjänsten."
+        },
+        {
+          "pt": "teletrabalho",
+          "sv": "distansarbete",
+          "type": "substantiv",
+          "example_pt": "O teletrabalho tornou-se muito comum.",
+          "example_sv": "Distansarbete har blivit mycket vanligt."
+        }
+      ]
+    },
+    {
+      "theme": "Natur och väder",
+      "words": [
+        {
+          "pt": "chuva",
+          "sv": "regn",
+          "type": "substantiv",
+          "example_pt": "A chuva começou de repente à tarde.",
+          "example_sv": "Regnet började plötsligt på eftermiddagen."
+        },
+        {
+          "pt": "onda",
+          "sv": "våg",
+          "type": "substantiv",
+          "example_pt": "As ondas do mar eram muito altas hoje.",
+          "example_sv": "Havsvågorna var mycket höga idag."
+        },
+        {
+          "pt": "penhasco",
+          "sv": "klippa",
+          "type": "substantiv",
+          "example_pt": "O penhasco cai diretamente para o mar.",
+          "example_sv": "Klippan faller direkt ned mot havet."
+        },
+        {
+          "pt": "prado",
+          "sv": "äng",
+          "type": "substantiv",
+          "example_pt": "As crianças brincaram no prado verde.",
+          "example_sv": "Barnen lekte på den gröna ängen."
+        },
+        {
+          "pt": "trovoada",
+          "sv": "åskväder",
+          "type": "substantiv",
+          "example_pt": "Houve uma trovoada forte esta noite.",
+          "example_sv": "Det var ett kraftigt åskväder i natt."
+        },
+        {
+          "pt": "encosta",
+          "sv": "sluttning",
+          "type": "substantiv",
+          "example_pt": "A encosta da montanha estava coberta de neve.",
+          "example_sv": "Bergsluttningen var täckt av snö."
+        },
+        {
+          "pt": "aurora",
+          "sv": "gryning",
+          "type": "substantiv",
+          "example_pt": "Acordei cedo para ver a aurora.",
+          "example_sv": "Jag vaknade tidigt för att se gryningen."
+        },
+        {
+          "pt": "poça",
+          "sv": "pöl",
+          "type": "substantiv",
+          "example_pt": "As crianças saltaram para a poça de água.",
+          "example_sv": "Barnen hoppade i vattenpölen."
+        }
+      ]
+    }
+  ]
+}
