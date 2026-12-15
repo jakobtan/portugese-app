@@ -1,0 +1,188 @@
+{
+  "date": "2026-12-15",
+  "sets": [
+    {
+      "theme": "kläder och mode",
+      "words": [
+        {
+          "pt": "manga",
+          "sv": "ärm",
+          "type": "substantiv",
+          "example_pt": "Esta camisola tem manga comprida.",
+          "example_sv": "Den här tröjan har lång ärm."
+        },
+        {
+          "pt": "gola",
+          "sv": "krage",
+          "type": "substantiv",
+          "example_pt": "A gola do casaco é muito quente.",
+          "example_sv": "Kragen på jackan är mycket varm."
+        },
+        {
+          "pt": "bolso",
+          "sv": "ficka",
+          "type": "substantiv",
+          "example_pt": "Meti o telemóvel no bolso.",
+          "example_sv": "Jag stoppade mobilen i fickan."
+        },
+        {
+          "pt": "tecido",
+          "sv": "tyg",
+          "type": "substantiv",
+          "example_pt": "Este tecido é muito suave.",
+          "example_sv": "Det här tyget är mycket mjukt."
+        },
+        {
+          "pt": "apertar",
+          "sv": "knäppa",
+          "type": "verb",
+          "example_pt": "Apertas os botões do casaco.",
+          "example_sv": "Du knäpper knapparna på jackan."
+        },
+        {
+          "pt": "bordado",
+          "sv": "broderi",
+          "type": "substantiv",
+          "example_pt": "O vestido tem um bordado bonito.",
+          "example_sv": "Klänningen har ett vackert broderi."
+        },
+        {
+          "pt": "comprimento",
+          "sv": "längd",
+          "type": "substantiv",
+          "example_pt": "O comprimento da saia é perfeito.",
+          "example_sv": "Kjolens längd är perfekt."
+        },
+        {
+          "pt": "desgastado",
+          "sv": "sliten",
+          "type": "adjektiv",
+          "example_pt": "As calças estão muito desgastadas.",
+          "example_sv": "Byxorna är mycket slitna."
+        }
+      ]
+    },
+    {
+      "theme": "djur",
+      "words": [
+        {
+          "pt": "corça",
+          "sv": "rådjur (hona)",
+          "type": "substantiv",
+          "example_pt": "A corça atravessou o caminho rapidamente.",
+          "example_sv": "Rådjuret korsade vägen snabbt."
+        },
+        {
+          "pt": "pombo",
+          "sv": "duva",
+          "type": "substantiv",
+          "example_pt": "Há muitos pombos na praça central.",
+          "example_sv": "Det finns många duvor på torget."
+        },
+        {
+          "pt": "enguia",
+          "sv": "ål",
+          "type": "substantiv",
+          "example_pt": "A enguia vive nos rios e no mar.",
+          "example_sv": "Ålen lever i floder och i havet."
+        },
+        {
+          "pt": "veado",
+          "sv": "hjort",
+          "type": "substantiv",
+          "example_pt": "O veado tem chifres enormes.",
+          "example_sv": "Hjorten har enorma horn."
+        },
+        {
+          "pt": "grou",
+          "sv": "trana",
+          "type": "substantiv",
+          "example_pt": "O grou migra para o sul no inverno.",
+          "example_sv": "Tranan migrerar söderut på vintern."
+        },
+        {
+          "pt": "texugo",
+          "sv": "grävling",
+          "type": "substantiv",
+          "example_pt": "O texugo é um animal noturno.",
+          "example_sv": "Grävlingen är ett nattdjur."
+        },
+        {
+          "pt": "poldro",
+          "sv": "föl",
+          "type": "substantiv",
+          "example_pt": "O poldro correu ao lado da mãe.",
+          "example_sv": "Fölet sprang bredvid sin mamma."
+        },
+        {
+          "pt": "rouxinol",
+          "sv": "näktergal",
+          "type": "substantiv",
+          "example_pt": "O rouxinol canta maravilhosamente à noite.",
+          "example_sv": "Näktergalen sjunger underbart om natten."
+        }
+      ]
+    },
+    {
+      "theme": "mat och dryck",
+      "words": [
+        {
+          "pt": "alecrim",
+          "sv": "rosmarin",
+          "type": "substantiv",
+          "example_pt": "Usei alecrim para temperar o frango.",
+          "example_sv": "Jag använde rosmarin för att krydda kycklingen."
+        },
+        {
+          "pt": "marmelo",
+          "sv": "kvitten",
+          "type": "substantiv",
+          "example_pt": "Fizemos doce de marmelo em casa.",
+          "example_sv": "Vi gjorde kvittensylt hemma."
+        },
+        {
+          "pt": "trigo",
+          "sv": "vete",
+          "type": "substantiv",
+          "example_pt": "O pão é feito com farinha de trigo.",
+          "example_sv": "Brödet är gjort av vetemjöl."
+        },
+        {
+          "pt": "molho",
+          "sv": "sås",
+          "type": "substantiv",
+          "example_pt": "O molho de tomate estava delicioso.",
+          "example_sv": "Tomatsåsen var utsökt."
+        },
+        {
+          "pt": "escalfar",
+          "sv": "pochera",
+          "type": "verb",
+          "example_pt": "Vou escalfar os ovos para o pequeno-almoço.",
+          "example_sv": "Jag ska pochera äggen till frukost."
+        },
+        {
+          "pt": "refogado",
+          "sv": "stekgrund/sofrito",
+          "type": "substantiv",
+          "example_pt": "O refogado com cebola e alho dá sabor ao prato.",
+          "example_sv": "Stekgrunden med lök och vitlök ger rätten smak."
+        },
+        {
+          "pt": "amargo",
+          "sv": "bitter",
+          "type": "adjektiv",
+          "example_pt": "Este chocolate é muito amargo.",
+          "example_sv": "Den här chokladen är mycket bitter."
+        },
+        {
+          "pt": "caneca",
+          "sv": "mugg",
+          "type": "substantiv",
+          "example_pt": "Bebi uma caneca de chá quente.",
+          "example_sv": "Jag drack en mugg varmt te."
+        }
+      ]
+    }
+  ]
+}

@@ -1,186 +1,186 @@
 {
-  "date": "2026-12-14",
+  "date": "2026-12-15",
   "sets": [
     {
-      "theme": "Kropp och hälsa",
+      "theme": "kläder och mode",
       "words": [
         {
-          "pt": "tornozelo",
-          "sv": "fotled",
+          "pt": "manga",
+          "sv": "ärm",
           "type": "substantiv",
-          "example_pt": "Torci o tornozelo a correr.",
-          "example_sv": "Jag vrickade fotleden när jag sprang."
+          "example_pt": "Esta camisola tem manga comprida.",
+          "example_sv": "Den här tröjan har lång ärm."
         },
         {
-          "pt": "cotovelo",
-          "sv": "armbåge",
+          "pt": "gola",
+          "sv": "krage",
           "type": "substantiv",
-          "example_pt": "Ele bateu o cotovelo na mesa.",
-          "example_sv": "Han slog armbågen i bordet."
+          "example_pt": "A gola do casaco é muito quente.",
+          "example_sv": "Kragen på jackan är mycket varm."
         },
         {
-          "pt": "testa",
-          "sv": "panna",
+          "pt": "bolso",
+          "sv": "ficka",
           "type": "substantiv",
-          "example_pt": "Ela tem febre, a testa está quente.",
-          "example_sv": "Hon har feber, pannan är varm."
+          "example_pt": "Meti o telemóvel no bolso.",
+          "example_sv": "Jag stoppade mobilen i fickan."
         },
         {
-          "pt": "punho",
-          "sv": "handled",
+          "pt": "tecido",
+          "sv": "tyg",
           "type": "substantiv",
-          "example_pt": "O punho dele ficou inchado após a queda.",
-          "example_sv": "Hans handled svullnade upp efter fallet."
+          "example_pt": "Este tecido é muito suave.",
+          "example_sv": "Det här tyget är mycket mjukt."
         },
         {
-          "pt": "engolir",
-          "sv": "svälja",
+          "pt": "apertar",
+          "sv": "knäppa",
           "type": "verb",
-          "example_pt": "É difícil engolir este comprimido.",
-          "example_sv": "Det är svårt att svälja den här tabletten."
+          "example_pt": "Apertas os botões do casaco.",
+          "example_sv": "Du knäpper knapparna på jackan."
         },
         {
-          "pt": "cicatrizar",
-          "sv": "läka",
-          "type": "verb",
-          "example_pt": "A ferida vai cicatrizar em poucos dias.",
-          "example_sv": "Såret kommer att läka på några dagar."
-        },
-        {
-          "pt": "resfriado",
-          "sv": "förkylning",
+          "pt": "bordado",
+          "sv": "broderi",
           "type": "substantiv",
-          "example_pt": "Fiquei com um resfriado por causa do frio.",
-          "example_sv": "Jag fick en förkylning på grund av kylan."
+          "example_pt": "O vestido tem um bordado bonito.",
+          "example_sv": "Klänningen har ett vackert broderi."
         },
         {
-          "pt": "internamento",
-          "sv": "sjukhusvistelse",
+          "pt": "comprimento",
+          "sv": "längd",
           "type": "substantiv",
-          "example_pt": "O internamento durou três dias.",
-          "example_sv": "Sjukhusvistelsen varade i tre dagar."
+          "example_pt": "O comprimento da saia é perfeito.",
+          "example_sv": "Kjolens längd är perfekt."
+        },
+        {
+          "pt": "desgastado",
+          "sv": "sliten",
+          "type": "adjektiv",
+          "example_pt": "As calças estão muito desgastadas.",
+          "example_sv": "Byxorna är mycket slitna."
         }
       ]
     },
     {
-      "theme": "Arbete och karriär",
+      "theme": "djur",
       "words": [
         {
-          "pt": "reunião",
-          "sv": "möte",
+          "pt": "corça",
+          "sv": "rådjur (hona)",
           "type": "substantiv",
-          "example_pt": "Temos uma reunião importante amanhã de manhã.",
-          "example_sv": "Vi har ett viktigt möte imorgon bitti."
+          "example_pt": "A corça atravessou o caminho rapidamente.",
+          "example_sv": "Rådjuret korsade vägen snabbt."
         },
         {
-          "pt": "contrato",
-          "sv": "kontrakt",
+          "pt": "pombo",
+          "sv": "duva",
           "type": "substantiv",
-          "example_pt": "Assinei o contrato de trabalho hoje.",
-          "example_sv": "Jag skrev under arbetsavtalet idag."
+          "example_pt": "Há muitos pombos na praça central.",
+          "example_sv": "Det finns många duvor på torget."
         },
         {
-          "pt": "prazo",
-          "sv": "deadline",
+          "pt": "enguia",
+          "sv": "ål",
           "type": "substantiv",
-          "example_pt": "O prazo para entregar o relatório é sexta-feira.",
-          "example_sv": "Deadlinen för att lämna in rapporten är på fredag."
+          "example_pt": "A enguia vive nos rios e no mar.",
+          "example_sv": "Ålen lever i floder och i havet."
         },
         {
-          "pt": "colega",
-          "sv": "kollega",
+          "pt": "veado",
+          "sv": "hjort",
           "type": "substantiv",
-          "example_pt": "O meu colega ajudou-me com o projeto.",
-          "example_sv": "Min kollega hjälpte mig med projektet."
+          "example_pt": "O veado tem chifres enormes.",
+          "example_sv": "Hjorten har enorma horn."
         },
         {
-          "pt": "promover",
-          "sv": "befordra",
-          "type": "verb",
-          "example_pt": "A empresa decidiu promover-me este ano.",
-          "example_sv": "Företaget bestämde sig för att befordra mig i år."
+          "pt": "grou",
+          "sv": "trana",
+          "type": "substantiv",
+          "example_pt": "O grou migra para o sul no inverno.",
+          "example_sv": "Tranan migrerar söderut på vintern."
         },
         {
-          "pt": "fatura",
-          "sv": "faktura",
+          "pt": "texugo",
+          "sv": "grävling",
           "type": "substantiv",
-          "example_pt": "Enviei a fatura ao cliente ontem.",
-          "example_sv": "Jag skickade fakturan till kunden igår."
+          "example_pt": "O texugo é um animal noturno.",
+          "example_sv": "Grävlingen är ett nattdjur."
         },
         {
-          "pt": "candidato",
-          "sv": "kandidat",
+          "pt": "poldro",
+          "sv": "föl",
           "type": "substantiv",
-          "example_pt": "Há muitos candidatos para este cargo.",
-          "example_sv": "Det finns många kandidater till den här tjänsten."
+          "example_pt": "O poldro correu ao lado da mãe.",
+          "example_sv": "Fölet sprang bredvid sin mamma."
         },
         {
-          "pt": "teletrabalho",
-          "sv": "distansarbete",
+          "pt": "rouxinol",
+          "sv": "näktergal",
           "type": "substantiv",
-          "example_pt": "O teletrabalho tornou-se muito comum.",
-          "example_sv": "Distansarbete har blivit mycket vanligt."
+          "example_pt": "O rouxinol canta maravilhosamente à noite.",
+          "example_sv": "Näktergalen sjunger underbart om natten."
         }
       ]
     },
     {
-      "theme": "Natur och väder",
+      "theme": "mat och dryck",
       "words": [
         {
-          "pt": "chuva",
-          "sv": "regn",
+          "pt": "alecrim",
+          "sv": "rosmarin",
           "type": "substantiv",
-          "example_pt": "A chuva começou de repente à tarde.",
-          "example_sv": "Regnet började plötsligt på eftermiddagen."
+          "example_pt": "Usei alecrim para temperar o frango.",
+          "example_sv": "Jag använde rosmarin för att krydda kycklingen."
         },
         {
-          "pt": "onda",
-          "sv": "våg",
+          "pt": "marmelo",
+          "sv": "kvitten",
           "type": "substantiv",
-          "example_pt": "As ondas do mar eram muito altas hoje.",
-          "example_sv": "Havsvågorna var mycket höga idag."
+          "example_pt": "Fizemos doce de marmelo em casa.",
+          "example_sv": "Vi gjorde kvittensylt hemma."
         },
         {
-          "pt": "penhasco",
-          "sv": "klippa",
+          "pt": "trigo",
+          "sv": "vete",
           "type": "substantiv",
-          "example_pt": "O penhasco cai diretamente para o mar.",
-          "example_sv": "Klippan faller direkt ned mot havet."
+          "example_pt": "O pão é feito com farinha de trigo.",
+          "example_sv": "Brödet är gjort av vetemjöl."
         },
         {
-          "pt": "prado",
-          "sv": "äng",
+          "pt": "molho",
+          "sv": "sås",
           "type": "substantiv",
-          "example_pt": "As crianças brincaram no prado verde.",
-          "example_sv": "Barnen lekte på den gröna ängen."
+          "example_pt": "O molho de tomate estava delicioso.",
+          "example_sv": "Tomatsåsen var utsökt."
         },
         {
-          "pt": "trovoada",
-          "sv": "åskväder",
-          "type": "substantiv",
-          "example_pt": "Houve uma trovoada forte esta noite.",
-          "example_sv": "Det var ett kraftigt åskväder i natt."
+          "pt": "escalfar",
+          "sv": "pochera",
+          "type": "verb",
+          "example_pt": "Vou escalfar os ovos para o pequeno-almoço.",
+          "example_sv": "Jag ska pochera äggen till frukost."
         },
         {
-          "pt": "encosta",
-          "sv": "sluttning",
+          "pt": "refogado",
+          "sv": "stekgrund/sofrito",
           "type": "substantiv",
-          "example_pt": "A encosta da montanha estava coberta de neve.",
-          "example_sv": "Bergsluttningen var täckt av snö."
+          "example_pt": "O refogado com cebola e alho dá sabor ao prato.",
+          "example_sv": "Stekgrunden med lök och vitlök ger rätten smak."
         },
         {
-          "pt": "aurora",
-          "sv": "gryning",
-          "type": "substantiv",
-          "example_pt": "Acordei cedo para ver a aurora.",
-          "example_sv": "Jag vaknade tidigt för att se gryningen."
+          "pt": "amargo",
+          "sv": "bitter",
+          "type": "adjektiv",
+          "example_pt": "Este chocolate é muito amargo.",
+          "example_sv": "Den här chokladen är mycket bitter."
         },
         {
-          "pt": "poça",
-          "sv": "pöl",
+          "pt": "caneca",
+          "sv": "mugg",
           "type": "substantiv",
-          "example_pt": "As crianças saltaram para a poça de água.",
-          "example_sv": "Barnen hoppade i vattenpölen."
+          "example_pt": "Bebi uma caneca de chá quente.",
+          "example_sv": "Jag drack en mugg varmt te."
         }
       ]
     }
