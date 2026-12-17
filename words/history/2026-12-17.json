@@ -1,0 +1,188 @@
+{
+  "date": "2026-12-17",
+  "sets": [
+    {
+      "theme": "mat och dryck",
+      "words": [
+        {
+          "pt": "espinafre",
+          "sv": "spenat",
+          "type": "substantiv",
+          "example_pt": "Eu como espinafre ao jantar.",
+          "example_sv": "Jag äter spenat till middag."
+        },
+        {
+          "pt": "camarão",
+          "sv": "räka",
+          "type": "substantiv",
+          "example_pt": "O camarão está muito fresco hoje.",
+          "example_sv": "Räkan är mycket färsk idag."
+        },
+        {
+          "pt": "melancia",
+          "sv": "vattenmelon",
+          "type": "substantiv",
+          "example_pt": "A melancia é doce no verão.",
+          "example_sv": "Vattenmelonen är söt på sommaren."
+        },
+        {
+          "pt": "cerveja",
+          "sv": "öl",
+          "type": "substantiv",
+          "example_pt": "Ele pediu uma cerveja fria.",
+          "example_sv": "Han beställde ett kallt öl."
+        },
+        {
+          "pt": "queijo",
+          "sv": "ost",
+          "type": "substantiv",
+          "example_pt": "Gosto de queijo com pão.",
+          "example_sv": "Jag gillar ost med bröd."
+        },
+        {
+          "pt": "beterraba",
+          "sv": "rödbeta",
+          "type": "substantiv",
+          "example_pt": "A beterraba tem uma cor muito forte.",
+          "example_sv": "Rödbetor har en mycket stark färg."
+        },
+        {
+          "pt": "coentros",
+          "sv": "koriander",
+          "type": "substantiv",
+          "example_pt": "Adicionei coentros à sopa.",
+          "example_sv": "Jag tillsatte koriander i soppan."
+        },
+        {
+          "pt": "polvo",
+          "sv": "bläckfisk",
+          "type": "substantiv",
+          "example_pt": "O polvo grelhado é delicioso.",
+          "example_sv": "Grillad bläckfisk är läckert."
+        }
+      ]
+    },
+    {
+      "theme": "resor och transport",
+      "words": [
+        {
+          "pt": "passageiro",
+          "sv": "passagerare",
+          "type": "substantiv",
+          "example_pt": "O passageiro perdeu a mala.",
+          "example_sv": "Passageraren tappade bort sin väska."
+        },
+        {
+          "pt": "bilhete",
+          "sv": "biljett",
+          "type": "substantiv",
+          "example_pt": "Comprei um bilhete de ida e volta.",
+          "example_sv": "Jag köpte en tur- och returbiljett."
+        },
+        {
+          "pt": "autocarro",
+          "sv": "buss",
+          "type": "substantiv",
+          "example_pt": "O autocarro chegou atrasado.",
+          "example_sv": "Bussen kom försenad."
+        },
+        {
+          "pt": "caminho-de-ferro",
+          "sv": "järnväg",
+          "type": "substantiv",
+          "example_pt": "Viajei de caminho-de-ferro pelo país.",
+          "example_sv": "Jag reste med järnväg genom landet."
+        },
+        {
+          "pt": "alfândega",
+          "sv": "tull",
+          "type": "substantiv",
+          "example_pt": "Passei pela alfândega sem problemas.",
+          "example_sv": "Jag passerade tullen utan problem."
+        },
+        {
+          "pt": "transbordo",
+          "sv": "byte",
+          "type": "substantiv",
+          "example_pt": "Tenho um transbordo em Lisboa.",
+          "example_sv": "Jag har ett byte i Lissabon."
+        },
+        {
+          "pt": "condutor",
+          "sv": "förare",
+          "type": "substantiv",
+          "example_pt": "O condutor conhece bem as estradas.",
+          "example_sv": "Föraren känner vägarna väl."
+        },
+        {
+          "pt": "embarcar",
+          "sv": "gå ombord",
+          "type": "verb",
+          "example_pt": "Vamos embarcar daqui a uma hora.",
+          "example_sv": "Vi går ombord om en timme."
+        }
+      ]
+    },
+    {
+      "theme": "arbete och karriär",
+      "words": [
+        {
+          "pt": "sindicato",
+          "sv": "fackförbund",
+          "type": "substantiv",
+          "example_pt": "Ele é membro do sindicato.",
+          "example_sv": "Han är medlem i fackförbundet."
+        },
+        {
+          "pt": "estágio",
+          "sv": "praktik",
+          "type": "substantiv",
+          "example_pt": "Fiz um estágio numa empresa grande.",
+          "example_sv": "Jag gjorde praktik på ett stort företag."
+        },
+        {
+          "pt": "despedir",
+          "sv": "avskeda",
+          "type": "verb",
+          "example_pt": "A empresa despediu vários trabalhadores.",
+          "example_sv": "Företaget avskedade flera anställda."
+        },
+        {
+          "pt": "gerente",
+          "sv": "chef/direktör",
+          "type": "substantiv",
+          "example_pt": "A gerente marcou uma reunião para amanhã.",
+          "example_sv": "Chefen bokade ett möte till imorgon."
+        },
+        {
+          "pt": "sede",
+          "sv": "huvudkontor",
+          "type": "substantiv",
+          "example_pt": "A sede da empresa fica no Porto.",
+          "example_sv": "Företagets huvudkontor ligger i Porto."
+        },
+        {
+          "pt": "cargo",
+          "sv": "befattning",
+          "type": "substantiv",
+          "example_pt": "Ela ocupa um cargo importante.",
+          "example_sv": "Hon innehar en viktig befattning."
+        },
+        {
+          "pt": "remuneração",
+          "sv": "ersättning/lön",
+          "type": "substantiv",
+          "example_pt": "A remuneração inclui bónus anuais.",
+          "example_sv": "Ersättningen inkluderar årliga bonusar."
+        },
+        {
+          "pt": "colaborador",
+          "sv": "medarbetare",
+          "type": "substantiv",
+          "example_pt": "Os colaboradores trabalham em equipa.",
+          "example_sv": "Medarbetarna arbetar i team."
+        }
+      ]
+    }
+  ]
+}

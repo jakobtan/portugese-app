@@ -1,186 +1,186 @@
 {
-  "date": "2026-12-16",
+  "date": "2026-12-17",
   "sets": [
     {
-      "theme": "Familj och relationer",
+      "theme": "mat och dryck",
       "words": [
         {
-          "pt": "sogra",
-          "sv": "svärmor",
+          "pt": "espinafre",
+          "sv": "spenat",
           "type": "substantiv",
-          "example_pt": "A minha sogra é muito simpática.",
-          "example_sv": "Min svärmor är mycket trevlig."
+          "example_pt": "Eu como espinafre ao jantar.",
+          "example_sv": "Jag äter spenat till middag."
         },
         {
-          "pt": "cunhado",
-          "sv": "svåger",
+          "pt": "camarão",
+          "sv": "räka",
           "type": "substantiv",
-          "example_pt": "O meu cunhado trabalha em Lisboa.",
-          "example_sv": "Min svåger arbetar i Lissabon."
+          "example_pt": "O camarão está muito fresco hoje.",
+          "example_sv": "Räkan är mycket färsk idag."
         },
         {
-          "pt": "sobrinho",
-          "sv": "nevö",
+          "pt": "melancia",
+          "sv": "vattenmelon",
           "type": "substantiv",
-          "example_pt": "O meu sobrinho tem cinco anos.",
-          "example_sv": "Min nevö är fem år gammal."
+          "example_pt": "A melancia é doce no verão.",
+          "example_sv": "Vattenmelonen är söt på sommaren."
         },
         {
-          "pt": "bisneta",
-          "sv": "barnbarnsdotter",
+          "pt": "cerveja",
+          "sv": "öl",
           "type": "substantiv",
-          "example_pt": "A bisneta da avó é muito bonita.",
-          "example_sv": "Mormormormorns barnbarnsdotter är mycket vacker."
+          "example_pt": "Ele pediu uma cerveja fria.",
+          "example_sv": "Han beställde ett kallt öl."
         },
         {
-          "pt": "adotar",
-          "sv": "adoptera",
-          "type": "verb",
-          "example_pt": "Eles decidiram adotar uma criança.",
-          "example_sv": "De bestämde sig för att adoptera ett barn."
-        },
-        {
-          "pt": "mimar",
-          "sv": "skämma bort",
-          "type": "verb",
-          "example_pt": "Os avós gostam de mimar os netos.",
-          "example_sv": "Morföräldrar tycker om att skämma bort barnbarnen."
-        },
-        {
-          "pt": "carinhoso",
-          "sv": "kärleksfull",
-          "type": "adjektiv",
-          "example_pt": "O pai é muito carinhoso com os filhos.",
-          "example_sv": "Pappan är mycket kärleksfull med sina barn."
-        },
-        {
-          "pt": "viúvo",
-          "sv": "änkeman",
+          "pt": "queijo",
+          "sv": "ost",
           "type": "substantiv",
-          "example_pt": "O viúvo mora sozinho agora.",
-          "example_sv": "Änkemannen bor ensam nu."
+          "example_pt": "Gosto de queijo com pão.",
+          "example_sv": "Jag gillar ost med bröd."
+        },
+        {
+          "pt": "beterraba",
+          "sv": "rödbeta",
+          "type": "substantiv",
+          "example_pt": "A beterraba tem uma cor muito forte.",
+          "example_sv": "Rödbetor har en mycket stark färg."
+        },
+        {
+          "pt": "coentros",
+          "sv": "koriander",
+          "type": "substantiv",
+          "example_pt": "Adicionei coentros à sopa.",
+          "example_sv": "Jag tillsatte koriander i soppan."
+        },
+        {
+          "pt": "polvo",
+          "sv": "bläckfisk",
+          "type": "substantiv",
+          "example_pt": "O polvo grelhado é delicioso.",
+          "example_sv": "Grillad bläckfisk är läckert."
         }
       ]
     },
     {
-      "theme": "Mat och dryck",
+      "theme": "resor och transport",
       "words": [
         {
-          "pt": "centeio",
-          "sv": "råg",
+          "pt": "passageiro",
+          "sv": "passagerare",
           "type": "substantiv",
-          "example_pt": "O pão de centeio é muito saudável.",
-          "example_sv": "Rågbröd är mycket hälsosamt."
+          "example_pt": "O passageiro perdeu a mala.",
+          "example_sv": "Passageraren tappade bort sin väska."
         },
         {
-          "pt": "chouriço",
-          "sv": "kryddkorv",
+          "pt": "bilhete",
+          "sv": "biljett",
           "type": "substantiv",
-          "example_pt": "O chouriço é típico da cozinha portuguesa.",
-          "example_sv": "Kryddkorven är typisk för det portugisiska köket."
+          "example_pt": "Comprei um bilhete de ida e volta.",
+          "example_sv": "Jag köpte en tur- och returbiljett."
         },
         {
-          "pt": "abóbora",
-          "sv": "pumpa",
+          "pt": "autocarro",
+          "sv": "buss",
           "type": "substantiv",
-          "example_pt": "A sopa de abóbora é deliciosa no inverno.",
-          "example_sv": "Pumpassoppan är läcker på vintern."
+          "example_pt": "O autocarro chegou atrasado.",
+          "example_sv": "Bussen kom försenad."
         },
         {
-          "pt": "alho",
-          "sv": "vitlök",
+          "pt": "caminho-de-ferro",
+          "sv": "järnväg",
           "type": "substantiv",
-          "example_pt": "Coloca alho na receita para mais sabor.",
-          "example_sv": "Lägg vitlök i receptet för mer smak."
+          "example_pt": "Viajei de caminho-de-ferro pelo país.",
+          "example_sv": "Jag reste med järnväg genom landet."
         },
         {
-          "pt": "mexer",
-          "sv": "röra om",
+          "pt": "alfândega",
+          "sv": "tull",
+          "type": "substantiv",
+          "example_pt": "Passei pela alfândega sem problemas.",
+          "example_sv": "Jag passerade tullen utan problem."
+        },
+        {
+          "pt": "transbordo",
+          "sv": "byte",
+          "type": "substantiv",
+          "example_pt": "Tenho um transbordo em Lisboa.",
+          "example_sv": "Jag har ett byte i Lissabon."
+        },
+        {
+          "pt": "condutor",
+          "sv": "förare",
+          "type": "substantiv",
+          "example_pt": "O condutor conhece bem as estradas.",
+          "example_sv": "Föraren känner vägarna väl."
+        },
+        {
+          "pt": "embarcar",
+          "sv": "gå ombord",
           "type": "verb",
-          "example_pt": "Mexe o molho enquanto cozinha.",
-          "example_sv": "Rör om såsen medan den tillagas."
-        },
-        {
-          "pt": "temperar",
-          "sv": "krydda",
-          "type": "verb",
-          "example_pt": "Tempera a carne antes de assar.",
-          "example_sv": "Krydda köttet innan du steker det."
-        },
-        {
-          "pt": "gelado",
-          "sv": "glass",
-          "type": "substantiv",
-          "example_pt": "Quero um gelado de baunilha.",
-          "example_sv": "Jag vill ha en vaniljglass."
-        },
-        {
-          "pt": "manteiga",
-          "sv": "smör",
-          "type": "substantiv",
-          "example_pt": "Barra manteiga no pão ao pequeno-almoço.",
-          "example_sv": "Bred smör på brödet till frukost."
+          "example_pt": "Vamos embarcar daqui a uma hora.",
+          "example_sv": "Vi går ombord om en timme."
         }
       ]
     },
     {
-      "theme": "Stad och platser",
+      "theme": "arbete och karriär",
       "words": [
         {
-          "pt": "museu",
-          "sv": "museum",
+          "pt": "sindicato",
+          "sv": "fackförbund",
           "type": "substantiv",
-          "example_pt": "Visitámos um museu de arte moderna.",
-          "example_sv": "Vi besökte ett museum för modern konst."
+          "example_pt": "Ele é membro do sindicato.",
+          "example_sv": "Han är medlem i fackförbundet."
         },
         {
-          "pt": "tribunal",
-          "sv": "domstol",
+          "pt": "estágio",
+          "sv": "praktik",
           "type": "substantiv",
-          "example_pt": "O tribunal fica no centro da cidade.",
-          "example_sv": "Domstolen ligger i stadens centrum."
+          "example_pt": "Fiz um estágio numa empresa grande.",
+          "example_sv": "Jag gjorde praktik på ett stort företag."
         },
         {
-          "pt": "mercado",
-          "sv": "marknad",
-          "type": "substantiv",
-          "example_pt": "O mercado abre todos os sábados de manhã.",
-          "example_sv": "Marknaden öppnar varje lördagsmorgon."
+          "pt": "despedir",
+          "sv": "avskeda",
+          "type": "verb",
+          "example_pt": "A empresa despediu vários trabalhadores.",
+          "example_sv": "Företaget avskedade flera anställda."
         },
         {
-          "pt": "porto",
-          "sv": "hamn",
+          "pt": "gerente",
+          "sv": "chef/direktör",
           "type": "substantiv",
-          "example_pt": "Os barcos chegam ao porto ao entardecer.",
-          "example_sv": "Båtarna anländer till hamnen i skymningen."
+          "example_pt": "A gerente marcou uma reunião para amanhã.",
+          "example_sv": "Chefen bokade ett möte till imorgon."
         },
         {
-          "pt": "bairro",
-          "sv": "stadsdel",
+          "pt": "sede",
+          "sv": "huvudkontor",
           "type": "substantiv",
-          "example_pt": "Moro num bairro muito tranquilo.",
-          "example_sv": "Jag bor i en mycket lugn stadsdel."
+          "example_pt": "A sede da empresa fica no Porto.",
+          "example_sv": "Företagets huvudkontor ligger i Porto."
         },
         {
-          "pt": "avenida",
-          "sv": "allé",
+          "pt": "cargo",
+          "sv": "befattning",
           "type": "substantiv",
-          "example_pt": "A avenida está decorada para o Natal.",
-          "example_sv": "Alléen är dekorerad till jul."
+          "example_pt": "Ela ocupa um cargo importante.",
+          "example_sv": "Hon innehar en viktig befattning."
         },
         {
-          "pt": "paragem",
-          "sv": "hållplats",
+          "pt": "remuneração",
+          "sv": "ersättning/lön",
           "type": "substantiv",
-          "example_pt": "Espero o autocarro na paragem ali ao lado.",
-          "example_sv": "Jag väntar på bussen vid hållplatsen där bredvid."
+          "example_pt": "A remuneração inclui bónus anuais.",
+          "example_sv": "Ersättningen inkluderar årliga bonusar."
         },
         {
-          "pt": "embaixada",
-          "sv": "ambassad",
+          "pt": "colaborador",
+          "sv": "medarbetare",
           "type": "substantiv",
-          "example_pt": "Precisei de ir à embaixada para renovar o passaporte.",
-          "example_sv": "Jag behövde gå till ambassaden för att förnya mitt pass."
+          "example_pt": "Os colaboradores trabalham em equipa.",
+          "example_sv": "Medarbetarna arbetar i team."
         }
       ]
     }
