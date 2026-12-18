@@ -1,0 +1,188 @@
+{
+  "date": "2026-12-18",
+  "sets": [
+    {
+      "theme": "Natur och väder",
+      "words": [
+        {
+          "pt": "neblina",
+          "sv": "dimma",
+          "type": "substantiv",
+          "example_pt": "A neblina cobriu toda a montanha de manhã.",
+          "example_sv": "Dimman täckte hela berget på morgonen."
+        },
+        {
+          "pt": "granizo",
+          "sv": "hagel",
+          "type": "substantiv",
+          "example_pt": "O granizo destruiu as colheitas dos agricultores.",
+          "example_sv": "Haglet förstörde böndernas skördar."
+        },
+        {
+          "pt": "savana",
+          "sv": "savann",
+          "type": "substantiv",
+          "example_pt": "Os leões vivem na vasta savana africana.",
+          "example_sv": "Lejonen lever på den vidsträckta afrikanska savannen."
+        },
+        {
+          "pt": "maré",
+          "sv": "tidvatten",
+          "type": "substantiv",
+          "example_pt": "A maré alta cobriu as rochas da praia.",
+          "example_sv": "Högvattnet täckte stenarna på stranden."
+        },
+        {
+          "pt": "tempestade",
+          "sv": "storm",
+          "type": "substantiv",
+          "example_pt": "Uma forte tempestade atingiu a costa esta noite.",
+          "example_sv": "En kraftig storm slog mot kusten i natt."
+        },
+        {
+          "pt": "orvalho",
+          "sv": "dagg",
+          "type": "substantiv",
+          "example_pt": "O orvalho da manhã brilhava nas folhas verdes.",
+          "example_sv": "Morgondaggen glittrade på de gröna löven."
+        },
+        {
+          "pt": "ravina",
+          "sv": "ravin",
+          "type": "substantiv",
+          "example_pt": "A água do rio escorreu pela ravina profunda.",
+          "example_sv": "Flodens vatten rann ner genom den djupa ravinen."
+        },
+        {
+          "pt": "monção",
+          "sv": "monsun",
+          "type": "substantiv",
+          "example_pt": "A monção traz chuvas intensas para toda a região.",
+          "example_sv": "Monsunen för med sig intensiva regn till hela regionen."
+        }
+      ]
+    },
+    {
+      "theme": "Teknik",
+      "words": [
+        {
+          "pt": "teclado",
+          "sv": "tangentbord",
+          "type": "substantiv",
+          "example_pt": "Comprei um novo teclado sem fios para o computador.",
+          "example_sv": "Jag köpte ett nytt trådlöst tangentbord till datorn."
+        },
+        {
+          "pt": "armazenamento",
+          "sv": "lagring",
+          "type": "substantiv",
+          "example_pt": "O armazenamento em nuvem é muito prático para guardar ficheiros.",
+          "example_sv": "Molnlagring är mycket praktiskt för att spara filer."
+        },
+        {
+          "pt": "atualizar",
+          "sv": "uppdatera",
+          "type": "verb",
+          "example_pt": "Tens de atualizar o sistema operativo do teu telemóvel.",
+          "example_sv": "Du måste uppdatera operativsystemet på din telefon."
+        },
+        {
+          "pt": "câmara",
+          "sv": "kamera",
+          "type": "substantiv",
+          "example_pt": "A câmara deste telemóvel tira fotografias incríveis.",
+          "example_sv": "Kameran på den här telefonen tar fantastiska bilder."
+        },
+        {
+          "pt": "cabo",
+          "sv": "kabel",
+          "type": "substantiv",
+          "example_pt": "Preciso de um cabo para ligar o computador ao monitor.",
+          "example_sv": "Jag behöver en kabel för att ansluta datorn till skärmen."
+        },
+        {
+          "pt": "palavra-passe",
+          "sv": "lösenord",
+          "type": "substantiv",
+          "example_pt": "Nunca partilhes a tua palavra-passe com ninguém.",
+          "example_sv": "Dela aldrig ditt lösenord med någon."
+        },
+        {
+          "pt": "descarregar",
+          "sv": "ladda ner",
+          "type": "verb",
+          "example_pt": "Vou descarregar a nova versão da aplicação agora.",
+          "example_sv": "Jag ska ladda ner den nya versionen av appen nu."
+        },
+        {
+          "pt": "ecrã tátil",
+          "sv": "pekskärm",
+          "type": "substantiv",
+          "example_pt": "O ecrã tátil do tablet está a funcionar mal.",
+          "example_sv": "Pekskärmen på surfplattan fungerar dåligt."
+        }
+      ]
+    },
+    {
+      "theme": "Sport och fritid",
+      "words": [
+        {
+          "pt": "escalada",
+          "sv": "klättring",
+          "type": "substantiv",
+          "example_pt": "A escalada em rocha exige muita força e concentração.",
+          "example_sv": "Klättring på klippa kräver mycket styrka och koncentration."
+        },
+        {
+          "pt": "remo",
+          "sv": "rodd",
+          "type": "substantiv",
+          "example_pt": "O remo é um desporto muito popular nos rios portugueses.",
+          "example_sv": "Rodd är en mycket populär sport på portugisiska floder."
+        },
+        {
+          "pt": "campeonato",
+          "sv": "mästerskap",
+          "type": "substantiv",
+          "example_pt": "A equipa ganhou o campeonato nacional pela segunda vez.",
+          "example_sv": "Laget vann det nationella mästerskapet för andra gången."
+        },
+        {
+          "pt": "adeptos",
+          "sv": "fans/supportrar",
+          "type": "substantiv",
+          "example_pt": "Os adeptos festejaram a vitória nas ruas da cidade.",
+          "example_sv": "Supportrarna firade segern på stadens gator."
+        },
+        {
+          "pt": "pista",
+          "sv": "bana/spår",
+          "type": "substantiv",
+          "example_pt": "Os atletas correram na pista do estádio durante horas.",
+          "example_sv": "Atleterna sprang på stadionbanan i flera timmar."
+        },
+        {
+          "pt": "patinar",
+          "sv": "åka skridskor",
+          "type": "verb",
+          "example_pt": "Adoramos patinar no gelo durante o inverno.",
+          "example_sv": "Vi älskar att åka skridskor på isen under vintern."
+        },
+        {
+          "pt": "pontuar",
+          "sv": "poängsätta/göra poäng",
+          "type": "verb",
+          "example_pt": "O jogador conseguiu pontuar nos últimos minutos do jogo.",
+          "example_sv": "Spelaren lyckades göra poäng i spelets sista minuter."
+        },
+        {
+          "pt": "equipamento",
+          "sv": "utrustning",
+          "type": "substantiv",
+          "example_pt": "Precisas de bom equipamento para praticar desportos radicais.",
+          "example_sv": "Du behöver bra utrustning för att utöva extremsporter."
+        }
+      ]
+    }
+  ]
+}
