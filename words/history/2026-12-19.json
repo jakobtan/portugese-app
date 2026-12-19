@@ -1,0 +1,188 @@
+{
+  "date": "2026-12-19",
+  "sets": [
+    {
+      "theme": "känslor och adjektiv",
+      "words": [
+        {
+          "pt": "orgulhoso",
+          "sv": "stolt",
+          "type": "adjektiv",
+          "example_pt": "Ele ficou orgulhoso do filho.",
+          "example_sv": "Han blev stolt över sin son."
+        },
+        {
+          "pt": "aliviado",
+          "sv": "lättad",
+          "type": "adjektiv",
+          "example_pt": "Ela sentiu-se aliviada depois do exame.",
+          "example_sv": "Hon kände sig lättad efter provet."
+        },
+        {
+          "pt": "curioso",
+          "sv": "nyfiken",
+          "type": "adjektiv",
+          "example_pt": "A criança é muito curiosa.",
+          "example_sv": "Barnet är mycket nyfiket."
+        },
+        {
+          "pt": "envergonhado",
+          "sv": "skamsen",
+          "type": "adjektiv",
+          "example_pt": "Ele ficou envergonhado com o erro.",
+          "example_sv": "Han blev skamsen över misstaget."
+        },
+        {
+          "pt": "entediado",
+          "sv": "uttråkad",
+          "type": "adjektiv",
+          "example_pt": "Estou entediado em casa.",
+          "example_sv": "Jag är uttråkad hemma."
+        },
+        {
+          "pt": "grato",
+          "sv": "tacksam",
+          "type": "adjektiv",
+          "example_pt": "Estou grato pela tua ajuda.",
+          "example_sv": "Jag är tacksam för din hjälp."
+        },
+        {
+          "pt": "saudoso",
+          "sv": "nostalgisk",
+          "type": "adjektiv",
+          "example_pt": "Sinto-me saudoso da minha infância.",
+          "example_sv": "Jag känner mig nostalgisk över min barndom."
+        },
+        {
+          "pt": "magoado",
+          "sv": "sårad",
+          "type": "adjektiv",
+          "example_pt": "Ela ficou magoada com as palavras dele.",
+          "example_sv": "Hon blev sårad av hans ord."
+        }
+      ]
+    },
+    {
+      "theme": "familj och relationer",
+      "words": [
+        {
+          "pt": "avô",
+          "sv": "morfar/farfar",
+          "type": "substantiv",
+          "example_pt": "O meu avô conta histórias incríveis.",
+          "example_sv": "Min morfar berättar otroliga historier."
+        },
+        {
+          "pt": "neto",
+          "sv": "barnbarn",
+          "type": "substantiv",
+          "example_pt": "A avó adora o neto.",
+          "example_sv": "Farmorn älskar sitt barnbarn."
+        },
+        {
+          "pt": "madrastra",
+          "sv": "styvmor",
+          "type": "substantiv",
+          "example_pt": "A madrasta foi muito simpática.",
+          "example_sv": "Styvmodern var mycket trevlig."
+        },
+        {
+          "pt": "gémeos",
+          "sv": "tvillingar",
+          "type": "substantiv",
+          "example_pt": "Ela tem gémeos de dois anos.",
+          "example_sv": "Hon har tvåriga tvillingar."
+        },
+        {
+          "pt": "namorada",
+          "sv": "flickvän",
+          "type": "substantiv",
+          "example_pt": "Ele apresentou a namorada à família.",
+          "example_sv": "Han presenterade sin flickvän för familjen."
+        },
+        {
+          "pt": "divorciar",
+          "sv": "skilja sig",
+          "type": "verb",
+          "example_pt": "Eles decidiram divorciar depois de dez anos.",
+          "example_sv": "De bestämde sig för att skilja sig efter tio år."
+        },
+        {
+          "pt": "abraçar",
+          "sv": "krama",
+          "type": "verb",
+          "example_pt": "A mãe abraçou o filho com ternura.",
+          "example_sv": "Mamman kramade sin son ömt."
+        },
+        {
+          "pt": "herança",
+          "sv": "arv",
+          "type": "substantiv",
+          "example_pt": "Ele recebeu uma herança do tio.",
+          "example_sv": "Han fick ett arv från sin farbror."
+        }
+      ]
+    },
+    {
+      "theme": "tid och datum",
+      "words": [
+        {
+          "pt": "trimestre",
+          "sv": "kvartal/termin",
+          "type": "substantiv",
+          "example_pt": "O primeiro trimestre do ano já acabou.",
+          "example_sv": "Årets första kvartal är redan slut."
+        },
+        {
+          "pt": "adiado",
+          "sv": "uppskjuten",
+          "type": "adjektiv",
+          "example_pt": "A reunião foi adiada para amanhã.",
+          "example_sv": "Mötet sköts upp till imorgon."
+        },
+        {
+          "pt": "imediatamente",
+          "sv": "omedelbart",
+          "type": "fras",
+          "example_pt": "Ele respondeu imediatamente ao email.",
+          "example_sv": "Han svarade omedelbart på e-postmeddelandet."
+        },
+        {
+          "pt": "anteriormente",
+          "sv": "tidigare",
+          "type": "fras",
+          "example_pt": "Anteriormente, ela trabalhava em Lisboa.",
+          "example_sv": "Tidigare arbetade hon i Lissabon."
+        },
+        {
+          "pt": "pontual",
+          "sv": "punktlig",
+          "type": "adjektiv",
+          "example_pt": "É importante ser pontual nas reuniões.",
+          "example_sv": "Det är viktigt att vara punktlig på möten."
+        },
+        {
+          "pt": "horário",
+          "sv": "schema/tidtabell",
+          "type": "substantiv",
+          "example_pt": "O horário do comboio mudou.",
+          "example_sv": "Tågets tidtabell har ändrats."
+        },
+        {
+          "pt": "décadas",
+          "sv": "decennier",
+          "type": "substantiv",
+          "example_pt": "Isso aconteceu há várias décadas.",
+          "example_sv": "Det hände för flera decennier sedan."
+        },
+        {
+          "pt": "brevemente",
+          "sv": "snart/inom kort",
+          "type": "fras",
+          "example_pt": "O resultado será anunciado brevemente.",
+          "example_sv": "Resultatet kommer att tillkännages inom kort."
+        }
+      ]
+    }
+  ]
+}

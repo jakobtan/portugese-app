@@ -1,186 +1,186 @@
 {
-  "date": "2026-12-18",
+  "date": "2026-12-19",
   "sets": [
     {
-      "theme": "Natur och väder",
+      "theme": "känslor och adjektiv",
       "words": [
         {
-          "pt": "neblina",
-          "sv": "dimma",
-          "type": "substantiv",
-          "example_pt": "A neblina cobriu toda a montanha de manhã.",
-          "example_sv": "Dimman täckte hela berget på morgonen."
+          "pt": "orgulhoso",
+          "sv": "stolt",
+          "type": "adjektiv",
+          "example_pt": "Ele ficou orgulhoso do filho.",
+          "example_sv": "Han blev stolt över sin son."
         },
         {
-          "pt": "granizo",
-          "sv": "hagel",
-          "type": "substantiv",
-          "example_pt": "O granizo destruiu as colheitas dos agricultores.",
-          "example_sv": "Haglet förstörde böndernas skördar."
+          "pt": "aliviado",
+          "sv": "lättad",
+          "type": "adjektiv",
+          "example_pt": "Ela sentiu-se aliviada depois do exame.",
+          "example_sv": "Hon kände sig lättad efter provet."
         },
         {
-          "pt": "savana",
-          "sv": "savann",
-          "type": "substantiv",
-          "example_pt": "Os leões vivem na vasta savana africana.",
-          "example_sv": "Lejonen lever på den vidsträckta afrikanska savannen."
+          "pt": "curioso",
+          "sv": "nyfiken",
+          "type": "adjektiv",
+          "example_pt": "A criança é muito curiosa.",
+          "example_sv": "Barnet är mycket nyfiket."
         },
         {
-          "pt": "maré",
-          "sv": "tidvatten",
-          "type": "substantiv",
-          "example_pt": "A maré alta cobriu as rochas da praia.",
-          "example_sv": "Högvattnet täckte stenarna på stranden."
+          "pt": "envergonhado",
+          "sv": "skamsen",
+          "type": "adjektiv",
+          "example_pt": "Ele ficou envergonhado com o erro.",
+          "example_sv": "Han blev skamsen över misstaget."
         },
         {
-          "pt": "tempestade",
-          "sv": "storm",
-          "type": "substantiv",
-          "example_pt": "Uma forte tempestade atingiu a costa esta noite.",
-          "example_sv": "En kraftig storm slog mot kusten i natt."
+          "pt": "entediado",
+          "sv": "uttråkad",
+          "type": "adjektiv",
+          "example_pt": "Estou entediado em casa.",
+          "example_sv": "Jag är uttråkad hemma."
         },
         {
-          "pt": "orvalho",
-          "sv": "dagg",
-          "type": "substantiv",
-          "example_pt": "O orvalho da manhã brilhava nas folhas verdes.",
-          "example_sv": "Morgondaggen glittrade på de gröna löven."
+          "pt": "grato",
+          "sv": "tacksam",
+          "type": "adjektiv",
+          "example_pt": "Estou grato pela tua ajuda.",
+          "example_sv": "Jag är tacksam för din hjälp."
         },
         {
-          "pt": "ravina",
-          "sv": "ravin",
-          "type": "substantiv",
-          "example_pt": "A água do rio escorreu pela ravina profunda.",
-          "example_sv": "Flodens vatten rann ner genom den djupa ravinen."
+          "pt": "saudoso",
+          "sv": "nostalgisk",
+          "type": "adjektiv",
+          "example_pt": "Sinto-me saudoso da minha infância.",
+          "example_sv": "Jag känner mig nostalgisk över min barndom."
         },
         {
-          "pt": "monção",
-          "sv": "monsun",
-          "type": "substantiv",
-          "example_pt": "A monção traz chuvas intensas para toda a região.",
-          "example_sv": "Monsunen för med sig intensiva regn till hela regionen."
+          "pt": "magoado",
+          "sv": "sårad",
+          "type": "adjektiv",
+          "example_pt": "Ela ficou magoada com as palavras dele.",
+          "example_sv": "Hon blev sårad av hans ord."
         }
       ]
     },
     {
-      "theme": "Teknik",
+      "theme": "familj och relationer",
       "words": [
         {
-          "pt": "teclado",
-          "sv": "tangentbord",
+          "pt": "avô",
+          "sv": "morfar/farfar",
           "type": "substantiv",
-          "example_pt": "Comprei um novo teclado sem fios para o computador.",
-          "example_sv": "Jag köpte ett nytt trådlöst tangentbord till datorn."
+          "example_pt": "O meu avô conta histórias incríveis.",
+          "example_sv": "Min morfar berättar otroliga historier."
         },
         {
-          "pt": "armazenamento",
-          "sv": "lagring",
+          "pt": "neto",
+          "sv": "barnbarn",
           "type": "substantiv",
-          "example_pt": "O armazenamento em nuvem é muito prático para guardar ficheiros.",
-          "example_sv": "Molnlagring är mycket praktiskt för att spara filer."
+          "example_pt": "A avó adora o neto.",
+          "example_sv": "Farmorn älskar sitt barnbarn."
         },
         {
-          "pt": "atualizar",
-          "sv": "uppdatera",
+          "pt": "madrastra",
+          "sv": "styvmor",
+          "type": "substantiv",
+          "example_pt": "A madrasta foi muito simpática.",
+          "example_sv": "Styvmodern var mycket trevlig."
+        },
+        {
+          "pt": "gémeos",
+          "sv": "tvillingar",
+          "type": "substantiv",
+          "example_pt": "Ela tem gémeos de dois anos.",
+          "example_sv": "Hon har tvåriga tvillingar."
+        },
+        {
+          "pt": "namorada",
+          "sv": "flickvän",
+          "type": "substantiv",
+          "example_pt": "Ele apresentou a namorada à família.",
+          "example_sv": "Han presenterade sin flickvän för familjen."
+        },
+        {
+          "pt": "divorciar",
+          "sv": "skilja sig",
           "type": "verb",
-          "example_pt": "Tens de atualizar o sistema operativo do teu telemóvel.",
-          "example_sv": "Du måste uppdatera operativsystemet på din telefon."
+          "example_pt": "Eles decidiram divorciar depois de dez anos.",
+          "example_sv": "De bestämde sig för att skilja sig efter tio år."
         },
         {
-          "pt": "câmara",
-          "sv": "kamera",
-          "type": "substantiv",
-          "example_pt": "A câmara deste telemóvel tira fotografias incríveis.",
-          "example_sv": "Kameran på den här telefonen tar fantastiska bilder."
-        },
-        {
-          "pt": "cabo",
-          "sv": "kabel",
-          "type": "substantiv",
-          "example_pt": "Preciso de um cabo para ligar o computador ao monitor.",
-          "example_sv": "Jag behöver en kabel för att ansluta datorn till skärmen."
-        },
-        {
-          "pt": "palavra-passe",
-          "sv": "lösenord",
-          "type": "substantiv",
-          "example_pt": "Nunca partilhes a tua palavra-passe com ninguém.",
-          "example_sv": "Dela aldrig ditt lösenord med någon."
-        },
-        {
-          "pt": "descarregar",
-          "sv": "ladda ner",
+          "pt": "abraçar",
+          "sv": "krama",
           "type": "verb",
-          "example_pt": "Vou descarregar a nova versão da aplicação agora.",
-          "example_sv": "Jag ska ladda ner den nya versionen av appen nu."
+          "example_pt": "A mãe abraçou o filho com ternura.",
+          "example_sv": "Mamman kramade sin son ömt."
         },
         {
-          "pt": "ecrã tátil",
-          "sv": "pekskärm",
+          "pt": "herança",
+          "sv": "arv",
           "type": "substantiv",
-          "example_pt": "O ecrã tátil do tablet está a funcionar mal.",
-          "example_sv": "Pekskärmen på surfplattan fungerar dåligt."
+          "example_pt": "Ele recebeu uma herança do tio.",
+          "example_sv": "Han fick ett arv från sin farbror."
         }
       ]
     },
     {
-      "theme": "Sport och fritid",
+      "theme": "tid och datum",
       "words": [
         {
-          "pt": "escalada",
-          "sv": "klättring",
+          "pt": "trimestre",
+          "sv": "kvartal/termin",
           "type": "substantiv",
-          "example_pt": "A escalada em rocha exige muita força e concentração.",
-          "example_sv": "Klättring på klippa kräver mycket styrka och koncentration."
+          "example_pt": "O primeiro trimestre do ano já acabou.",
+          "example_sv": "Årets första kvartal är redan slut."
         },
         {
-          "pt": "remo",
-          "sv": "rodd",
+          "pt": "adiado",
+          "sv": "uppskjuten",
+          "type": "adjektiv",
+          "example_pt": "A reunião foi adiada para amanhã.",
+          "example_sv": "Mötet sköts upp till imorgon."
+        },
+        {
+          "pt": "imediatamente",
+          "sv": "omedelbart",
+          "type": "fras",
+          "example_pt": "Ele respondeu imediatamente ao email.",
+          "example_sv": "Han svarade omedelbart på e-postmeddelandet."
+        },
+        {
+          "pt": "anteriormente",
+          "sv": "tidigare",
+          "type": "fras",
+          "example_pt": "Anteriormente, ela trabalhava em Lisboa.",
+          "example_sv": "Tidigare arbetade hon i Lissabon."
+        },
+        {
+          "pt": "pontual",
+          "sv": "punktlig",
+          "type": "adjektiv",
+          "example_pt": "É importante ser pontual nas reuniões.",
+          "example_sv": "Det är viktigt att vara punktlig på möten."
+        },
+        {
+          "pt": "horário",
+          "sv": "schema/tidtabell",
           "type": "substantiv",
-          "example_pt": "O remo é um desporto muito popular nos rios portugueses.",
-          "example_sv": "Rodd är en mycket populär sport på portugisiska floder."
+          "example_pt": "O horário do comboio mudou.",
+          "example_sv": "Tågets tidtabell har ändrats."
         },
         {
-          "pt": "campeonato",
-          "sv": "mästerskap",
+          "pt": "décadas",
+          "sv": "decennier",
           "type": "substantiv",
-          "example_pt": "A equipa ganhou o campeonato nacional pela segunda vez.",
-          "example_sv": "Laget vann det nationella mästerskapet för andra gången."
+          "example_pt": "Isso aconteceu há várias décadas.",
+          "example_sv": "Det hände för flera decennier sedan."
         },
         {
-          "pt": "adeptos",
-          "sv": "fans/supportrar",
-          "type": "substantiv",
-          "example_pt": "Os adeptos festejaram a vitória nas ruas da cidade.",
-          "example_sv": "Supportrarna firade segern på stadens gator."
-        },
-        {
-          "pt": "pista",
-          "sv": "bana/spår",
-          "type": "substantiv",
-          "example_pt": "Os atletas correram na pista do estádio durante horas.",
-          "example_sv": "Atleterna sprang på stadionbanan i flera timmar."
-        },
-        {
-          "pt": "patinar",
-          "sv": "åka skridskor",
-          "type": "verb",
-          "example_pt": "Adoramos patinar no gelo durante o inverno.",
-          "example_sv": "Vi älskar att åka skridskor på isen under vintern."
-        },
-        {
-          "pt": "pontuar",
-          "sv": "poängsätta/göra poäng",
-          "type": "verb",
-          "example_pt": "O jogador conseguiu pontuar nos últimos minutos do jogo.",
-          "example_sv": "Spelaren lyckades göra poäng i spelets sista minuter."
-        },
-        {
-          "pt": "equipamento",
-          "sv": "utrustning",
-          "type": "substantiv",
-          "example_pt": "Precisas de bom equipamento para praticar desportos radicais.",
-          "example_sv": "Du behöver bra utrustning för att utöva extremsporter."
+          "pt": "brevemente",
+          "sv": "snart/inom kort",
+          "type": "fras",
+          "example_pt": "O resultado será anunciado brevemente.",
+          "example_sv": "Resultatet kommer att tillkännages inom kort."
         }
       ]
     }
