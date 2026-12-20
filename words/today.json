@@ -1,186 +1,186 @@
 {
-  "date": "2026-12-19",
+  "date": "2026-12-20",
   "sets": [
     {
-      "theme": "känslor och adjektiv",
+      "theme": "Hem och möbler",
       "words": [
         {
-          "pt": "orgulhoso",
-          "sv": "stolt",
-          "type": "adjektiv",
-          "example_pt": "Ele ficou orgulhoso do filho.",
-          "example_sv": "Han blev stolt över sin son."
+          "pt": "cobertor",
+          "sv": "filt",
+          "type": "substantiv",
+          "example_pt": "O cobertor é muito quente no inverno.",
+          "example_sv": "Filten är mycket varm på vintern."
         },
         {
-          "pt": "aliviado",
-          "sv": "lättad",
-          "type": "adjektiv",
-          "example_pt": "Ela sentiu-se aliviada depois do exame.",
-          "example_sv": "Hon kände sig lättad efter provet."
+          "pt": "almofada",
+          "sv": "kudde",
+          "type": "substantiv",
+          "example_pt": "Ela tem muitas almofadas no sofá.",
+          "example_sv": "Hon har många kuddar på soffan."
         },
         {
-          "pt": "curioso",
-          "sv": "nyfiken",
-          "type": "adjektiv",
-          "example_pt": "A criança é muito curiosa.",
-          "example_sv": "Barnet är mycket nyfiket."
+          "pt": "escada",
+          "sv": "trappa",
+          "type": "substantiv",
+          "example_pt": "A escada leva ao primeiro andar.",
+          "example_sv": "Trappan leder till första våningen."
         },
         {
-          "pt": "envergonhado",
-          "sv": "skamsen",
-          "type": "adjektiv",
-          "example_pt": "Ele ficou envergonhado com o erro.",
-          "example_sv": "Han blev skamsen över misstaget."
+          "pt": "torneira",
+          "sv": "kran",
+          "type": "substantiv",
+          "example_pt": "A torneira está a pingar.",
+          "example_sv": "Kranen droppar."
         },
         {
-          "pt": "entediado",
-          "sv": "uttråkad",
-          "type": "adjektiv",
-          "example_pt": "Estou entediado em casa.",
-          "example_sv": "Jag är uttråkad hemma."
+          "pt": "varrer",
+          "sv": "sopa",
+          "type": "verb",
+          "example_pt": "Preciso de varrer o chão da cozinha.",
+          "example_sv": "Jag måste sopa köks golvet."
         },
         {
-          "pt": "grato",
-          "sv": "tacksam",
-          "type": "adjektiv",
-          "example_pt": "Estou grato pela tua ajuda.",
-          "example_sv": "Jag är tacksam för din hjälp."
+          "pt": "candeeiro",
+          "sv": "lampa",
+          "type": "substantiv",
+          "example_pt": "O candeeiro da sala está partido.",
+          "example_sv": "Lampan i vardagsrummet är trasig."
         },
         {
-          "pt": "saudoso",
-          "sv": "nostalgisk",
-          "type": "adjektiv",
-          "example_pt": "Sinto-me saudoso da minha infância.",
-          "example_sv": "Jag känner mig nostalgisk över min barndom."
+          "pt": "tapete",
+          "sv": "matta",
+          "type": "substantiv",
+          "example_pt": "O tapete da entrada está sujo.",
+          "example_sv": "Mattan i hallen är smutsig."
         },
         {
-          "pt": "magoado",
-          "sv": "sårad",
-          "type": "adjektiv",
-          "example_pt": "Ela ficou magoada com as palavras dele.",
-          "example_sv": "Hon blev sårad av hans ord."
+          "pt": "janela",
+          "sv": "fönster",
+          "type": "substantiv",
+          "example_pt": "Abre a janela para arejar o quarto.",
+          "example_sv": "Öppna fönstret för att vädra rummet."
         }
       ]
     },
     {
-      "theme": "familj och relationer",
+      "theme": "Tid och datum",
       "words": [
         {
-          "pt": "avô",
-          "sv": "morfar/farfar",
+          "pt": "alvorada",
+          "sv": "gryning",
           "type": "substantiv",
-          "example_pt": "O meu avô conta histórias incríveis.",
-          "example_sv": "Min morfar berättar otroliga historier."
+          "example_pt": "Acordei ao alvorada para ver o nascer do sol.",
+          "example_sv": "Jag vaknade i gryningen för att se soluppgången."
         },
         {
-          "pt": "neto",
-          "sv": "barnbarn",
+          "pt": "entardecer",
+          "sv": "skymning",
           "type": "substantiv",
-          "example_pt": "A avó adora o neto.",
-          "example_sv": "Farmorn älskar sitt barnbarn."
+          "example_pt": "Demos um passeio ao entardecer.",
+          "example_sv": "Vi tog en promenad i skymningen."
         },
         {
-          "pt": "madrastra",
-          "sv": "styvmor",
+          "pt": "mensal",
+          "sv": "månatlig",
+          "type": "adjektiv",
+          "example_pt": "Temos uma reunião mensal na empresa.",
+          "example_sv": "Vi har ett månatligt möte på företaget."
+        },
+        {
+          "pt": "anteontem",
+          "sv": "i förrgår",
+          "type": "fras",
+          "example_pt": "Anteontem fui ao cinema com amigos.",
+          "example_sv": "I förrgår gick jag på bio med vänner."
+        },
+        {
+          "pt": "próximo mês",
+          "sv": "nästa månad",
+          "type": "fras",
+          "example_pt": "Vou viajar para o Brasil próximo mês.",
+          "example_sv": "Jag ska resa till Brasilien nästa månad."
+        },
+        {
+          "pt": "trimestral",
+          "sv": "kvartalsvis",
+          "type": "adjektiv",
+          "example_pt": "O relatório trimestral será apresentado amanhã.",
+          "example_sv": "Kvartalsrapporten presenteras imorgon."
+        },
+        {
+          "pt": "instante",
+          "sv": "ögonblick",
           "type": "substantiv",
-          "example_pt": "A madrasta foi muito simpática.",
-          "example_sv": "Styvmodern var mycket trevlig."
+          "example_pt": "Espera um instante, já venho.",
+          "example_sv": "Vänta ett ögonblick, jag kommer genast."
         },
         {
-          "pt": "gémeos",
-          "sv": "tvillingar",
-          "type": "substantiv",
-          "example_pt": "Ela tem gémeos de dois anos.",
-          "example_sv": "Hon har tvåriga tvillingar."
-        },
-        {
-          "pt": "namorada",
-          "sv": "flickvän",
-          "type": "substantiv",
-          "example_pt": "Ele apresentou a namorada à família.",
-          "example_sv": "Han presenterade sin flickvän för familjen."
-        },
-        {
-          "pt": "divorciar",
-          "sv": "skilja sig",
-          "type": "verb",
-          "example_pt": "Eles decidiram divorciar depois de dez anos.",
-          "example_sv": "De bestämde sig för att skilja sig efter tio år."
-        },
-        {
-          "pt": "abraçar",
-          "sv": "krama",
-          "type": "verb",
-          "example_pt": "A mãe abraçou o filho com ternura.",
-          "example_sv": "Mamman kramade sin son ömt."
-        },
-        {
-          "pt": "herança",
-          "sv": "arv",
-          "type": "substantiv",
-          "example_pt": "Ele recebeu uma herança do tio.",
-          "example_sv": "Han fick ett arv från sin farbror."
+          "pt": "finais de",
+          "sv": "i slutet av",
+          "type": "fras",
+          "example_pt": "O projeto termina finais de janeiro.",
+          "example_sv": "Projektet avslutas i slutet av januari."
         }
       ]
     },
     {
-      "theme": "tid och datum",
+      "theme": "Djur",
       "words": [
         {
-          "pt": "trimestre",
-          "sv": "kvartal/termin",
+          "pt": "lebre",
+          "sv": "hare",
           "type": "substantiv",
-          "example_pt": "O primeiro trimestre do ano já acabou.",
-          "example_sv": "Årets första kvartal är redan slut."
+          "example_pt": "A lebre correu muito rápido pelo campo.",
+          "example_sv": "Haren sprang mycket snabbt över fältet."
         },
         {
-          "pt": "adiado",
-          "sv": "uppskjuten",
-          "type": "adjektiv",
-          "example_pt": "A reunião foi adiada para amanhã.",
-          "example_sv": "Mötet sköts upp till imorgon."
-        },
-        {
-          "pt": "imediatamente",
-          "sv": "omedelbart",
-          "type": "fras",
-          "example_pt": "Ele respondeu imediatamente ao email.",
-          "example_sv": "Han svarade omedelbart på e-postmeddelandet."
-        },
-        {
-          "pt": "anteriormente",
-          "sv": "tidigare",
-          "type": "fras",
-          "example_pt": "Anteriormente, ela trabalhava em Lisboa.",
-          "example_sv": "Tidigare arbetade hon i Lissabon."
-        },
-        {
-          "pt": "pontual",
-          "sv": "punktlig",
-          "type": "adjektiv",
-          "example_pt": "É importante ser pontual nas reuniões.",
-          "example_sv": "Det är viktigt att vara punktlig på möten."
-        },
-        {
-          "pt": "horário",
-          "sv": "schema/tidtabell",
+          "pt": "cegonha",
+          "sv": "stork",
           "type": "substantiv",
-          "example_pt": "O horário do comboio mudou.",
-          "example_sv": "Tågets tidtabell har ändrats."
+          "example_pt": "A cegonha fez um ninho no telhado.",
+          "example_sv": "Storken byggde ett bo på taket."
         },
         {
-          "pt": "décadas",
-          "sv": "decennier",
+          "pt": "gamo",
+          "sv": "dovhjort",
           "type": "substantiv",
-          "example_pt": "Isso aconteceu há várias décadas.",
-          "example_sv": "Det hände för flera decennier sedan."
+          "example_pt": "O gamo bebeu água no rio.",
+          "example_sv": "Dovhjorten drack vatten vid floden."
         },
         {
-          "pt": "brevemente",
-          "sv": "snart/inom kort",
-          "type": "fras",
-          "example_pt": "O resultado será anunciado brevemente.",
-          "example_sv": "Resultatet kommer att tillkännages inom kort."
+          "pt": "toupeira",
+          "sv": "mullvad",
+          "type": "substantiv",
+          "example_pt": "A toupeira cava túneis no jardim.",
+          "example_sv": "Mullvaden gräver tunnlar i trädgården."
+        },
+        {
+          "pt": "pelicano",
+          "sv": "pelikan",
+          "type": "substantiv",
+          "example_pt": "O pelicano pescou um peixe grande.",
+          "example_sv": "Pelikanen fångade en stor fisk."
+        },
+        {
+          "pt": "foca",
+          "sv": "säl",
+          "type": "substantiv",
+          "example_pt": "As focas descansam nas rochas junto ao mar.",
+          "example_sv": "Sälarna vilar på klipporna vid havet."
+        },
+        {
+          "pt": "camaleão",
+          "sv": "kameleont",
+          "type": "substantiv",
+          "example_pt": "O camaleão muda de cor para se camuflar.",
+          "example_sv": "Kameleontens ändrar färg för att kamouflera sig."
+        },
+        {
+          "pt": "alce",
+          "sv": "älg",
+          "type": "substantiv",
+          "example_pt": "O alce é o maior animal da floresta nórdica.",
+          "example_sv": "Älgen är det största djuret i den nordiska skogen."
         }
       ]
     }
