@@ -1,0 +1,188 @@
+{
+  "date": "2026-12-21",
+  "sets": [
+    {
+      "theme": "kropp och hälsa",
+      "words": [
+        {
+          "pt": "sobrancelha",
+          "sv": "ögonbryn",
+          "type": "substantiv",
+          "example_pt": "Ela tem sobrancelhas escuras e marcadas.",
+          "example_sv": "Hon har mörka och markerade ögonbryn."
+        },
+        {
+          "pt": "queixo",
+          "sv": "haka",
+          "type": "substantiv",
+          "example_pt": "Ele apoiou o queixo na mão enquanto pensava.",
+          "example_sv": "Han stödde hakan i handen medan han tänkte."
+        },
+        {
+          "pt": "omoplata",
+          "sv": "skulderblad",
+          "type": "substantiv",
+          "example_pt": "Sinto dor na omoplata depois de carregar as malas.",
+          "example_sv": "Jag känner smärta i skulderbladet efter att ha burit väskorna."
+        },
+        {
+          "pt": "virilha",
+          "sv": "ljumske",
+          "type": "substantiv",
+          "example_pt": "O jogador sofreu uma lesão na virilha durante o jogo.",
+          "example_sv": "Spelaren fick en skada i ljumsken under matchen."
+        },
+        {
+          "pt": "soluçar",
+          "sv": "hicka",
+          "type": "verb",
+          "example_pt": "Ele começou a soluçar depois de beber demasiado rápido.",
+          "example_sv": "Han började hicka efter att ha druckit för snabbt."
+        },
+        {
+          "pt": "tonturas",
+          "sv": "yrsel",
+          "type": "substantiv",
+          "example_pt": "Sinto tonturas quando me levanto depressa de manhã.",
+          "example_sv": "Jag känner yrsel när jag reser mig snabbt på morgonen."
+        },
+        {
+          "pt": "receita médica",
+          "sv": "recept",
+          "type": "substantiv",
+          "example_pt": "O médico passou-me uma receita médica para os antibióticos.",
+          "example_sv": "Läkaren skrev ut ett recept på antibiotika till mig."
+        },
+        {
+          "pt": "gesso",
+          "sv": "gips",
+          "type": "substantiv",
+          "example_pt": "Ela partiu o braço e teve de usar gesso durante seis semanas.",
+          "example_sv": "Hon bröt armen och fick bära gips i sex veckor."
+        }
+      ]
+    },
+    {
+      "theme": "teknik",
+      "words": [
+        {
+          "pt": "microfone",
+          "sv": "mikrofon",
+          "type": "substantiv",
+          "example_pt": "O microfone do computador não está a funcionar bem.",
+          "example_sv": "Datorns mikrofon fungerar inte bra."
+        },
+        {
+          "pt": "servidor",
+          "sv": "server",
+          "type": "substantiv",
+          "example_pt": "O servidor caiu e perdemos acesso ao sistema durante horas.",
+          "example_sv": "Servern kraschade och vi förlorade åtkomst till systemet i timmar."
+        },
+        {
+          "pt": "rede sem fios",
+          "sv": "trådlöst nätverk",
+          "type": "substantiv",
+          "example_pt": "A rede sem fios do escritório é muito rápida.",
+          "example_sv": "Kontorets trådlösa nätverk är mycket snabbt."
+        },
+        {
+          "pt": "notificação",
+          "sv": "avisering",
+          "type": "substantiv",
+          "example_pt": "Recebi uma notificação de que a encomenda chegou.",
+          "example_sv": "Jag fick en avisering om att paketet hade anlänt."
+        },
+        {
+          "pt": "encriptar",
+          "sv": "kryptera",
+          "type": "verb",
+          "example_pt": "É importante encriptar os ficheiros com dados pessoais.",
+          "example_sv": "Det är viktigt att kryptera filer med personuppgifter."
+        },
+        {
+          "pt": "realidade virtual",
+          "sv": "virtuell verklighet",
+          "type": "substantiv",
+          "example_pt": "Os óculos de realidade virtual são cada vez mais populares.",
+          "example_sv": "Glasögon för virtuell verklighet blir allt mer populära."
+        },
+        {
+          "pt": "inteligência artificial",
+          "sv": "artificiell intelligens",
+          "type": "substantiv",
+          "example_pt": "A inteligência artificial está a transformar muitas indústrias.",
+          "example_sv": "Artificiell intelligens förändrar många branscher."
+        },
+        {
+          "pt": "cursor",
+          "sv": "muspekare",
+          "type": "substantiv",
+          "example_pt": "Movi o cursor para clicar no botão correto.",
+          "example_sv": "Jag flyttade muspekaren för att klicka på rätt knapp."
+        }
+      ]
+    },
+    {
+      "theme": "stad och platser",
+      "words": [
+        {
+          "pt": "aqueduto",
+          "sv": "akvedukt",
+          "type": "substantiv",
+          "example_pt": "O aqueduto romano ainda está de pé depois de dois mil anos.",
+          "example_sv": "Den romerska akvedukten står fortfarande kvar efter tvåtusen år."
+        },
+        {
+          "pt": "claustro",
+          "sv": "klostergård",
+          "type": "substantiv",
+          "example_pt": "Passeámos pelo claustro tranquilo do convento.",
+          "example_sv": "Vi promenerade genom klostrets tysta klostergård."
+        },
+        {
+          "pt": "aterro sanitário",
+          "sv": "soptipp",
+          "type": "substantiv",
+          "example_pt": "O novo aterro sanitário fica longe do centro da cidade.",
+          "example_sv": "Den nya soptippen ligger långt från stadens centrum."
+        },
+        {
+          "pt": "calçada",
+          "sv": "trottoar",
+          "type": "substantiv",
+          "example_pt": "As crianças andavam de bicicleta na calçada estreita.",
+          "example_sv": "Barnen cyklade på den smala trottoaren."
+        },
+        {
+          "pt": "posto de combustível",
+          "sv": "bensinstation",
+          "type": "substantiv",
+          "example_pt": "Parámos no posto de combustível para abastecer antes da viagem.",
+          "example_sv": "Vi stannade på bensinstationen för att tanka innan resan."
+        },
+        {
+          "pt": "coreto",
+          "sv": "musikpaviljong",
+          "type": "substantiv",
+          "example_pt": "A banda tocou no coreto da praça durante o festival.",
+          "example_sv": "Bandet spelade i musikpaviljongen på torget under festivalen."
+        },
+        {
+          "pt": "beco",
+          "sv": "gränd",
+          "type": "substantiv",
+          "example_pt": "Perdemo-nos num beco estreito no centro histórico.",
+          "example_sv": "Vi gick vilse i en smal gränd i den historiska stadskärnan."
+        },
+        {
+          "pt": "tribunal",
+          "sv": "domstol",
+          "type": "substantiv",
+          "example_pt": "O julgamento decorreu no tribunal durante três dias.",
+          "example_sv": "Rättegången pågick i domstolen i tre dagar."
+        }
+      ]
+    }
+  ]
+}
