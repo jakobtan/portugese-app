@@ -1,186 +1,186 @@
 {
-  "date": "2026-12-21",
+  "date": "2026-12-22",
   "sets": [
     {
-      "theme": "kropp och hälsa",
+      "theme": "Känslor och adjektiv",
       "words": [
         {
-          "pt": "sobrancelha",
-          "sv": "ögonbryn",
-          "type": "substantiv",
-          "example_pt": "Ela tem sobrancelhas escuras e marcadas.",
-          "example_sv": "Hon har mörka och markerade ögonbryn."
+          "pt": "ciumento",
+          "sv": "svartsjuk",
+          "type": "adjektiv",
+          "example_pt": "Ele ficou ciumento quando viu os dois juntos.",
+          "example_sv": "Han blev svartsjuk när han såg de två tillsammans."
         },
         {
-          "pt": "queixo",
-          "sv": "haka",
-          "type": "substantiv",
-          "example_pt": "Ele apoiou o queixo na mão enquanto pensava.",
-          "example_sv": "Han stödde hakan i handen medan han tänkte."
+          "pt": "corajoso",
+          "sv": "modig",
+          "type": "adjektiv",
+          "example_pt": "A bombeira foi muito corajosa durante o incêndio.",
+          "example_sv": "Brandkvinnan var mycket modig under branden."
         },
         {
-          "pt": "omoplata",
-          "sv": "skulderblad",
-          "type": "substantiv",
-          "example_pt": "Sinto dor na omoplata depois de carregar as malas.",
-          "example_sv": "Jag känner smärta i skulderbladet efter att ha burit väskorna."
+          "pt": "tímido",
+          "sv": "blyg",
+          "type": "adjektiv",
+          "example_pt": "O rapaz tímido não quis falar em público.",
+          "example_sv": "Den blyge pojken ville inte tala inför publik."
         },
         {
-          "pt": "virilha",
-          "sv": "ljumske",
-          "type": "substantiv",
-          "example_pt": "O jogador sofreu uma lesão na virilha durante o jogo.",
-          "example_sv": "Spelaren fick en skada i ljumsken under matchen."
+          "pt": "frustrado",
+          "sv": "frustrerad",
+          "type": "adjektiv",
+          "example_pt": "Fiquei frustrado com os resultados do teste.",
+          "example_sv": "Jag blev frustrerad över testresultaten."
         },
         {
-          "pt": "soluçar",
-          "sv": "hicka",
-          "type": "verb",
-          "example_pt": "Ele começou a soluçar depois de beber demasiado rápido.",
-          "example_sv": "Han började hicka efter att ha druckit för snabbt."
+          "pt": "surpreendido",
+          "sv": "förvånad",
+          "type": "adjektiv",
+          "example_pt": "Ela ficou surpreendida com a festa surpresa.",
+          "example_sv": "Hon blev förvånad över överraskningsfesten."
         },
         {
-          "pt": "tonturas",
-          "sv": "yrsel",
-          "type": "substantiv",
-          "example_pt": "Sinto tonturas quando me levanto depressa de manhã.",
-          "example_sv": "Jag känner yrsel när jag reser mig snabbt på morgonen."
+          "pt": "tranquilo",
+          "sv": "lugn",
+          "type": "adjektiv",
+          "example_pt": "O bebé estava tranquilo no colo da mãe.",
+          "example_sv": "Bebisen var lugn i mammans famn."
         },
         {
-          "pt": "receita médica",
-          "sv": "recept",
-          "type": "substantiv",
-          "example_pt": "O médico passou-me uma receita médica para os antibióticos.",
-          "example_sv": "Läkaren skrev ut ett recept på antibiotika till mig."
+          "pt": "melancólico",
+          "sv": "melankolisk",
+          "type": "adjektiv",
+          "example_pt": "A música melancólica fez-me pensar no passado.",
+          "example_sv": "Den melankoliska musiken fick mig att tänka på det förflutna."
         },
         {
-          "pt": "gesso",
-          "sv": "gips",
-          "type": "substantiv",
-          "example_pt": "Ela partiu o braço e teve de usar gesso durante seis semanas.",
-          "example_sv": "Hon bröt armen och fick bära gips i sex veckor."
+          "pt": "esperançoso",
+          "sv": "hoppfull",
+          "type": "adjektiv",
+          "example_pt": "Estou esperançoso em relação ao futuro.",
+          "example_sv": "Jag är hoppfull inför framtiden."
         }
       ]
     },
     {
-      "theme": "teknik",
+      "theme": "Djur",
       "words": [
         {
-          "pt": "microfone",
-          "sv": "mikrofon",
+          "pt": "corvo",
+          "sv": "korp",
           "type": "substantiv",
-          "example_pt": "O microfone do computador não está a funcionar bem.",
-          "example_sv": "Datorns mikrofon fungerar inte bra."
+          "example_pt": "O corvo pousou no ramo da árvore.",
+          "example_sv": "Korpen landade på trädgrenen."
         },
         {
-          "pt": "servidor",
-          "sv": "server",
+          "pt": "hiena",
+          "sv": "hyena",
           "type": "substantiv",
-          "example_pt": "O servidor caiu e perdemos acesso ao sistema durante horas.",
-          "example_sv": "Servern kraschade och vi förlorade åtkomst till systemet i timmar."
+          "example_pt": "A hiena rondava à volta da carcaça.",
+          "example_sv": "Hyenan strölade runt kadavret."
         },
         {
-          "pt": "rede sem fios",
-          "sv": "trådlöst nätverk",
+          "pt": "flamingo",
+          "sv": "flamingo",
           "type": "substantiv",
-          "example_pt": "A rede sem fios do escritório é muito rápida.",
-          "example_sv": "Kontorets trådlösa nätverk är mycket snabbt."
+          "example_pt": "Os flamingos cor-de-rosa estavam no lago raso.",
+          "example_sv": "De rosa flamingorna stod i den grunda sjön."
         },
         {
-          "pt": "notificação",
-          "sv": "avisering",
+          "pt": "castor",
+          "sv": "bäver",
           "type": "substantiv",
-          "example_pt": "Recebi uma notificação de que a encomenda chegou.",
-          "example_sv": "Jag fick en avisering om att paketet hade anlänt."
+          "example_pt": "O castor construiu uma barragem no rio.",
+          "example_sv": "Bävern byggde en damm i floden."
         },
         {
-          "pt": "encriptar",
-          "sv": "kryptera",
-          "type": "verb",
-          "example_pt": "É importante encriptar os ficheiros com dados pessoais.",
-          "example_sv": "Det är viktigt att kryptera filer med personuppgifter."
+          "pt": "borboleta",
+          "sv": "fjäril",
+          "type": "substantiv",
+          "example_pt": "Uma borboleta pousou na flor amarela.",
+          "example_sv": "En fjäril landade på den gula blomman."
         },
         {
-          "pt": "realidade virtual",
-          "sv": "virtuell verklighet",
+          "pt": "rinoceronte",
+          "sv": "noshörning",
           "type": "substantiv",
-          "example_pt": "Os óculos de realidade virtual são cada vez mais populares.",
-          "example_sv": "Glasögon för virtuell verklighet blir allt mer populära."
+          "example_pt": "O rinoceronte é uma espécie ameaçada.",
+          "example_sv": "Noshörningen är en utrotningshotad art."
         },
         {
-          "pt": "inteligência artificial",
-          "sv": "artificiell intelligens",
+          "pt": "grou",
+          "sv": "trana",
           "type": "substantiv",
-          "example_pt": "A inteligência artificial está a transformar muitas indústrias.",
-          "example_sv": "Artificiell intelligens förändrar många branscher."
+          "example_pt": "O grou migra para sul no inverno.",
+          "example_sv": "Tranan migrerar söderut på vintern."
         },
         {
-          "pt": "cursor",
-          "sv": "muspekare",
+          "pt": "faisão",
+          "sv": "fasan",
           "type": "substantiv",
-          "example_pt": "Movi o cursor para clicar no botão correto.",
-          "example_sv": "Jag flyttade muspekaren för att klicka på rätt knapp."
+          "example_pt": "O faisão escondeu-se entre os arbustos.",
+          "example_sv": "Fasanen gömde sig i buskarna."
         }
       ]
     },
     {
-      "theme": "stad och platser",
+      "theme": "Hem och möbler",
       "words": [
         {
-          "pt": "aqueduto",
-          "sv": "akvedukt",
+          "pt": "sótão",
+          "sv": "vind",
           "type": "substantiv",
-          "example_pt": "O aqueduto romano ainda está de pé depois de dois mil anos.",
-          "example_sv": "Den romerska akvedukten står fortfarande kvar efter tvåtusen år."
+          "example_pt": "Guardamos as caixas velhas no sótão.",
+          "example_sv": "Vi förvarade de gamla lådorna på vinden."
         },
         {
-          "pt": "claustro",
-          "sv": "klostergård",
+          "pt": "varanda",
+          "sv": "balkong",
           "type": "substantiv",
-          "example_pt": "Passeámos pelo claustro tranquilo do convento.",
-          "example_sv": "Vi promenerade genom klostrets tysta klostergård."
+          "example_pt": "Ela regou as plantas na varanda de manhã.",
+          "example_sv": "Hon vattnade växterna på balkongen på morgonen."
         },
         {
-          "pt": "aterro sanitário",
-          "sv": "soptipp",
+          "pt": "porão",
+          "sv": "källare",
           "type": "substantiv",
-          "example_pt": "O novo aterro sanitário fica longe do centro da cidade.",
-          "example_sv": "Den nya soptippen ligger långt från stadens centrum."
+          "example_pt": "O porão da casa é frio e escuro.",
+          "example_sv": "Husets källare är kall och mörk."
         },
         {
-          "pt": "calçada",
-          "sv": "trottoar",
+          "pt": "rodapé",
+          "sv": "golvlist",
           "type": "substantiv",
-          "example_pt": "As crianças andavam de bicicleta na calçada estreita.",
-          "example_sv": "Barnen cyklade på den smala trottoaren."
+          "example_pt": "Pintámos o rodapé de branco.",
+          "example_sv": "Vi målade golvlisten vit."
         },
         {
-          "pt": "posto de combustível",
-          "sv": "bensinstation",
+          "pt": "dobradiça",
+          "sv": "gångjärn",
           "type": "substantiv",
-          "example_pt": "Parámos no posto de combustível para abastecer antes da viagem.",
-          "example_sv": "Vi stannade på bensinstationen för att tanka innan resan."
+          "example_pt": "A dobradiça da porta estava enferrujada.",
+          "example_sv": "Dörrgångjärnet var rostat."
         },
         {
-          "pt": "coreto",
-          "sv": "musikpaviljong",
+          "pt": "lençol",
+          "sv": "lakan",
           "type": "substantiv",
-          "example_pt": "A banda tocou no coreto da praça durante o festival.",
-          "example_sv": "Bandet spelade i musikpaviljongen på torget under festivalen."
+          "example_pt": "Mudei os lençóis da cama hoje.",
+          "example_sv": "Jag bytte lakanen på sängen idag."
         },
         {
-          "pt": "beco",
-          "sv": "gränd",
+          "pt": "persianas",
+          "sv": "persienner",
           "type": "substantiv",
-          "example_pt": "Perdemo-nos num beco estreito no centro histórico.",
-          "example_sv": "Vi gick vilse i en smal gränd i den historiska stadskärnan."
+          "example_pt": "Fecha as persianas para o quarto ficar escuro.",
+          "example_sv": "Stäng persiennerna så att rummet blir mörkt."
         },
         {
-          "pt": "tribunal",
-          "sv": "domstol",
+          "pt": "cabide",
+          "sv": "klädhängare",
           "type": "substantiv",
-          "example_pt": "O julgamento decorreu no tribunal durante três dias.",
-          "example_sv": "Rättegången pågick i domstolen i tre dagar."
+          "example_pt": "Coloca o casaco no cabide da entrada.",
+          "example_sv": "Häng rocken på klädhängaren i hallen."
         }
       ]
     }
