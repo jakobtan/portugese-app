@@ -1,186 +1,186 @@
 {
-  "date": "2026-12-22",
+  "date": "2026-12-23",
   "sets": [
     {
-      "theme": "Känslor och adjektiv",
+      "theme": "mat och dryck",
       "words": [
         {
-          "pt": "ciumento",
-          "sv": "svartsjuk",
-          "type": "adjektiv",
-          "example_pt": "Ele ficou ciumento quando viu os dois juntos.",
-          "example_sv": "Han blev svartsjuk när han såg de två tillsammans."
+          "pt": "centeio",
+          "sv": "råg",
+          "type": "substantiv",
+          "example_pt": "O pão de centeio é muito nutritivo.",
+          "example_sv": "Rågbrödet är mycket näringsrikt."
         },
         {
-          "pt": "corajoso",
-          "sv": "modig",
-          "type": "adjektiv",
-          "example_pt": "A bombeira foi muito corajosa durante o incêndio.",
-          "example_sv": "Brandkvinnan var mycket modig under branden."
+          "pt": "pêra",
+          "sv": "päron",
+          "type": "substantiv",
+          "example_pt": "Ela comeu uma pêra madura ao pequeno-almoço.",
+          "example_sv": "Hon åt ett moget päron till frukost."
         },
         {
-          "pt": "tímido",
-          "sv": "blyg",
-          "type": "adjektiv",
-          "example_pt": "O rapaz tímido não quis falar em público.",
-          "example_sv": "Den blyge pojken ville inte tala inför publik."
+          "pt": "cravinho",
+          "sv": "kryddnejlika",
+          "type": "substantiv",
+          "example_pt": "O cravinho dá um sabor especial ao vinho quente.",
+          "example_sv": "Kryddnejlikan ger en speciell smak åt glöggen."
         },
         {
-          "pt": "frustrado",
-          "sv": "frustrerad",
+          "pt": "encharcado",
+          "sv": "genomblöt / indränkt",
           "type": "adjektiv",
-          "example_pt": "Fiquei frustrado com os resultados do teste.",
-          "example_sv": "Jag blev frustrerad över testresultaten."
+          "example_pt": "O bolo ficou encharcado de calda.",
+          "example_sv": "Kakan blev genomdränkt av sockerlag."
         },
         {
-          "pt": "surpreendido",
-          "sv": "förvånad",
-          "type": "adjektiv",
-          "example_pt": "Ela ficou surpreendida com a festa surpresa.",
-          "example_sv": "Hon blev förvånad över överraskningsfesten."
+          "pt": "travar",
+          "sv": "röra om / blanda",
+          "type": "verb",
+          "example_pt": "É preciso travar o molho para não queimar.",
+          "example_sv": "Man måste röra om såsen så att den inte bränns."
         },
         {
-          "pt": "tranquilo",
-          "sv": "lugn",
-          "type": "adjektiv",
-          "example_pt": "O bebé estava tranquilo no colo da mãe.",
-          "example_sv": "Bebisen var lugn i mammans famn."
+          "pt": "cevada",
+          "sv": "korn (sädesslag)",
+          "type": "substantiv",
+          "example_pt": "A cevada é usada para fazer cerveja artesanal.",
+          "example_sv": "Korn används för att brygga hantverksöl."
         },
         {
-          "pt": "melancólico",
-          "sv": "melankolisk",
+          "pt": "azedo",
+          "sv": "syrlig / sur",
           "type": "adjektiv",
-          "example_pt": "A música melancólica fez-me pensar no passado.",
-          "example_sv": "Den melankoliska musiken fick mig att tänka på det förflutna."
+          "example_pt": "O iogurte estava um pouco azedo.",
+          "example_sv": "Yoghurten var lite syrlig."
         },
         {
-          "pt": "esperançoso",
-          "sv": "hoppfull",
-          "type": "adjektiv",
-          "example_pt": "Estou esperançoso em relação ao futuro.",
-          "example_sv": "Jag är hoppfull inför framtiden."
+          "pt": "nata",
+          "sv": "grädde",
+          "type": "substantiv",
+          "example_pt": "Adicionei nata à sopa para ficar mais cremosa.",
+          "example_sv": "Jag tillsatte grädde i soppan för att göra den krämigare."
         }
       ]
     },
     {
-      "theme": "Djur",
+      "theme": "sport och fritid",
       "words": [
         {
-          "pt": "corvo",
-          "sv": "korp",
+          "pt": "mergulho",
+          "sv": "dykning",
           "type": "substantiv",
-          "example_pt": "O corvo pousou no ramo da árvore.",
-          "example_sv": "Korpen landade på trädgrenen."
+          "example_pt": "Ele pratica mergulho nas férias de verão.",
+          "example_sv": "Han utövar dykning under sommarlovet."
         },
         {
-          "pt": "hiena",
-          "sv": "hyena",
+          "pt": "ginásio",
+          "sv": "gym",
           "type": "substantiv",
-          "example_pt": "A hiena rondava à volta da carcaça.",
-          "example_sv": "Hyenan strölade runt kadavret."
+          "example_pt": "Vou ao ginásio três vezes por semana.",
+          "example_sv": "Jag går på gym tre gånger i veckan."
         },
         {
-          "pt": "flamingo",
-          "sv": "flamingo",
+          "pt": "percurso",
+          "sv": "rutt / bana",
           "type": "substantiv",
-          "example_pt": "Os flamingos cor-de-rosa estavam no lago raso.",
-          "example_sv": "De rosa flamingorna stod i den grunda sjön."
+          "example_pt": "O percurso da maratona passa pelo centro da cidade.",
+          "example_sv": "Maratonbanan går genom stadens centrum."
         },
         {
-          "pt": "castor",
-          "sv": "bäver",
+          "pt": "raquete",
+          "sv": "racket",
           "type": "substantiv",
-          "example_pt": "O castor construiu uma barragem no rio.",
-          "example_sv": "Bävern byggde en damm i floden."
+          "example_pt": "Esqueci a raquete de ténis em casa.",
+          "example_sv": "Jag glömde tennisracketen hemma."
         },
         {
-          "pt": "borboleta",
-          "sv": "fjäril",
-          "type": "substantiv",
-          "example_pt": "Uma borboleta pousou na flor amarela.",
-          "example_sv": "En fjäril landade på den gula blomman."
+          "pt": "velejar",
+          "sv": "segla",
+          "type": "verb",
+          "example_pt": "Adoramos velejar ao longo da costa.",
+          "example_sv": "Vi älskar att segla längs kusten."
         },
         {
-          "pt": "rinoceronte",
-          "sv": "noshörning",
+          "pt": "aquecimento",
+          "sv": "uppvärmning",
           "type": "substantiv",
-          "example_pt": "O rinoceronte é uma espécie ameaçada.",
-          "example_sv": "Noshörningen är en utrotningshotad art."
+          "example_pt": "O aquecimento antes do treino é muito importante.",
+          "example_sv": "Uppvärmningen före träningen är mycket viktig."
         },
         {
-          "pt": "grou",
-          "sv": "trana",
+          "pt": "mochila",
+          "sv": "ryggsäck",
           "type": "substantiv",
-          "example_pt": "O grou migra para sul no inverno.",
-          "example_sv": "Tranan migrerar söderut på vintern."
+          "example_pt": "Coloquei tudo na mochila antes da caminhada.",
+          "example_sv": "Jag packade allt i ryggsäcken innan vandringen."
         },
         {
-          "pt": "faisão",
-          "sv": "fasan",
-          "type": "substantiv",
-          "example_pt": "O faisão escondeu-se entre os arbustos.",
-          "example_sv": "Fasanen gömde sig i buskarna."
+          "pt": "ultrapassar",
+          "sv": "överträffa / passera",
+          "type": "verb",
+          "example_pt": "Conseguiu ultrapassar o seu próprio recorde.",
+          "example_sv": "Han lyckades överträffa sitt eget rekord."
         }
       ]
     },
     {
-      "theme": "Hem och möbler",
+      "theme": "stad och platser",
       "words": [
         {
-          "pt": "sótão",
-          "sv": "vind",
+          "pt": "rotunda",
+          "sv": "rondell / cirkulationsplats",
           "type": "substantiv",
-          "example_pt": "Guardamos as caixas velhas no sótão.",
-          "example_sv": "Vi förvarade de gamla lådorna på vinden."
+          "example_pt": "Vire à direita na rotunda.",
+          "example_sv": "Sväng till höger vid rondellen."
         },
         {
-          "pt": "varanda",
-          "sv": "balkong",
+          "pt": "estaleiro",
+          "sv": "varv / byggplats",
           "type": "substantiv",
-          "example_pt": "Ela regou as plantas na varanda de manhã.",
-          "example_sv": "Hon vattnade växterna på balkongen på morgonen."
+          "example_pt": "O estaleiro naval fica perto do porto.",
+          "example_sv": "Skeppsvarvet ligger nära hamnen."
         },
         {
-          "pt": "porão",
-          "sv": "källare",
+          "pt": "calçadão",
+          "sv": "strandpromenad / esplanad",
           "type": "substantiv",
-          "example_pt": "O porão da casa é frio e escuro.",
-          "example_sv": "Husets källare är kall och mörk."
+          "example_pt": "O calçadão à beira-mar estava cheio de pessoas.",
+          "example_sv": "Strandpromenaden vid havet var full av folk."
         },
         {
-          "pt": "rodapé",
-          "sv": "golvlist",
+          "pt": "subúrbio",
+          "sv": "förort",
           "type": "substantiv",
-          "example_pt": "Pintámos o rodapé de branco.",
-          "example_sv": "Vi målade golvlisten vit."
+          "example_pt": "Eles moram num subúrbio tranquilo da cidade.",
+          "example_sv": "De bor i en lugn förort till staden."
         },
         {
-          "pt": "dobradiça",
-          "sv": "gångjärn",
+          "pt": "cemitério",
+          "sv": "kyrkogård",
           "type": "substantiv",
-          "example_pt": "A dobradiça da porta estava enferrujada.",
-          "example_sv": "Dörrgångjärnet var rostat."
+          "example_pt": "O cemitério histórico fica no centro da vila.",
+          "example_sv": "Den historiska kyrkogården ligger i byns centrum."
         },
         {
-          "pt": "lençol",
-          "sv": "lakan",
+          "pt": "lavandaria",
+          "sv": "tvättstuga / tvättinrättning",
           "type": "substantiv",
-          "example_pt": "Mudei os lençóis da cama hoje.",
-          "example_sv": "Jag bytte lakanen på sängen idag."
+          "example_pt": "Há uma lavandaria pública ao fundo da rua.",
+          "example_sv": "Det finns en offentlig tvättstuga i slutet av gatan."
         },
         {
-          "pt": "persianas",
-          "sv": "persienner",
+          "pt": "passadeira",
+          "sv": "övergångsställe / gångmatta",
           "type": "substantiv",
-          "example_pt": "Fecha as persianas para o quarto ficar escuro.",
-          "example_sv": "Stäng persiennerna så att rummet blir mörkt."
+          "example_pt": "Atravesse sempre na passadeira.",
+          "example_sv": "Gå alltid över på övergångsstället."
         },
         {
-          "pt": "cabide",
-          "sv": "klädhängare",
+          "pt": "gruta",
+          "sv": "grotta",
           "type": "substantiv",
-          "example_pt": "Coloca o casaco no cabide da entrada.",
-          "example_sv": "Häng rocken på klädhängaren i hallen."
+          "example_pt": "A gruta é uma atração turística muito popular.",
+          "example_sv": "Grottan är en mycket populär turistattraktion."
         }
       ]
     }
