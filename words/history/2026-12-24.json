@@ -1,0 +1,188 @@
+{
+  "date": "2026-12-24",
+  "sets": [
+    {
+      "theme": "mat och dryck",
+      "words": [
+        {
+          "pt": "torrada",
+          "sv": "rostat bröd",
+          "type": "substantiv",
+          "example_pt": "Eu como torrada ao pequeno-almoço.",
+          "example_sv": "Jag äter rostat bröd till frukost."
+        },
+        {
+          "pt": "camarola",
+          "sv": "pumpa (liten)",
+          "type": "substantiv",
+          "example_pt": "A camarola é usada em sopas tradicionais.",
+          "example_sv": "Den lilla pumpan används i traditionella soppor."
+        },
+        {
+          "pt": "vinagre",
+          "sv": "vinäger",
+          "type": "substantiv",
+          "example_pt": "Ela adiciona vinagre à salada.",
+          "example_sv": "Hon tillsätter vinäger i salladen."
+        },
+        {
+          "pt": "fervido",
+          "sv": "kokt",
+          "type": "adjektiv",
+          "example_pt": "O ovo fervido é simples de fazer.",
+          "example_sv": "Det kokta ägget är enkelt att göra."
+        },
+        {
+          "pt": "refogar",
+          "sv": "fräsa/steka lätt",
+          "type": "verb",
+          "example_pt": "Vou refogar a cebola com azeite.",
+          "example_sv": "Jag ska fräsa löken med olivolja."
+        },
+        {
+          "pt": "farinha",
+          "sv": "mjöl",
+          "type": "substantiv",
+          "example_pt": "Precisamos de farinha para fazer o bolo.",
+          "example_sv": "Vi behöver mjöl för att baka kakan."
+        },
+        {
+          "pt": "caracóis",
+          "sv": "sniglar (maträtt)",
+          "type": "substantiv",
+          "example_pt": "Os caracóis são uma iguaria portuguesa.",
+          "example_sv": "Sniglar är en portugisisk delikatess."
+        },
+        {
+          "pt": "tinto",
+          "sv": "rödvin",
+          "type": "substantiv",
+          "example_pt": "Ele pediu um copo de vinho tinto.",
+          "example_sv": "Han beställde ett glas rödvin."
+        }
+      ]
+    },
+    {
+      "theme": "familj och relationer",
+      "words": [
+        {
+          "pt": "madrinha",
+          "sv": "gudmor",
+          "type": "substantiv",
+          "example_pt": "A minha madrinha ofereceu-me um presente.",
+          "example_sv": "Min gudmor gav mig en present."
+        },
+        {
+          "pt": "padrasto",
+          "sv": "styvfar",
+          "type": "substantiv",
+          "example_pt": "O padrasto ajudou-me com os trabalhos de casa.",
+          "example_sv": "Styvfadern hjälpte mig med läxorna."
+        },
+        {
+          "pt": "bisneto",
+          "sv": "barnbarnsbarn (pojke)",
+          "type": "substantiv",
+          "example_pt": "A avó tem um bisneto muito bonito.",
+          "example_sv": "Farmorn har ett väldigt fint barnbarnsbarn."
+        },
+        {
+          "pt": "cônjuge",
+          "sv": "maka/make",
+          "type": "substantiv",
+          "example_pt": "O cônjuge deve ser sempre respeitado.",
+          "example_sv": "Maken eller makan ska alltid respekteras."
+        },
+        {
+          "pt": "adoção",
+          "sv": "adoption",
+          "type": "substantiv",
+          "example_pt": "A adoção foi um processo longo.",
+          "example_sv": "Adoptionen var en lång process."
+        },
+        {
+          "pt": "comprometido",
+          "sv": "förlovad/engagerad",
+          "type": "adjektiv",
+          "example_pt": "Ele está comprometido com a namorada há um ano.",
+          "example_sv": "Han är förlovad med sin flickvän sedan ett år."
+        },
+        {
+          "pt": "brigar",
+          "sv": "bråka/gräla",
+          "type": "verb",
+          "example_pt": "Os irmãos brigam às vezes.",
+          "example_sv": "Syskonen bråkar ibland."
+        },
+        {
+          "pt": "intimidade",
+          "sv": "intimitet",
+          "type": "substantiv",
+          "example_pt": "A intimidade é importante num relacionamento.",
+          "example_sv": "Intimitet är viktigt i ett förhållande."
+        }
+      ]
+    },
+    {
+      "theme": "stad och platser",
+      "words": [
+        {
+          "pt": "rotunda",
+          "sv": "rondell",
+          "type": "substantiv",
+          "example_pt": "Vira à esquerda na rotunda.",
+          "example_sv": "Sväng vänster i rondellen."
+        },
+        {
+          "pt": "praça",
+          "sv": "torg",
+          "type": "substantiv",
+          "example_pt": "Encontramo-nos na praça central.",
+          "example_sv": "Vi möts på det centrala torget."
+        },
+        {
+          "pt": "catedral",
+          "sv": "katedral",
+          "type": "substantiv",
+          "example_pt": "A catedral fica no centro da cidade.",
+          "example_sv": "Katedralen ligger i stadens centrum."
+        },
+        {
+          "pt": "ponte",
+          "sv": "bro",
+          "type": "substantiv",
+          "example_pt": "A ponte sobre o rio é muito antiga.",
+          "example_sv": "Bron över floden är mycket gammal."
+        },
+        {
+          "pt": "armazém",
+          "sv": "lager/varuhus",
+          "type": "substantiv",
+          "example_pt": "O armazém está cheio de mercadorias.",
+          "example_sv": "Lagret är fullt av varor."
+        },
+        {
+          "pt": "passeio",
+          "sv": "trottoir/promenad",
+          "type": "substantiv",
+          "example_pt": "As crianças andam no passeio.",
+          "example_sv": "Barnen går på trottoaren."
+        },
+        {
+          "pt": "monumento",
+          "sv": "monument",
+          "type": "substantiv",
+          "example_pt": "Visitámos o monumento histórico.",
+          "example_sv": "Vi besökte det historiska monumentet."
+        },
+        {
+          "pt": "cruzamento",
+          "sv": "vägkorsning",
+          "type": "substantiv",
+          "example_pt": "Há um semáforo no cruzamento.",
+          "example_sv": "Det finns ett trafikljus i vägkorsningen."
+        }
+      ]
+    }
+  ]
+}
