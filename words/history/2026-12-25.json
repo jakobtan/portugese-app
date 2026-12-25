@@ -1,0 +1,188 @@
+{
+  "date": "2026-12-25",
+  "sets": [
+    {
+      "theme": "kropp och hälsa",
+      "words": [
+        {
+          "pt": "sobrancelha",
+          "sv": "ögonbryn",
+          "type": "substantiv",
+          "example_pt": "Ela tem sobrancelhas muito espessas.",
+          "example_sv": "Hon har mycket tjocka ögonbryn."
+        },
+        {
+          "pt": "joelho",
+          "sv": "knä",
+          "type": "substantiv",
+          "example_pt": "Ele magoou o joelho a jogar futebol.",
+          "example_sv": "Han skadade knäet när han spelade fotboll."
+        },
+        {
+          "pt": "suturar",
+          "sv": "sy ihop",
+          "type": "verb",
+          "example_pt": "O médico teve de suturar a ferida.",
+          "example_sv": "Läkaren var tvungen att sy ihop såret."
+        },
+        {
+          "pt": "alergia",
+          "sv": "allergi",
+          "type": "substantiv",
+          "example_pt": "Tenho alergia ao pólen na primavera.",
+          "example_sv": "Jag har pollenallergi på våren."
+        },
+        {
+          "pt": "pulso",
+          "sv": "handled",
+          "type": "substantiv",
+          "example_pt": "Ela usa um relógio no pulso esquerdo.",
+          "example_sv": "Hon bär en klocka på vänster handled."
+        },
+        {
+          "pt": "náuseas",
+          "sv": "illamående",
+          "type": "substantiv",
+          "example_pt": "Sinto náuseas quando viajo de carro.",
+          "example_sv": "Jag mår illa när jag åker bil."
+        },
+        {
+          "pt": "fisioterapia",
+          "sv": "fysioterapi",
+          "type": "substantiv",
+          "example_pt": "Ele faz fisioterapia duas vezes por semana.",
+          "example_sv": "Han gör fysioterapi två gånger i veckan."
+        },
+        {
+          "pt": "pressão arterial",
+          "sv": "blodtryck",
+          "type": "substantiv",
+          "example_pt": "O médico mediu a minha pressão arterial.",
+          "example_sv": "Läkaren mätte mitt blodtryck."
+        }
+      ]
+    },
+    {
+      "theme": "teknik",
+      "words": [
+        {
+          "pt": "impressora",
+          "sv": "skrivare",
+          "type": "substantiv",
+          "example_pt": "A impressora está sem tinta.",
+          "example_sv": "Skrivaren har slut på bläck."
+        },
+        {
+          "pt": "navegador",
+          "sv": "webbläsare",
+          "type": "substantiv",
+          "example_pt": "Uso o navegador para pesquisar informações.",
+          "example_sv": "Jag använder webbläsaren för att söka information."
+        },
+        {
+          "pt": "bateria",
+          "sv": "batteri",
+          "type": "substantiv",
+          "example_pt": "A bateria do telemóvel está quase vazia.",
+          "example_sv": "Mobiltelefonens batteri är nästan tomt."
+        },
+        {
+          "pt": "programar",
+          "sv": "programmera",
+          "type": "verb",
+          "example_pt": "Ele aprendeu a programar aplicações móveis.",
+          "example_sv": "Han lärde sig att programmera mobilappar."
+        },
+        {
+          "pt": "base de dados",
+          "sv": "databas",
+          "type": "substantiv",
+          "example_pt": "Todos os dados estão guardados numa base de dados.",
+          "example_sv": "All data lagras i en databas."
+        },
+        {
+          "pt": "suporte técnico",
+          "sv": "teknisk support",
+          "type": "substantiv",
+          "example_pt": "Liguei para o suporte técnico para resolver o problema.",
+          "example_sv": "Jag ringde teknisk support för att lösa problemet."
+        },
+        {
+          "pt": "resolução",
+          "sv": "upplösning",
+          "type": "substantiv",
+          "example_pt": "Este ecrã tem uma resolução muito alta.",
+          "example_sv": "Den här skärmen har mycket hög upplösning."
+        },
+        {
+          "pt": "bluetooth",
+          "sv": "bluetooth",
+          "type": "substantiv",
+          "example_pt": "Ligo os auscultadores por bluetooth.",
+          "example_sv": "Jag ansluter hörlurarna via bluetooth."
+        }
+      ]
+    },
+    {
+      "theme": "mat och dryck",
+      "words": [
+        {
+          "pt": "grão-de-bico",
+          "sv": "kikärtor",
+          "type": "substantiv",
+          "example_pt": "Faço sopa de grão-de-bico no inverno.",
+          "example_sv": "Jag gör kikärtsoppa på vintern."
+        },
+        {
+          "pt": "leitelho",
+          "sv": "kärnmjölk",
+          "type": "substantiv",
+          "example_pt": "O leitelho é usado em algumas receitas de bolo.",
+          "example_sv": "Kärnmjölk används i vissa kakrecept."
+        },
+        {
+          "pt": "rebentos",
+          "sv": "groddar",
+          "type": "substantiv",
+          "example_pt": "Coloquei rebentos de soja na salada.",
+          "example_sv": "Jag lade sojagroddarna i salladen."
+        },
+        {
+          "pt": "marinada",
+          "sv": "marinad",
+          "type": "substantiv",
+          "example_pt": "A carne ficou na marinada durante a noite.",
+          "example_sv": "Köttet låg i marinaden över natten."
+        },
+        {
+          "pt": "tâmara",
+          "sv": "dadel",
+          "type": "substantiv",
+          "example_pt": "As tâmaras são muito doces e nutritivas.",
+          "example_sv": "Dadlar är väldigt söta och näringsrika."
+        },
+        {
+          "pt": "caju",
+          "sv": "cashewnöt",
+          "type": "substantiv",
+          "example_pt": "Comprei um saco de cajus torrados.",
+          "example_sv": "Jag köpte en påse rostade cashewnötter."
+        },
+        {
+          "pt": "ferver",
+          "sv": "koka",
+          "type": "verb",
+          "example_pt": "Deves ferver a água antes de beber.",
+          "example_sv": "Du bör koka vattnet innan du dricker det."
+        },
+        {
+          "pt": "pitada",
+          "sv": "nypa",
+          "type": "substantiv",
+          "example_pt": "Adiciona uma pitada de sal à massa.",
+          "example_sv": "Tillsätt en nypa salt i degen."
+        }
+      ]
+    }
+  ]
+}
