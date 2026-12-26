@@ -1,0 +1,188 @@
+{
+  "date": "2026-12-26",
+  "sets": [
+    {
+      "theme": "tid och datum",
+      "words": [
+        {
+          "pt": "madrugada",
+          "sv": "gryning/tidig morgon",
+          "type": "substantiv",
+          "example_pt": "Ele chegou a casa de madrugada.",
+          "example_sv": "Han kom hem tidigt på morgonen."
+        },
+        {
+          "pt": "anoitecer",
+          "sv": "skymning/när det skymmer",
+          "type": "substantiv/verb",
+          "example_pt": "O anoitecer foi muito bonito hoje.",
+          "example_sv": "Skymningen var mycket vacker idag."
+        },
+        {
+          "pt": "prazo",
+          "sv": "deadline/tidsfrist",
+          "type": "substantiv",
+          "example_pt": "O prazo para entregar o trabalho é amanhã.",
+          "example_sv": "Deadlinen för att lämna in arbetet är imorgon."
+        },
+        {
+          "pt": "diário",
+          "sv": "daglig",
+          "type": "adjektiv",
+          "example_pt": "Ele faz exercício diário.",
+          "example_sv": "Han tränar dagligen."
+        },
+        {
+          "pt": "semestral",
+          "sv": "halvårlig",
+          "type": "adjektiv",
+          "example_pt": "A reunião semestral acontece em junho.",
+          "example_sv": "Det halvårliga mötet äger rum i juni."
+        },
+        {
+          "pt": "subsequente",
+          "sv": "efterföljande",
+          "type": "adjektiv",
+          "example_pt": "No dia subsequente, tudo mudou.",
+          "example_sv": "Dagen därpå förändrades allt."
+        },
+        {
+          "pt": "longínquo",
+          "sv": "avlägsen (i tid)",
+          "type": "adjektiv",
+          "example_pt": "Num futuro longínquo, as coisas serão diferentes.",
+          "example_sv": "I en avlägsen framtid kommer saker att vara annorlunda."
+        },
+        {
+          "pt": "entretanto",
+          "sv": "under tiden",
+          "type": "fras",
+          "example_pt": "Entretanto, vamos esperar os resultados.",
+          "example_sv": "Under tiden väntar vi på resultaten."
+        }
+      ]
+    },
+    {
+      "theme": "kläder och mode",
+      "words": [
+        {
+          "pt": "gravata",
+          "sv": "slips",
+          "type": "substantiv",
+          "example_pt": "Ele usa gravata no trabalho.",
+          "example_sv": "Han bär slips på jobbet."
+        },
+        {
+          "pt": "saia",
+          "sv": "kjol",
+          "type": "substantiv",
+          "example_pt": "Ela comprou uma saia nova no mercado.",
+          "example_sv": "Hon köpte en ny kjol på marknaden."
+        },
+        {
+          "pt": "impermeável",
+          "sv": "regnrock/vattentät",
+          "type": "substantiv/adjektiv",
+          "example_pt": "Não te esqueças do impermeável, vai chover.",
+          "example_sv": "Glöm inte regnrocken, det kommer att regna."
+        },
+        {
+          "pt": "cinto",
+          "sv": "bälte",
+          "type": "substantiv",
+          "example_pt": "O cinto combina com os sapatos.",
+          "example_sv": "Bältet matchar skorna."
+        },
+        {
+          "pt": "luvas",
+          "sv": "handskar",
+          "type": "substantiv",
+          "example_pt": "As luvas mantêm as mãos quentes no inverno.",
+          "example_sv": "Handskarna håller händerna varma på vintern."
+        },
+        {
+          "pt": "algodão",
+          "sv": "bomull",
+          "type": "substantiv",
+          "example_pt": "Esta camisa é feita de algodão.",
+          "example_sv": "Den här skjortan är gjord av bomull."
+        },
+        {
+          "pt": "apertado",
+          "sv": "trång/åtsittande",
+          "type": "adjektiv",
+          "example_pt": "Estas calças estão muito apertadas.",
+          "example_sv": "Dessa byxor är för trånga."
+        },
+        {
+          "pt": "estampado",
+          "sv": "mönstrad",
+          "type": "adjektiv",
+          "example_pt": "Ela prefere roupa estampada.",
+          "example_sv": "Hon föredrar mönstrade kläder."
+        }
+      ]
+    },
+    {
+      "theme": "natur och väder",
+      "words": [
+        {
+          "pt": "geada",
+          "sv": "frost/rimfrost",
+          "type": "substantiv",
+          "example_pt": "Havia geada nas janelas esta manhã.",
+          "example_sv": "Det var rimfrost på fönstren i morse."
+        },
+        {
+          "pt": "cume",
+          "sv": "bergstoppp/topp",
+          "type": "substantiv",
+          "example_pt": "Chegámos ao cume da montanha.",
+          "example_sv": "Vi nådde toppen av berget."
+        },
+        {
+          "pt": "brisa",
+          "sv": "bris",
+          "type": "substantiv",
+          "example_pt": "Uma brisa suave soprava junto ao mar.",
+          "example_sv": "En mild bris blåste vid havet."
+        },
+        {
+          "pt": "pântano",
+          "sv": "kärr/sumpmark",
+          "type": "substantiv",
+          "example_pt": "O pântano é o lar de muitos anfíbios.",
+          "example_sv": "Kärret är hem för många groddjur."
+        },
+        {
+          "pt": "seco",
+          "sv": "torr",
+          "type": "adjektiv",
+          "example_pt": "O clima é muito seco nesta região.",
+          "example_sv": "Klimatet är mycket torrt i den här regionen."
+        },
+        {
+          "pt": "úmido",
+          "sv": "fuktig",
+          "type": "adjektiv",
+          "example_pt": "O ar estava úmido depois da chuva.",
+          "example_sv": "Luften var fuktig efter regnet."
+        },
+        {
+          "pt": "avalanche",
+          "sv": "lavin",
+          "type": "substantiv",
+          "example_pt": "Uma avalanche bloqueou a estrada na montanha.",
+          "example_sv": "En lavin blockerade bergsvägen."
+        },
+        {
+          "pt": "planície",
+          "sv": "slättland/plain",
+          "type": "substantiv",
+          "example_pt": "Os cavalos correm livremente na planície.",
+          "example_sv": "Hästarna springer fritt på slättlandet."
+        }
+      ]
+    }
+  ]
+}
