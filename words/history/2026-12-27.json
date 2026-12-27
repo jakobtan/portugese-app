@@ -1,0 +1,188 @@
+{
+  "date": "2026-12-27",
+  "sets": [
+    {
+      "theme": "familj och relationer",
+      "words": [
+        {
+          "pt": "tio",
+          "sv": "farbror/morbror",
+          "type": "substantiv",
+          "example_pt": "O meu tio mora em Lisboa.",
+          "example_sv": "Min farbror bor i Lissabon."
+        },
+        {
+          "pt": "tia",
+          "sv": "faster/moster",
+          "type": "substantiv",
+          "example_pt": "A minha tia cozinha muito bem.",
+          "example_sv": "Min faster lagar mat väldigt bra."
+        },
+        {
+          "pt": "primo",
+          "sv": "kusin (man)",
+          "type": "substantiv",
+          "example_pt": "O meu primo tem quinze anos.",
+          "example_sv": "Min kusin är femton år gammal."
+        },
+        {
+          "pt": "prima",
+          "sv": "kusin (kvinna)",
+          "type": "substantiv",
+          "example_pt": "A minha prima estuda medicina.",
+          "example_sv": "Min kusin studerar medicin."
+        },
+        {
+          "pt": "noivo",
+          "sv": "fästman/pojkvän",
+          "type": "substantiv",
+          "example_pt": "O noivo dela é muito simpático.",
+          "example_sv": "Hennes fästman är mycket trevlig."
+        },
+        {
+          "pt": "reconciliar",
+          "sv": "försonas",
+          "type": "verb",
+          "example_pt": "Eles decidiram reconciliar após a discussão.",
+          "example_sv": "De bestämde sig för att försonas efter grälet."
+        },
+        {
+          "pt": "fiel",
+          "sv": "trogen/lojal",
+          "type": "adjektiv",
+          "example_pt": "Ele é um amigo muito fiel.",
+          "example_sv": "Han är en mycket trogen vän."
+        },
+        {
+          "pt": "irmandade",
+          "sv": "syskonskap/broderskapet",
+          "type": "substantiv",
+          "example_pt": "A irmandade entre eles é muito forte.",
+          "example_sv": "Syskonskapet mellan dem är mycket starkt."
+        }
+      ]
+    },
+    {
+      "theme": "stad och platser",
+      "words": [
+        {
+          "pt": "biblioteca",
+          "sv": "bibliotek",
+          "type": "substantiv",
+          "example_pt": "Vou à biblioteca estudar hoje.",
+          "example_sv": "Jag ska till biblioteket och studera idag."
+        },
+        {
+          "pt": "hospital",
+          "sv": "sjukhus",
+          "type": "substantiv",
+          "example_pt": "O hospital fica perto do centro.",
+          "example_sv": "Sjukhuset ligger nära centrum."
+        },
+        {
+          "pt": "farmácia",
+          "sv": "apotek",
+          "type": "substantiv",
+          "example_pt": "Preciso de ir à farmácia buscar medicamentos.",
+          "example_sv": "Jag måste gå till apoteket och hämta medicin."
+        },
+        {
+          "pt": "estádio",
+          "sv": "stadion",
+          "type": "substantiv",
+          "example_pt": "O estádio estava cheio de adeptos.",
+          "example_sv": "Stadion var full av fans."
+        },
+        {
+          "pt": "jardim",
+          "sv": "park/trädgård",
+          "type": "substantiv",
+          "example_pt": "As crianças brincam no jardim público.",
+          "example_sv": "Barnen leker i den offentliga parken."
+        },
+        {
+          "pt": "periferia",
+          "sv": "utkant/förort",
+          "type": "substantiv",
+          "example_pt": "Ele mora na periferia da cidade.",
+          "example_sv": "Han bor i utkanten av staden."
+        },
+        {
+          "pt": "esquina",
+          "sv": "gathörn",
+          "type": "substantiv",
+          "example_pt": "Encontramo-nos na esquina da rua.",
+          "example_sv": "Vi möts vid gathörnet."
+        },
+        {
+          "pt": "centro comercial",
+          "sv": "köpcentrum",
+          "type": "substantiv",
+          "example_pt": "O centro comercial abre às nove.",
+          "example_sv": "Köpcentrumet öppnar klockan nio."
+        }
+      ]
+    },
+    {
+      "theme": "djur",
+      "words": [
+        {
+          "pt": "coruja",
+          "sv": "uggla",
+          "type": "substantiv",
+          "example_pt": "A coruja caça de noite.",
+          "example_sv": "Ugglan jagar på natten."
+        },
+        {
+          "pt": "lontra",
+          "sv": "utter",
+          "type": "substantiv",
+          "example_pt": "A lontra nada muito bem nos rios.",
+          "example_sv": "Uttern simmar mycket bra i floderna."
+        },
+        {
+          "pt": "javali",
+          "sv": "vildsvin",
+          "type": "substantiv",
+          "example_pt": "O javali vive nas florestas densas.",
+          "example_sv": "Vildsvinet lever i täta skogar."
+        },
+        {
+          "pt": "tartaruga",
+          "sv": "sköldpadda",
+          "type": "substantiv",
+          "example_pt": "A tartaruga vive muitos anos.",
+          "example_sv": "Sköldpaddan lever många år."
+        },
+        {
+          "pt": "águia",
+          "sv": "örn",
+          "type": "substantiv",
+          "example_pt": "A águia voou sobre as montanhas.",
+          "example_sv": "Örnen flög över bergen."
+        },
+        {
+          "pt": "lobo",
+          "sv": "varg",
+          "type": "substantiv",
+          "example_pt": "O lobo uiva à lua cheia.",
+          "example_sv": "Vargen ylar mot fullmånen."
+        },
+        {
+          "pt": "golfinho",
+          "sv": "delfin",
+          "type": "substantiv",
+          "example_pt": "Os golfinhos nadam perto do barco.",
+          "example_sv": "Delfinerna simmar nära båten."
+        },
+        {
+          "pt": "raposa",
+          "sv": "räv",
+          "type": "substantiv",
+          "example_pt": "A raposa é um animal muito esperto.",
+          "example_sv": "Räven är ett mycket listigt djur."
+        }
+      ]
+    }
+  ]
+}

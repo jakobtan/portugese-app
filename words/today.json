@@ -1,186 +1,186 @@
 {
-  "date": "2026-12-26",
+  "date": "2026-12-27",
   "sets": [
     {
-      "theme": "tid och datum",
+      "theme": "familj och relationer",
       "words": [
         {
-          "pt": "madrugada",
-          "sv": "gryning/tidig morgon",
+          "pt": "tio",
+          "sv": "farbror/morbror",
           "type": "substantiv",
-          "example_pt": "Ele chegou a casa de madrugada.",
-          "example_sv": "Han kom hem tidigt på morgonen."
+          "example_pt": "O meu tio mora em Lisboa.",
+          "example_sv": "Min farbror bor i Lissabon."
         },
         {
-          "pt": "anoitecer",
-          "sv": "skymning/när det skymmer",
-          "type": "substantiv/verb",
-          "example_pt": "O anoitecer foi muito bonito hoje.",
-          "example_sv": "Skymningen var mycket vacker idag."
-        },
-        {
-          "pt": "prazo",
-          "sv": "deadline/tidsfrist",
+          "pt": "tia",
+          "sv": "faster/moster",
           "type": "substantiv",
-          "example_pt": "O prazo para entregar o trabalho é amanhã.",
-          "example_sv": "Deadlinen för att lämna in arbetet är imorgon."
+          "example_pt": "A minha tia cozinha muito bem.",
+          "example_sv": "Min faster lagar mat väldigt bra."
         },
         {
-          "pt": "diário",
-          "sv": "daglig",
+          "pt": "primo",
+          "sv": "kusin (man)",
+          "type": "substantiv",
+          "example_pt": "O meu primo tem quinze anos.",
+          "example_sv": "Min kusin är femton år gammal."
+        },
+        {
+          "pt": "prima",
+          "sv": "kusin (kvinna)",
+          "type": "substantiv",
+          "example_pt": "A minha prima estuda medicina.",
+          "example_sv": "Min kusin studerar medicin."
+        },
+        {
+          "pt": "noivo",
+          "sv": "fästman/pojkvän",
+          "type": "substantiv",
+          "example_pt": "O noivo dela é muito simpático.",
+          "example_sv": "Hennes fästman är mycket trevlig."
+        },
+        {
+          "pt": "reconciliar",
+          "sv": "försonas",
+          "type": "verb",
+          "example_pt": "Eles decidiram reconciliar após a discussão.",
+          "example_sv": "De bestämde sig för att försonas efter grälet."
+        },
+        {
+          "pt": "fiel",
+          "sv": "trogen/lojal",
           "type": "adjektiv",
-          "example_pt": "Ele faz exercício diário.",
-          "example_sv": "Han tränar dagligen."
+          "example_pt": "Ele é um amigo muito fiel.",
+          "example_sv": "Han är en mycket trogen vän."
         },
         {
-          "pt": "semestral",
-          "sv": "halvårlig",
-          "type": "adjektiv",
-          "example_pt": "A reunião semestral acontece em junho.",
-          "example_sv": "Det halvårliga mötet äger rum i juni."
-        },
-        {
-          "pt": "subsequente",
-          "sv": "efterföljande",
-          "type": "adjektiv",
-          "example_pt": "No dia subsequente, tudo mudou.",
-          "example_sv": "Dagen därpå förändrades allt."
-        },
-        {
-          "pt": "longínquo",
-          "sv": "avlägsen (i tid)",
-          "type": "adjektiv",
-          "example_pt": "Num futuro longínquo, as coisas serão diferentes.",
-          "example_sv": "I en avlägsen framtid kommer saker att vara annorlunda."
-        },
-        {
-          "pt": "entretanto",
-          "sv": "under tiden",
-          "type": "fras",
-          "example_pt": "Entretanto, vamos esperar os resultados.",
-          "example_sv": "Under tiden väntar vi på resultaten."
+          "pt": "irmandade",
+          "sv": "syskonskap/broderskapet",
+          "type": "substantiv",
+          "example_pt": "A irmandade entre eles é muito forte.",
+          "example_sv": "Syskonskapet mellan dem är mycket starkt."
         }
       ]
     },
     {
-      "theme": "kläder och mode",
+      "theme": "stad och platser",
       "words": [
         {
-          "pt": "gravata",
-          "sv": "slips",
+          "pt": "biblioteca",
+          "sv": "bibliotek",
           "type": "substantiv",
-          "example_pt": "Ele usa gravata no trabalho.",
-          "example_sv": "Han bär slips på jobbet."
+          "example_pt": "Vou à biblioteca estudar hoje.",
+          "example_sv": "Jag ska till biblioteket och studera idag."
         },
         {
-          "pt": "saia",
-          "sv": "kjol",
+          "pt": "hospital",
+          "sv": "sjukhus",
           "type": "substantiv",
-          "example_pt": "Ela comprou uma saia nova no mercado.",
-          "example_sv": "Hon köpte en ny kjol på marknaden."
+          "example_pt": "O hospital fica perto do centro.",
+          "example_sv": "Sjukhuset ligger nära centrum."
         },
         {
-          "pt": "impermeável",
-          "sv": "regnrock/vattentät",
-          "type": "substantiv/adjektiv",
-          "example_pt": "Não te esqueças do impermeável, vai chover.",
-          "example_sv": "Glöm inte regnrocken, det kommer att regna."
-        },
-        {
-          "pt": "cinto",
-          "sv": "bälte",
+          "pt": "farmácia",
+          "sv": "apotek",
           "type": "substantiv",
-          "example_pt": "O cinto combina com os sapatos.",
-          "example_sv": "Bältet matchar skorna."
+          "example_pt": "Preciso de ir à farmácia buscar medicamentos.",
+          "example_sv": "Jag måste gå till apoteket och hämta medicin."
         },
         {
-          "pt": "luvas",
-          "sv": "handskar",
+          "pt": "estádio",
+          "sv": "stadion",
           "type": "substantiv",
-          "example_pt": "As luvas mantêm as mãos quentes no inverno.",
-          "example_sv": "Handskarna håller händerna varma på vintern."
+          "example_pt": "O estádio estava cheio de adeptos.",
+          "example_sv": "Stadion var full av fans."
         },
         {
-          "pt": "algodão",
-          "sv": "bomull",
+          "pt": "jardim",
+          "sv": "park/trädgård",
           "type": "substantiv",
-          "example_pt": "Esta camisa é feita de algodão.",
-          "example_sv": "Den här skjortan är gjord av bomull."
+          "example_pt": "As crianças brincam no jardim público.",
+          "example_sv": "Barnen leker i den offentliga parken."
         },
         {
-          "pt": "apertado",
-          "sv": "trång/åtsittande",
-          "type": "adjektiv",
-          "example_pt": "Estas calças estão muito apertadas.",
-          "example_sv": "Dessa byxor är för trånga."
+          "pt": "periferia",
+          "sv": "utkant/förort",
+          "type": "substantiv",
+          "example_pt": "Ele mora na periferia da cidade.",
+          "example_sv": "Han bor i utkanten av staden."
         },
         {
-          "pt": "estampado",
-          "sv": "mönstrad",
-          "type": "adjektiv",
-          "example_pt": "Ela prefere roupa estampada.",
-          "example_sv": "Hon föredrar mönstrade kläder."
+          "pt": "esquina",
+          "sv": "gathörn",
+          "type": "substantiv",
+          "example_pt": "Encontramo-nos na esquina da rua.",
+          "example_sv": "Vi möts vid gathörnet."
+        },
+        {
+          "pt": "centro comercial",
+          "sv": "köpcentrum",
+          "type": "substantiv",
+          "example_pt": "O centro comercial abre às nove.",
+          "example_sv": "Köpcentrumet öppnar klockan nio."
         }
       ]
     },
     {
-      "theme": "natur och väder",
+      "theme": "djur",
       "words": [
         {
-          "pt": "geada",
-          "sv": "frost/rimfrost",
+          "pt": "coruja",
+          "sv": "uggla",
           "type": "substantiv",
-          "example_pt": "Havia geada nas janelas esta manhã.",
-          "example_sv": "Det var rimfrost på fönstren i morse."
+          "example_pt": "A coruja caça de noite.",
+          "example_sv": "Ugglan jagar på natten."
         },
         {
-          "pt": "cume",
-          "sv": "bergstoppp/topp",
+          "pt": "lontra",
+          "sv": "utter",
           "type": "substantiv",
-          "example_pt": "Chegámos ao cume da montanha.",
-          "example_sv": "Vi nådde toppen av berget."
+          "example_pt": "A lontra nada muito bem nos rios.",
+          "example_sv": "Uttern simmar mycket bra i floderna."
         },
         {
-          "pt": "brisa",
-          "sv": "bris",
+          "pt": "javali",
+          "sv": "vildsvin",
           "type": "substantiv",
-          "example_pt": "Uma brisa suave soprava junto ao mar.",
-          "example_sv": "En mild bris blåste vid havet."
+          "example_pt": "O javali vive nas florestas densas.",
+          "example_sv": "Vildsvinet lever i täta skogar."
         },
         {
-          "pt": "pântano",
-          "sv": "kärr/sumpmark",
+          "pt": "tartaruga",
+          "sv": "sköldpadda",
           "type": "substantiv",
-          "example_pt": "O pântano é o lar de muitos anfíbios.",
-          "example_sv": "Kärret är hem för många groddjur."
+          "example_pt": "A tartaruga vive muitos anos.",
+          "example_sv": "Sköldpaddan lever många år."
         },
         {
-          "pt": "seco",
-          "sv": "torr",
-          "type": "adjektiv",
-          "example_pt": "O clima é muito seco nesta região.",
-          "example_sv": "Klimatet är mycket torrt i den här regionen."
-        },
-        {
-          "pt": "úmido",
-          "sv": "fuktig",
-          "type": "adjektiv",
-          "example_pt": "O ar estava úmido depois da chuva.",
-          "example_sv": "Luften var fuktig efter regnet."
-        },
-        {
-          "pt": "avalanche",
-          "sv": "lavin",
+          "pt": "águia",
+          "sv": "örn",
           "type": "substantiv",
-          "example_pt": "Uma avalanche bloqueou a estrada na montanha.",
-          "example_sv": "En lavin blockerade bergsvägen."
+          "example_pt": "A águia voou sobre as montanhas.",
+          "example_sv": "Örnen flög över bergen."
         },
         {
-          "pt": "planície",
-          "sv": "slättland/plain",
+          "pt": "lobo",
+          "sv": "varg",
           "type": "substantiv",
-          "example_pt": "Os cavalos correm livremente na planície.",
-          "example_sv": "Hästarna springer fritt på slättlandet."
+          "example_pt": "O lobo uiva à lua cheia.",
+          "example_sv": "Vargen ylar mot fullmånen."
+        },
+        {
+          "pt": "golfinho",
+          "sv": "delfin",
+          "type": "substantiv",
+          "example_pt": "Os golfinhos nadam perto do barco.",
+          "example_sv": "Delfinerna simmar nära båten."
+        },
+        {
+          "pt": "raposa",
+          "sv": "räv",
+          "type": "substantiv",
+          "example_pt": "A raposa é um animal muito esperto.",
+          "example_sv": "Räven är ett mycket listigt djur."
         }
       ]
     }
