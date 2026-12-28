@@ -1,0 +1,188 @@
+{
+  "date": "2026-12-28",
+  "sets": [
+    {
+      "theme": "familj och relationer",
+      "words": [
+        {
+          "pt": "padrinho",
+          "sv": "gudfar",
+          "type": "substantiv",
+          "example_pt": "O meu padrinho veio à festa de aniversário.",
+          "example_sv": "Min gudfar kom till födelsedagsfesten."
+        },
+        {
+          "pt": "enteado",
+          "sv": "styvson",
+          "type": "substantiv",
+          "example_pt": "O enteado dela tem doze anos.",
+          "example_sv": "Hennes styvson är tolv år gammal."
+        },
+        {
+          "pt": "solteiro",
+          "sv": "ogift",
+          "type": "adjektiv",
+          "example_pt": "Ele ainda é solteiro mas quer casar.",
+          "example_sv": "Han är fortfarande ogift men vill gifta sig."
+        },
+        {
+          "pt": "reconciliar",
+          "sv": "försonas",
+          "type": "verb",
+          "example_pt": "Eles conseguiram reconciliar depois da discussão.",
+          "example_sv": "De lyckades försonas efter grälet."
+        },
+        {
+          "pt": "noiva",
+          "sv": "förlovad (kvinna)",
+          "type": "substantiv",
+          "example_pt": "A noiva usava um vestido branco.",
+          "example_sv": "Den förlovade bar en vit klänning."
+        },
+        {
+          "pt": "adotar",
+          "sv": "adoptera",
+          "type": "verb",
+          "example_pt": "O casal decidiu adotar uma criança.",
+          "example_sv": "Paret bestämde sig för att adoptera ett barn."
+        },
+        {
+          "pt": "bisavô",
+          "sv": "farfars far / morfars far",
+          "type": "substantiv",
+          "example_pt": "O meu bisavô viveu até aos noventa anos.",
+          "example_sv": "Min farfars far levde till nittio års ålder."
+        },
+        {
+          "pt": "afeto",
+          "sv": "tillgivenhet",
+          "type": "substantiv",
+          "example_pt": "Ela demonstrou muito afeto pelos filhos.",
+          "example_sv": "Hon visade stor tillgivenhet för sina barn."
+        }
+      ]
+    },
+    {
+      "theme": "stad och platser",
+      "words": [
+        {
+          "pt": "farol",
+          "sv": "fyr / fyrtorn",
+          "type": "substantiv",
+          "example_pt": "O farol guia os barcos durante a noite.",
+          "example_sv": "Fyrtornet vägleder båtarna under natten."
+        },
+        {
+          "pt": "cais",
+          "sv": "kaj",
+          "type": "substantiv",
+          "example_pt": "Sentámos no cais a ver o pôr do sol.",
+          "example_sv": "Vi satt på kajen och tittade på solnedgången."
+        },
+        {
+          "pt": "pelourinho",
+          "sv": "skampåle / historisk stadsplats",
+          "type": "substantiv",
+          "example_pt": "O pelourinho fica no centro histórico da cidade.",
+          "example_sv": "Den historiska platsen ligger i stadens historiska centrum."
+        },
+        {
+          "pt": "aquário",
+          "sv": "akvarium",
+          "type": "substantiv",
+          "example_pt": "Visitámos o aquário com as crianças.",
+          "example_sv": "Vi besökte akvariet med barnen."
+        },
+        {
+          "pt": "convento",
+          "sv": "kloster",
+          "type": "substantiv",
+          "example_pt": "O convento foi construído no século XVI.",
+          "example_sv": "Klostret byggdes på 1500-talet."
+        },
+        {
+          "pt": "viaduto",
+          "sv": "viadukt",
+          "type": "substantiv",
+          "example_pt": "O viaduto liga dois bairros da cidade.",
+          "example_sv": "Viadukten förbinder två stadsdelar."
+        },
+        {
+          "pt": "estalagem",
+          "sv": "gästgivargård / litet hotell",
+          "type": "substantiv",
+          "example_pt": "Ficámos numa estalagem aconchegante na aldeia.",
+          "example_sv": "Vi bodde på ett mysigt litet hotell i byn."
+        },
+        {
+          "pt": "rotunda",
+          "sv": "rondell",
+          "type": "substantiv",
+          "example_pt": "Vira à esquerda na rotunda.",
+          "example_sv": "Sväng vänster i rondellen."
+        }
+      ]
+    },
+    {
+      "theme": "mat och dryck",
+      "words": [
+        {
+          "pt": "linguiça",
+          "sv": "kryddkorv",
+          "type": "substantiv",
+          "example_pt": "A linguiça assada tem um sabor incrível.",
+          "example_sv": "Den grillade kryddkorven smakar fantastiskt."
+        },
+        {
+          "pt": "bacalhau",
+          "sv": "torsk / saltad torsk",
+          "type": "substantiv",
+          "example_pt": "Bacalhau à brás é um prato muito popular em Portugal.",
+          "example_sv": "Bacalhau à brás är en mycket populär rätt i Portugal."
+        },
+        {
+          "pt": "pastel",
+          "sv": "paj / bakelse",
+          "type": "substantiv",
+          "example_pt": "Comprei um pastel de nata na padaria.",
+          "example_sv": "Jag köpte en vaniljpaj på bageriet."
+        },
+        {
+          "pt": "sopa",
+          "sv": "soppa",
+          "type": "substantiv",
+          "example_pt": "A sopa de legumes está quente e deliciosa.",
+          "example_sv": "Grönsakssoppan är varm och läcker."
+        },
+        {
+          "pt": "sumo",
+          "sv": "juice",
+          "type": "substantiv",
+          "example_pt": "Quero um sumo de laranja natural, por favor.",
+          "example_sv": "Jag vill ha en naturlig apelsinjuice, tack."
+        },
+        {
+          "pt": "espetada",
+          "sv": "spett / kebab",
+          "type": "substantiv",
+          "example_pt": "A espetada de carne é típica da Madeira.",
+          "example_sv": "Köttspettet är typiskt från Madeira."
+        },
+        {
+          "pt": "arroz",
+          "sv": "ris",
+          "type": "substantiv",
+          "example_pt": "O arroz é um acompanhamento muito comum em Portugal.",
+          "example_sv": "Ris är ett mycket vanligt tillbehör i Portugal."
+        },
+        {
+          "pt": "tosta",
+          "sv": "rostad smörgås / toast",
+          "type": "substantiv",
+          "example_pt": "Pedi uma tosta mista com queijo e fiambre.",
+          "example_sv": "Jag beställde en rostad smörgås med ost och skinka."
+        }
+      ]
+    }
+  ]
+}
