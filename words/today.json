@@ -1,186 +1,186 @@
 {
-  "date": "2026-12-28",
+  "date": "2026-12-29",
   "sets": [
     {
-      "theme": "familj och relationer",
+      "theme": "Kropp och hälsa",
       "words": [
         {
-          "pt": "padrinho",
-          "sv": "gudfar",
+          "pt": "tornozelo",
+          "sv": "fotled",
           "type": "substantiv",
-          "example_pt": "O meu padrinho veio à festa de aniversário.",
-          "example_sv": "Min gudfar kom till födelsedagsfesten."
+          "example_pt": "Torci o tornozelo a correr.",
+          "example_sv": "Jag vrickade fotleden när jag sprang."
         },
         {
-          "pt": "enteado",
-          "sv": "styvson",
+          "pt": "cotovelo",
+          "sv": "armbåge",
           "type": "substantiv",
-          "example_pt": "O enteado dela tem doze anos.",
-          "example_sv": "Hennes styvson är tolv år gammal."
+          "example_pt": "Ele bateu o cotovelo na mesa.",
+          "example_sv": "Han slog armbågen i bordet."
         },
         {
-          "pt": "solteiro",
-          "sv": "ogift",
-          "type": "adjektiv",
-          "example_pt": "Ele ainda é solteiro mas quer casar.",
-          "example_sv": "Han är fortfarande ogift men vill gifta sig."
+          "pt": "punho",
+          "sv": "knytnäve",
+          "type": "substantiv",
+          "example_pt": "Fechou o punho com força.",
+          "example_sv": "Han knöt näven hårt."
         },
         {
-          "pt": "reconciliar",
-          "sv": "försonas",
+          "pt": "tossir",
+          "sv": "hosta",
           "type": "verb",
-          "example_pt": "Eles conseguiram reconciliar depois da discussão.",
-          "example_sv": "De lyckades försonas efter grälet."
+          "example_pt": "Ele não parou de tossir a noite toda.",
+          "example_sv": "Han slutade inte hosta hela natten."
         },
         {
-          "pt": "noiva",
-          "sv": "förlovad (kvinna)",
+          "pt": "cicatriz",
+          "sv": "ärr",
           "type": "substantiv",
-          "example_pt": "A noiva usava um vestido branco.",
-          "example_sv": "Den förlovade bar en vit klänning."
+          "example_pt": "A cicatriz ficou visível no braço.",
+          "example_sv": "Ärret syntes tydligt på armen."
         },
         {
-          "pt": "adotar",
-          "sv": "adoptera",
-          "type": "verb",
-          "example_pt": "O casal decidiu adotar uma criança.",
-          "example_sv": "Paret bestämde sig för att adoptera ett barn."
-        },
-        {
-          "pt": "bisavô",
-          "sv": "farfars far / morfars far",
+          "pt": "comprimido",
+          "sv": "tablett",
           "type": "substantiv",
-          "example_pt": "O meu bisavô viveu até aos noventa anos.",
-          "example_sv": "Min farfars far levde till nittio års ålder."
+          "example_pt": "Tomei um comprimido para a dor de cabeça.",
+          "example_sv": "Jag tog en tablett mot huvudvärken."
         },
         {
-          "pt": "afeto",
-          "sv": "tillgivenhet",
+          "pt": "exame",
+          "sv": "undersökning",
           "type": "substantiv",
-          "example_pt": "Ela demonstrou muito afeto pelos filhos.",
-          "example_sv": "Hon visade stor tillgivenhet för sina barn."
+          "example_pt": "O médico pediu um exame de sangue.",
+          "example_sv": "Läkaren bad om ett blodprov."
+        },
+        {
+          "pt": "febre",
+          "sv": "feber",
+          "type": "substantiv",
+          "example_pt": "A criança tem muita febre desde ontem.",
+          "example_sv": "Barnet har hög feber sedan igår."
         }
       ]
     },
     {
-      "theme": "stad och platser",
+      "theme": "Arbete och karriär",
       "words": [
         {
-          "pt": "farol",
-          "sv": "fyr / fyrtorn",
+          "pt": "candidatura",
+          "sv": "ansökan",
           "type": "substantiv",
-          "example_pt": "O farol guia os barcos durante a noite.",
-          "example_sv": "Fyrtornet vägleder båtarna under natten."
+          "example_pt": "Enviei a minha candidatura ontem.",
+          "example_sv": "Jag skickade in min ansökan igår."
         },
         {
-          "pt": "cais",
-          "sv": "kaj",
+          "pt": "entrevista",
+          "sv": "intervju",
           "type": "substantiv",
-          "example_pt": "Sentámos no cais a ver o pôr do sol.",
-          "example_sv": "Vi satt på kajen och tittade på solnedgången."
+          "example_pt": "Tenho uma entrevista de emprego amanhã.",
+          "example_sv": "Jag har en jobbintervju imorgon."
         },
         {
-          "pt": "pelourinho",
-          "sv": "skampåle / historisk stadsplats",
+          "pt": "contrato",
+          "sv": "kontrakt",
           "type": "substantiv",
-          "example_pt": "O pelourinho fica no centro histórico da cidade.",
-          "example_sv": "Den historiska platsen ligger i stadens historiska centrum."
+          "example_pt": "Assinei o contrato de trabalho hoje.",
+          "example_sv": "Jag skrev på arbetsavtalet idag."
         },
         {
-          "pt": "aquário",
-          "sv": "akvarium",
+          "pt": "prazo",
+          "sv": "deadline",
           "type": "substantiv",
-          "example_pt": "Visitámos o aquário com as crianças.",
-          "example_sv": "Vi besökte akvariet med barnen."
+          "example_pt": "O prazo de entrega é sexta-feira.",
+          "example_sv": "Deadline för inlämning är fredag."
         },
         {
-          "pt": "convento",
-          "sv": "kloster",
+          "pt": "reunião",
+          "sv": "möte",
           "type": "substantiv",
-          "example_pt": "O convento foi construído no século XVI.",
-          "example_sv": "Klostret byggdes på 1500-talet."
+          "example_pt": "A reunião começa às nove horas.",
+          "example_sv": "Mötet börjar klockan nio."
         },
         {
-          "pt": "viaduto",
-          "sv": "viadukt",
+          "pt": "promoção",
+          "sv": "befordran",
           "type": "substantiv",
-          "example_pt": "O viaduto liga dois bairros da cidade.",
-          "example_sv": "Viadukten förbinder två stadsdelar."
+          "example_pt": "Ela recebeu uma promoção este mês.",
+          "example_sv": "Hon fick en befordran den här månaden."
         },
         {
-          "pt": "estalagem",
-          "sv": "gästgivargård / litet hotell",
+          "pt": "colega",
+          "sv": "kollega",
           "type": "substantiv",
-          "example_pt": "Ficámos numa estalagem aconchegante na aldeia.",
-          "example_sv": "Vi bodde på ett mysigt litet hotell i byn."
+          "example_pt": "O meu colega ajudou-me com o projeto.",
+          "example_sv": "Min kollega hjälpte mig med projektet."
         },
         {
-          "pt": "rotunda",
-          "sv": "rondell",
+          "pt": "formação",
+          "sv": "utbildning",
           "type": "substantiv",
-          "example_pt": "Vira à esquerda na rotunda.",
-          "example_sv": "Sväng vänster i rondellen."
+          "example_pt": "A empresa oferece formação contínua.",
+          "example_sv": "Företaget erbjuder löpande utbildning."
         }
       ]
     },
     {
-      "theme": "mat och dryck",
+      "theme": "Sport och fritid",
       "words": [
         {
-          "pt": "linguiça",
-          "sv": "kryddkorv",
+          "pt": "natação",
+          "sv": "simning",
           "type": "substantiv",
-          "example_pt": "A linguiça assada tem um sabor incrível.",
-          "example_sv": "Den grillade kryddkorven smakar fantastiskt."
+          "example_pt": "Ela pratica natação três vezes por semana.",
+          "example_sv": "Hon simmar tre gånger i veckan."
         },
         {
-          "pt": "bacalhau",
-          "sv": "torsk / saltad torsk",
+          "pt": "ciclismo",
+          "sv": "cykling",
           "type": "substantiv",
-          "example_pt": "Bacalhau à brás é um prato muito popular em Portugal.",
-          "example_sv": "Bacalhau à brás är en mycket populär rätt i Portugal."
+          "example_pt": "O ciclismo é popular em Portugal.",
+          "example_sv": "Cykling är populärt i Portugal."
         },
         {
-          "pt": "pastel",
-          "sv": "paj / bakelse",
-          "type": "substantiv",
-          "example_pt": "Comprei um pastel de nata na padaria.",
-          "example_sv": "Jag köpte en vaniljpaj på bageriet."
+          "pt": "treinar",
+          "sv": "träna",
+          "type": "verb",
+          "example_pt": "Ele treina todos os dias de manhã.",
+          "example_sv": "Han tränar varje morgon."
         },
         {
-          "pt": "sopa",
-          "sv": "soppa",
+          "pt": "árbitro",
+          "sv": "domare",
           "type": "substantiv",
-          "example_pt": "A sopa de legumes está quente e deliciosa.",
-          "example_sv": "Grönsakssoppan är varm och läcker."
+          "example_pt": "O árbitro apitou falta.",
+          "example_sv": "Domaren blåste för foul."
         },
         {
-          "pt": "sumo",
-          "sv": "juice",
+          "pt": "golo",
+          "sv": "mål",
           "type": "substantiv",
-          "example_pt": "Quero um sumo de laranja natural, por favor.",
-          "example_sv": "Jag vill ha en naturlig apelsinjuice, tack."
+          "example_pt": "Marcámos um golo no último minuto.",
+          "example_sv": "Vi gjorde mål i sista minuten."
         },
         {
-          "pt": "espetada",
-          "sv": "spett / kebab",
+          "pt": "vestiário",
+          "sv": "omklädningsrum",
           "type": "substantiv",
-          "example_pt": "A espetada de carne é típica da Madeira.",
-          "example_sv": "Köttspettet är typiskt från Madeira."
+          "example_pt": "Os jogadores estão no vestiário.",
+          "example_sv": "Spelarna är i omklädningsrummet."
         },
         {
-          "pt": "arroz",
-          "sv": "ris",
+          "pt": "torneio",
+          "sv": "turnering",
           "type": "substantiv",
-          "example_pt": "O arroz é um acompanhamento muito comum em Portugal.",
-          "example_sv": "Ris är ett mycket vanligt tillbehör i Portugal."
+          "example_pt": "Participámos num torneio regional.",
+          "example_sv": "Vi deltog i en regional turnering."
         },
         {
-          "pt": "tosta",
-          "sv": "rostad smörgås / toast",
+          "pt": "descanso",
+          "sv": "vila",
           "type": "substantiv",
-          "example_pt": "Pedi uma tosta mista com queijo e fiambre.",
-          "example_sv": "Jag beställde en rostad smörgås med ost och skinka."
+          "example_pt": "O descanso é importante para recuperar.",
+          "example_sv": "Vila är viktigt för återhämtning."
         }
       ]
     }

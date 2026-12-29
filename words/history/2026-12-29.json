@@ -1,0 +1,188 @@
+{
+  "date": "2026-12-29",
+  "sets": [
+    {
+      "theme": "Kropp och hälsa",
+      "words": [
+        {
+          "pt": "tornozelo",
+          "sv": "fotled",
+          "type": "substantiv",
+          "example_pt": "Torci o tornozelo a correr.",
+          "example_sv": "Jag vrickade fotleden när jag sprang."
+        },
+        {
+          "pt": "cotovelo",
+          "sv": "armbåge",
+          "type": "substantiv",
+          "example_pt": "Ele bateu o cotovelo na mesa.",
+          "example_sv": "Han slog armbågen i bordet."
+        },
+        {
+          "pt": "punho",
+          "sv": "knytnäve",
+          "type": "substantiv",
+          "example_pt": "Fechou o punho com força.",
+          "example_sv": "Han knöt näven hårt."
+        },
+        {
+          "pt": "tossir",
+          "sv": "hosta",
+          "type": "verb",
+          "example_pt": "Ele não parou de tossir a noite toda.",
+          "example_sv": "Han slutade inte hosta hela natten."
+        },
+        {
+          "pt": "cicatriz",
+          "sv": "ärr",
+          "type": "substantiv",
+          "example_pt": "A cicatriz ficou visível no braço.",
+          "example_sv": "Ärret syntes tydligt på armen."
+        },
+        {
+          "pt": "comprimido",
+          "sv": "tablett",
+          "type": "substantiv",
+          "example_pt": "Tomei um comprimido para a dor de cabeça.",
+          "example_sv": "Jag tog en tablett mot huvudvärken."
+        },
+        {
+          "pt": "exame",
+          "sv": "undersökning",
+          "type": "substantiv",
+          "example_pt": "O médico pediu um exame de sangue.",
+          "example_sv": "Läkaren bad om ett blodprov."
+        },
+        {
+          "pt": "febre",
+          "sv": "feber",
+          "type": "substantiv",
+          "example_pt": "A criança tem muita febre desde ontem.",
+          "example_sv": "Barnet har hög feber sedan igår."
+        }
+      ]
+    },
+    {
+      "theme": "Arbete och karriär",
+      "words": [
+        {
+          "pt": "candidatura",
+          "sv": "ansökan",
+          "type": "substantiv",
+          "example_pt": "Enviei a minha candidatura ontem.",
+          "example_sv": "Jag skickade in min ansökan igår."
+        },
+        {
+          "pt": "entrevista",
+          "sv": "intervju",
+          "type": "substantiv",
+          "example_pt": "Tenho uma entrevista de emprego amanhã.",
+          "example_sv": "Jag har en jobbintervju imorgon."
+        },
+        {
+          "pt": "contrato",
+          "sv": "kontrakt",
+          "type": "substantiv",
+          "example_pt": "Assinei o contrato de trabalho hoje.",
+          "example_sv": "Jag skrev på arbetsavtalet idag."
+        },
+        {
+          "pt": "prazo",
+          "sv": "deadline",
+          "type": "substantiv",
+          "example_pt": "O prazo de entrega é sexta-feira.",
+          "example_sv": "Deadline för inlämning är fredag."
+        },
+        {
+          "pt": "reunião",
+          "sv": "möte",
+          "type": "substantiv",
+          "example_pt": "A reunião começa às nove horas.",
+          "example_sv": "Mötet börjar klockan nio."
+        },
+        {
+          "pt": "promoção",
+          "sv": "befordran",
+          "type": "substantiv",
+          "example_pt": "Ela recebeu uma promoção este mês.",
+          "example_sv": "Hon fick en befordran den här månaden."
+        },
+        {
+          "pt": "colega",
+          "sv": "kollega",
+          "type": "substantiv",
+          "example_pt": "O meu colega ajudou-me com o projeto.",
+          "example_sv": "Min kollega hjälpte mig med projektet."
+        },
+        {
+          "pt": "formação",
+          "sv": "utbildning",
+          "type": "substantiv",
+          "example_pt": "A empresa oferece formação contínua.",
+          "example_sv": "Företaget erbjuder löpande utbildning."
+        }
+      ]
+    },
+    {
+      "theme": "Sport och fritid",
+      "words": [
+        {
+          "pt": "natação",
+          "sv": "simning",
+          "type": "substantiv",
+          "example_pt": "Ela pratica natação três vezes por semana.",
+          "example_sv": "Hon simmar tre gånger i veckan."
+        },
+        {
+          "pt": "ciclismo",
+          "sv": "cykling",
+          "type": "substantiv",
+          "example_pt": "O ciclismo é popular em Portugal.",
+          "example_sv": "Cykling är populärt i Portugal."
+        },
+        {
+          "pt": "treinar",
+          "sv": "träna",
+          "type": "verb",
+          "example_pt": "Ele treina todos os dias de manhã.",
+          "example_sv": "Han tränar varje morgon."
+        },
+        {
+          "pt": "árbitro",
+          "sv": "domare",
+          "type": "substantiv",
+          "example_pt": "O árbitro apitou falta.",
+          "example_sv": "Domaren blåste för foul."
+        },
+        {
+          "pt": "golo",
+          "sv": "mål",
+          "type": "substantiv",
+          "example_pt": "Marcámos um golo no último minuto.",
+          "example_sv": "Vi gjorde mål i sista minuten."
+        },
+        {
+          "pt": "vestiário",
+          "sv": "omklädningsrum",
+          "type": "substantiv",
+          "example_pt": "Os jogadores estão no vestiário.",
+          "example_sv": "Spelarna är i omklädningsrummet."
+        },
+        {
+          "pt": "torneio",
+          "sv": "turnering",
+          "type": "substantiv",
+          "example_pt": "Participámos num torneio regional.",
+          "example_sv": "Vi deltog i en regional turnering."
+        },
+        {
+          "pt": "descanso",
+          "sv": "vila",
+          "type": "substantiv",
+          "example_pt": "O descanso é importante para recuperar.",
+          "example_sv": "Vila är viktigt för återhämtning."
+        }
+      ]
+    }
+  ]
+}
