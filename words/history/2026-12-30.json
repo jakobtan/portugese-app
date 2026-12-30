@@ -1,0 +1,188 @@
+{
+  "date": "2026-12-30",
+  "sets": [
+    {
+      "theme": "Kläder och mode",
+      "words": [
+        {
+          "pt": "casaco",
+          "sv": "kappa/jacka",
+          "type": "substantiv",
+          "example_pt": "Ela comprou um casaco novo para o inverno.",
+          "example_sv": "Hon köpte en ny jacka till vintern."
+        },
+        {
+          "pt": "vestido",
+          "sv": "klänning",
+          "type": "substantiv",
+          "example_pt": "O vestido azul é muito elegante.",
+          "example_sv": "Den blå klänningen är mycket elegant."
+        },
+        {
+          "pt": "calças",
+          "sv": "byxor",
+          "type": "substantiv",
+          "example_pt": "As calças pretas combinam com tudo.",
+          "example_sv": "De svarta byxorna passar till allt."
+        },
+        {
+          "pt": "botões",
+          "sv": "knappar",
+          "type": "substantiv",
+          "example_pt": "A camisa tem botões dourados.",
+          "example_sv": "Skjortan har gyllene knappar."
+        },
+        {
+          "pt": "riscas",
+          "sv": "ränder",
+          "type": "substantiv",
+          "example_pt": "Gosto de camisolas com riscas.",
+          "example_sv": "Jag gillar tröjor med ränder."
+        },
+        {
+          "pt": "tecido",
+          "sv": "tyg/material",
+          "type": "substantiv",
+          "example_pt": "Este tecido é muito macio.",
+          "example_sv": "Det här tyget är mycket mjukt."
+        },
+        {
+          "pt": "costurar",
+          "sv": "sy",
+          "type": "verb",
+          "example_pt": "A minha avó sabe costurar muito bem.",
+          "example_sv": "Min farmor kan sy mycket bra."
+        },
+        {
+          "pt": "desconto",
+          "sv": "rabatt",
+          "type": "substantiv",
+          "example_pt": "Há um grande desconto naquela loja hoje.",
+          "example_sv": "Det är en stor rabatt i den butiken idag."
+        }
+      ]
+    },
+    {
+      "theme": "Natur och väder",
+      "words": [
+        {
+          "pt": "floresta",
+          "sv": "skog",
+          "type": "substantiv",
+          "example_pt": "A floresta tropical tem muitas espécies.",
+          "example_sv": "Den tropiska skogen har många arter."
+        },
+        {
+          "pt": "cachoeira",
+          "sv": "vattenfall",
+          "type": "substantiv",
+          "example_pt": "A cachoeira é linda ao pôr do sol.",
+          "example_sv": "Vattenfallet är vackert vid solnedgången."
+        },
+        {
+          "pt": "vulcão",
+          "sv": "vulkan",
+          "type": "substantiv",
+          "example_pt": "O vulcão entrou em erupção esta semana.",
+          "example_sv": "Vulkanen hade utbrott den här veckan."
+        },
+        {
+          "pt": "penhasco",
+          "sv": "klippa/stup",
+          "type": "substantiv",
+          "example_pt": "O penhasco cai direto para o mar.",
+          "example_sv": "Stupet faller rakt ner i havet."
+        },
+        {
+          "pt": "trovão",
+          "sv": "åska",
+          "type": "substantiv",
+          "example_pt": "O trovão acordou todas as crianças.",
+          "example_sv": "Åskan väckte alla barnen."
+        },
+        {
+          "pt": "nevoeiro",
+          "sv": "dimma",
+          "type": "substantiv",
+          "example_pt": "O nevoeiro era tão espesso que não víamos nada.",
+          "example_sv": "Dimman var så tät att vi inte såg någonting."
+        },
+        {
+          "pt": "relâmpago",
+          "sv": "blixt",
+          "type": "substantiv",
+          "example_pt": "Vimos um relâmpago ao longe.",
+          "example_sv": "Vi såg en blixt på långt håll."
+        },
+        {
+          "pt": "chuvoso",
+          "sv": "regnig",
+          "type": "adjektiv",
+          "example_pt": "Dezembro é um mês chuvoso em Portugal.",
+          "example_sv": "December är en regnig månad i Portugal."
+        }
+      ]
+    },
+    {
+      "theme": "Teknik",
+      "words": [
+        {
+          "pt": "carregador",
+          "sv": "laddare",
+          "type": "substantiv",
+          "example_pt": "Esqueci o carregador do telemóvel em casa.",
+          "example_sv": "Jag glömde mobilladdaren hemma."
+        },
+        {
+          "pt": "aplicação",
+          "sv": "app/applikation",
+          "type": "substantiv",
+          "example_pt": "Esta aplicação é muito útil para aprender idiomas.",
+          "example_sv": "Den här appen är mycket användbar för att lära sig språk."
+        },
+        {
+          "pt": "ligação",
+          "sv": "anslutning/uppkoppling",
+          "type": "substantiv",
+          "example_pt": "A ligação à internet está lenta hoje.",
+          "example_sv": "Internetuppkopplingen är långsam idag."
+        },
+        {
+          "pt": "ficheiro",
+          "sv": "fil",
+          "type": "substantiv",
+          "example_pt": "Enviou o ficheiro por email.",
+          "example_sv": "Han/hon skickade filen via e-post."
+        },
+        {
+          "pt": "écran",
+          "sv": "skärm",
+          "type": "substantiv",
+          "example_pt": "O écran do computador é muito grande.",
+          "example_sv": "Datorskärmen är mycket stor."
+        },
+        {
+          "pt": "instalar",
+          "sv": "installera",
+          "type": "verb",
+          "example_pt": "Preciso de instalar um novo programa.",
+          "example_sv": "Jag behöver installera ett nytt program."
+        },
+        {
+          "pt": "cópia de segurança",
+          "sv": "säkerhetskopia",
+          "type": "substantiv",
+          "example_pt": "Faço sempre uma cópia de segurança dos meus documentos.",
+          "example_sv": "Jag gör alltid en säkerhetskopia av mina dokument."
+        },
+        {
+          "pt": "autonomia",
+          "sv": "batteritid",
+          "type": "substantiv",
+          "example_pt": "A autonomia deste telemóvel é de dois dias.",
+          "example_sv": "Batteritiden på den här mobilen är två dagar."
+        }
+      ]
+    }
+  ]
+}

@@ -1,186 +1,186 @@
 {
-  "date": "2026-12-29",
+  "date": "2026-12-30",
   "sets": [
     {
-      "theme": "Kropp och hälsa",
+      "theme": "Kläder och mode",
       "words": [
         {
-          "pt": "tornozelo",
-          "sv": "fotled",
+          "pt": "casaco",
+          "sv": "kappa/jacka",
           "type": "substantiv",
-          "example_pt": "Torci o tornozelo a correr.",
-          "example_sv": "Jag vrickade fotleden när jag sprang."
+          "example_pt": "Ela comprou um casaco novo para o inverno.",
+          "example_sv": "Hon köpte en ny jacka till vintern."
         },
         {
-          "pt": "cotovelo",
-          "sv": "armbåge",
+          "pt": "vestido",
+          "sv": "klänning",
           "type": "substantiv",
-          "example_pt": "Ele bateu o cotovelo na mesa.",
-          "example_sv": "Han slog armbågen i bordet."
+          "example_pt": "O vestido azul é muito elegante.",
+          "example_sv": "Den blå klänningen är mycket elegant."
         },
         {
-          "pt": "punho",
-          "sv": "knytnäve",
+          "pt": "calças",
+          "sv": "byxor",
           "type": "substantiv",
-          "example_pt": "Fechou o punho com força.",
-          "example_sv": "Han knöt näven hårt."
+          "example_pt": "As calças pretas combinam com tudo.",
+          "example_sv": "De svarta byxorna passar till allt."
         },
         {
-          "pt": "tossir",
-          "sv": "hosta",
+          "pt": "botões",
+          "sv": "knappar",
+          "type": "substantiv",
+          "example_pt": "A camisa tem botões dourados.",
+          "example_sv": "Skjortan har gyllene knappar."
+        },
+        {
+          "pt": "riscas",
+          "sv": "ränder",
+          "type": "substantiv",
+          "example_pt": "Gosto de camisolas com riscas.",
+          "example_sv": "Jag gillar tröjor med ränder."
+        },
+        {
+          "pt": "tecido",
+          "sv": "tyg/material",
+          "type": "substantiv",
+          "example_pt": "Este tecido é muito macio.",
+          "example_sv": "Det här tyget är mycket mjukt."
+        },
+        {
+          "pt": "costurar",
+          "sv": "sy",
           "type": "verb",
-          "example_pt": "Ele não parou de tossir a noite toda.",
-          "example_sv": "Han slutade inte hosta hela natten."
+          "example_pt": "A minha avó sabe costurar muito bem.",
+          "example_sv": "Min farmor kan sy mycket bra."
         },
         {
-          "pt": "cicatriz",
-          "sv": "ärr",
+          "pt": "desconto",
+          "sv": "rabatt",
           "type": "substantiv",
-          "example_pt": "A cicatriz ficou visível no braço.",
-          "example_sv": "Ärret syntes tydligt på armen."
-        },
-        {
-          "pt": "comprimido",
-          "sv": "tablett",
-          "type": "substantiv",
-          "example_pt": "Tomei um comprimido para a dor de cabeça.",
-          "example_sv": "Jag tog en tablett mot huvudvärken."
-        },
-        {
-          "pt": "exame",
-          "sv": "undersökning",
-          "type": "substantiv",
-          "example_pt": "O médico pediu um exame de sangue.",
-          "example_sv": "Läkaren bad om ett blodprov."
-        },
-        {
-          "pt": "febre",
-          "sv": "feber",
-          "type": "substantiv",
-          "example_pt": "A criança tem muita febre desde ontem.",
-          "example_sv": "Barnet har hög feber sedan igår."
+          "example_pt": "Há um grande desconto naquela loja hoje.",
+          "example_sv": "Det är en stor rabatt i den butiken idag."
         }
       ]
     },
     {
-      "theme": "Arbete och karriär",
+      "theme": "Natur och väder",
       "words": [
         {
-          "pt": "candidatura",
-          "sv": "ansökan",
+          "pt": "floresta",
+          "sv": "skog",
           "type": "substantiv",
-          "example_pt": "Enviei a minha candidatura ontem.",
-          "example_sv": "Jag skickade in min ansökan igår."
+          "example_pt": "A floresta tropical tem muitas espécies.",
+          "example_sv": "Den tropiska skogen har många arter."
         },
         {
-          "pt": "entrevista",
-          "sv": "intervju",
+          "pt": "cachoeira",
+          "sv": "vattenfall",
           "type": "substantiv",
-          "example_pt": "Tenho uma entrevista de emprego amanhã.",
-          "example_sv": "Jag har en jobbintervju imorgon."
+          "example_pt": "A cachoeira é linda ao pôr do sol.",
+          "example_sv": "Vattenfallet är vackert vid solnedgången."
         },
         {
-          "pt": "contrato",
-          "sv": "kontrakt",
+          "pt": "vulcão",
+          "sv": "vulkan",
           "type": "substantiv",
-          "example_pt": "Assinei o contrato de trabalho hoje.",
-          "example_sv": "Jag skrev på arbetsavtalet idag."
+          "example_pt": "O vulcão entrou em erupção esta semana.",
+          "example_sv": "Vulkanen hade utbrott den här veckan."
         },
         {
-          "pt": "prazo",
-          "sv": "deadline",
+          "pt": "penhasco",
+          "sv": "klippa/stup",
           "type": "substantiv",
-          "example_pt": "O prazo de entrega é sexta-feira.",
-          "example_sv": "Deadline för inlämning är fredag."
+          "example_pt": "O penhasco cai direto para o mar.",
+          "example_sv": "Stupet faller rakt ner i havet."
         },
         {
-          "pt": "reunião",
-          "sv": "möte",
+          "pt": "trovão",
+          "sv": "åska",
           "type": "substantiv",
-          "example_pt": "A reunião começa às nove horas.",
-          "example_sv": "Mötet börjar klockan nio."
+          "example_pt": "O trovão acordou todas as crianças.",
+          "example_sv": "Åskan väckte alla barnen."
         },
         {
-          "pt": "promoção",
-          "sv": "befordran",
+          "pt": "nevoeiro",
+          "sv": "dimma",
           "type": "substantiv",
-          "example_pt": "Ela recebeu uma promoção este mês.",
-          "example_sv": "Hon fick en befordran den här månaden."
+          "example_pt": "O nevoeiro era tão espesso que não víamos nada.",
+          "example_sv": "Dimman var så tät att vi inte såg någonting."
         },
         {
-          "pt": "colega",
-          "sv": "kollega",
+          "pt": "relâmpago",
+          "sv": "blixt",
           "type": "substantiv",
-          "example_pt": "O meu colega ajudou-me com o projeto.",
-          "example_sv": "Min kollega hjälpte mig med projektet."
+          "example_pt": "Vimos um relâmpago ao longe.",
+          "example_sv": "Vi såg en blixt på långt håll."
         },
         {
-          "pt": "formação",
-          "sv": "utbildning",
-          "type": "substantiv",
-          "example_pt": "A empresa oferece formação contínua.",
-          "example_sv": "Företaget erbjuder löpande utbildning."
+          "pt": "chuvoso",
+          "sv": "regnig",
+          "type": "adjektiv",
+          "example_pt": "Dezembro é um mês chuvoso em Portugal.",
+          "example_sv": "December är en regnig månad i Portugal."
         }
       ]
     },
     {
-      "theme": "Sport och fritid",
+      "theme": "Teknik",
       "words": [
         {
-          "pt": "natação",
-          "sv": "simning",
+          "pt": "carregador",
+          "sv": "laddare",
           "type": "substantiv",
-          "example_pt": "Ela pratica natação três vezes por semana.",
-          "example_sv": "Hon simmar tre gånger i veckan."
+          "example_pt": "Esqueci o carregador do telemóvel em casa.",
+          "example_sv": "Jag glömde mobilladdaren hemma."
         },
         {
-          "pt": "ciclismo",
-          "sv": "cykling",
+          "pt": "aplicação",
+          "sv": "app/applikation",
           "type": "substantiv",
-          "example_pt": "O ciclismo é popular em Portugal.",
-          "example_sv": "Cykling är populärt i Portugal."
+          "example_pt": "Esta aplicação é muito útil para aprender idiomas.",
+          "example_sv": "Den här appen är mycket användbar för att lära sig språk."
         },
         {
-          "pt": "treinar",
-          "sv": "träna",
+          "pt": "ligação",
+          "sv": "anslutning/uppkoppling",
+          "type": "substantiv",
+          "example_pt": "A ligação à internet está lenta hoje.",
+          "example_sv": "Internetuppkopplingen är långsam idag."
+        },
+        {
+          "pt": "ficheiro",
+          "sv": "fil",
+          "type": "substantiv",
+          "example_pt": "Enviou o ficheiro por email.",
+          "example_sv": "Han/hon skickade filen via e-post."
+        },
+        {
+          "pt": "écran",
+          "sv": "skärm",
+          "type": "substantiv",
+          "example_pt": "O écran do computador é muito grande.",
+          "example_sv": "Datorskärmen är mycket stor."
+        },
+        {
+          "pt": "instalar",
+          "sv": "installera",
           "type": "verb",
-          "example_pt": "Ele treina todos os dias de manhã.",
-          "example_sv": "Han tränar varje morgon."
+          "example_pt": "Preciso de instalar um novo programa.",
+          "example_sv": "Jag behöver installera ett nytt program."
         },
         {
-          "pt": "árbitro",
-          "sv": "domare",
+          "pt": "cópia de segurança",
+          "sv": "säkerhetskopia",
           "type": "substantiv",
-          "example_pt": "O árbitro apitou falta.",
-          "example_sv": "Domaren blåste för foul."
+          "example_pt": "Faço sempre uma cópia de segurança dos meus documentos.",
+          "example_sv": "Jag gör alltid en säkerhetskopia av mina dokument."
         },
         {
-          "pt": "golo",
-          "sv": "mål",
+          "pt": "autonomia",
+          "sv": "batteritid",
           "type": "substantiv",
-          "example_pt": "Marcámos um golo no último minuto.",
-          "example_sv": "Vi gjorde mål i sista minuten."
-        },
-        {
-          "pt": "vestiário",
-          "sv": "omklädningsrum",
-          "type": "substantiv",
-          "example_pt": "Os jogadores estão no vestiário.",
-          "example_sv": "Spelarna är i omklädningsrummet."
-        },
-        {
-          "pt": "torneio",
-          "sv": "turnering",
-          "type": "substantiv",
-          "example_pt": "Participámos num torneio regional.",
-          "example_sv": "Vi deltog i en regional turnering."
-        },
-        {
-          "pt": "descanso",
-          "sv": "vila",
-          "type": "substantiv",
-          "example_pt": "O descanso é importante para recuperar.",
-          "example_sv": "Vila är viktigt för återhämtning."
+          "example_pt": "A autonomia deste telemóvel é de dois dias.",
+          "example_sv": "Batteritiden på den här mobilen är två dagar."
         }
       ]
     }
