@@ -1,186 +1,186 @@
 {
-  "date": "2026-12-30",
+  "date": "2026-12-31",
   "sets": [
     {
-      "theme": "Kläder och mode",
+      "theme": "Hem och möbler",
       "words": [
         {
-          "pt": "casaco",
-          "sv": "kappa/jacka",
+          "pt": "gaveta",
+          "sv": "låda",
           "type": "substantiv",
-          "example_pt": "Ela comprou um casaco novo para o inverno.",
-          "example_sv": "Hon köpte en ny jacka till vintern."
+          "example_pt": "Eu guardo as meias na gaveta.",
+          "example_sv": "Jag förvarar strumporna i lådan."
         },
         {
-          "pt": "vestido",
-          "sv": "klänning",
+          "pt": "prateleira",
+          "sv": "hylla",
           "type": "substantiv",
-          "example_pt": "O vestido azul é muito elegante.",
-          "example_sv": "Den blå klänningen är mycket elegant."
+          "example_pt": "Os livros estão na prateleira.",
+          "example_sv": "Böckerna står på hyllan."
         },
         {
-          "pt": "calças",
-          "sv": "byxor",
+          "pt": "sofá",
+          "sv": "soffa",
           "type": "substantiv",
-          "example_pt": "As calças pretas combinam com tudo.",
-          "example_sv": "De svarta byxorna passar till allt."
+          "example_pt": "Ele adormeceu no sofá.",
+          "example_sv": "Han somnade på soffan."
         },
         {
-          "pt": "botões",
-          "sv": "knappar",
+          "pt": "armário",
+          "sv": "garderob/skåp",
           "type": "substantiv",
-          "example_pt": "A camisa tem botões dourados.",
-          "example_sv": "Skjortan har gyllene knappar."
+          "example_pt": "O armário está cheio de roupa.",
+          "example_sv": "Garderoben är full av kläder."
         },
         {
-          "pt": "riscas",
-          "sv": "ränder",
+          "pt": "frigorífico",
+          "sv": "kylskåp",
           "type": "substantiv",
-          "example_pt": "Gosto de camisolas com riscas.",
-          "example_sv": "Jag gillar tröjor med ränder."
+          "example_pt": "O leite está no frigorífico.",
+          "example_sv": "Mjölken är i kylskåpet."
         },
         {
-          "pt": "tecido",
-          "sv": "tyg/material",
+          "pt": "espelho",
+          "sv": "spegel",
           "type": "substantiv",
-          "example_pt": "Este tecido é muito macio.",
-          "example_sv": "Det här tyget är mycket mjukt."
+          "example_pt": "Ela olhou-se no espelho.",
+          "example_sv": "Hon tittade på sig i spegeln."
         },
         {
-          "pt": "costurar",
-          "sv": "sy",
-          "type": "verb",
-          "example_pt": "A minha avó sabe costurar muito bem.",
-          "example_sv": "Min farmor kan sy mycket bra."
+          "pt": "cortina",
+          "sv": "gardin",
+          "type": "substantiv",
+          "example_pt": "Fecha a cortina, por favor.",
+          "example_sv": "Stäng gardinen, tack."
         },
         {
-          "pt": "desconto",
-          "sv": "rabatt",
+          "pt": "lavatório",
+          "sv": "handfat",
           "type": "substantiv",
-          "example_pt": "Há um grande desconto naquela loja hoje.",
-          "example_sv": "Det är en stor rabatt i den butiken idag."
+          "example_pt": "Lava as mãos no lavatório.",
+          "example_sv": "Tvätta händerna i handfatet."
         }
       ]
     },
     {
-      "theme": "Natur och väder",
+      "theme": "Djur",
       "words": [
         {
-          "pt": "floresta",
-          "sv": "skog",
+          "pt": "texugo",
+          "sv": "grävling",
           "type": "substantiv",
-          "example_pt": "A floresta tropical tem muitas espécies.",
-          "example_sv": "Den tropiska skogen har många arter."
+          "example_pt": "O texugo é um animal noturno.",
+          "example_sv": "Grävlingen är ett nattdjur."
         },
         {
-          "pt": "cachoeira",
-          "sv": "vattenfall",
+          "pt": "andorinha",
+          "sv": "svala",
           "type": "substantiv",
-          "example_pt": "A cachoeira é linda ao pôr do sol.",
-          "example_sv": "Vattenfallet är vackert vid solnedgången."
+          "example_pt": "As andorinhas voltam na primavera.",
+          "example_sv": "Svalorna återvänder på våren."
         },
         {
-          "pt": "vulcão",
-          "sv": "vulkan",
+          "pt": "lince",
+          "sv": "lodjur",
           "type": "substantiv",
-          "example_pt": "O vulcão entrou em erupção esta semana.",
-          "example_sv": "Vulkanen hade utbrott den här veckan."
+          "example_pt": "O lince ibérico está em perigo de extinção.",
+          "example_sv": "Det iberiska lodjuret är utrotningshotat."
         },
         {
-          "pt": "penhasco",
-          "sv": "klippa/stup",
+          "pt": "javardo",
+          "sv": "vildsvin",
           "type": "substantiv",
-          "example_pt": "O penhasco cai direto para o mar.",
-          "example_sv": "Stupet faller rakt ner i havet."
+          "example_pt": "Vimos um javardo na floresta.",
+          "example_sv": "Vi såg ett vildsvin i skogen."
         },
         {
-          "pt": "trovão",
-          "sv": "åska",
+          "pt": "cegonha-preta",
+          "sv": "svart stork",
           "type": "substantiv",
-          "example_pt": "O trovão acordou todas as crianças.",
-          "example_sv": "Åskan väckte alla barnen."
+          "example_pt": "A cegonha-preta é rara em Portugal.",
+          "example_sv": "Den svarta storken är sällsynt i Portugal."
         },
         {
-          "pt": "nevoeiro",
-          "sv": "dimma",
+          "pt": "marmota",
+          "sv": "murmeldjur",
           "type": "substantiv",
-          "example_pt": "O nevoeiro era tão espesso que não víamos nada.",
-          "example_sv": "Dimman var så tät att vi inte såg någonting."
+          "example_pt": "A marmota hiberna no inverno.",
+          "example_sv": "Murmeldjuret övervintrar på vintern."
         },
         {
-          "pt": "relâmpago",
-          "sv": "blixt",
+          "pt": "doninha",
+          "sv": "vessla",
           "type": "substantiv",
-          "example_pt": "Vimos um relâmpago ao longe.",
-          "example_sv": "Vi såg en blixt på långt håll."
+          "example_pt": "A doninha é um animal muito ágil.",
+          "example_sv": "Vesslan är ett mycket rörligt djur."
         },
         {
-          "pt": "chuvoso",
-          "sv": "regnig",
+          "pt": "pica-pau",
+          "sv": "hackspett",
+          "type": "substantiv",
+          "example_pt": "Ouço o pica-pau na árvore.",
+          "example_sv": "Jag hör hackspetten i trädet."
+        }
+      ]
+    },
+    {
+      "theme": "Tid och datum",
+      "words": [
+        {
+          "pt": "quinzena",
+          "sv": "fjortondagarsperiod/två veckor",
+          "type": "substantiv",
+          "example_pt": "Recebo o salário de quinzena em quinzena.",
+          "example_sv": "Jag får lön varannan vecka."
+        },
+        {
+          "pt": "lusco-fusco",
+          "sv": "skymning",
+          "type": "substantiv",
+          "example_pt": "Demos um passeio ao lusco-fusco.",
+          "example_sv": "Vi tog en promenad i skymningen."
+        },
+        {
+          "pt": "amanhecer",
+          "sv": "gryning",
+          "type": "substantiv",
+          "example_pt": "Acordei ao amanhecer para ver o sol nascer.",
+          "example_sv": "Jag vaknade i gryningen för att se soluppgången."
+        },
+        {
+          "pt": "iminente",
+          "sv": "förestående/nära förestående",
           "type": "adjektiv",
-          "example_pt": "Dezembro é um mês chuvoso em Portugal.",
-          "example_sv": "December är en regnig månad i Portugal."
-        }
-      ]
-    },
-    {
-      "theme": "Teknik",
-      "words": [
-        {
-          "pt": "carregador",
-          "sv": "laddare",
-          "type": "substantiv",
-          "example_pt": "Esqueci o carregador do telemóvel em casa.",
-          "example_sv": "Jag glömde mobilladdaren hemma."
+          "example_pt": "A chegada deles é iminente.",
+          "example_sv": "Deras ankomst är förestående."
         },
         {
-          "pt": "aplicação",
-          "sv": "app/applikation",
-          "type": "substantiv",
-          "example_pt": "Esta aplicação é muito útil para aprender idiomas.",
-          "example_sv": "Den här appen är mycket användbar för att lära sig språk."
+          "pt": "semanal",
+          "sv": "veckovis/varje vecka",
+          "type": "adjektiv",
+          "example_pt": "Temos uma reunião semanal.",
+          "example_sv": "Vi har ett möte varje vecka."
         },
         {
-          "pt": "ligação",
-          "sv": "anslutning/uppkoppling",
-          "type": "substantiv",
-          "example_pt": "A ligação à internet está lenta hoje.",
-          "example_sv": "Internetuppkopplingen är långsam idag."
+          "pt": "daqui a pouco",
+          "sv": "om en liten stund",
+          "type": "fras",
+          "example_pt": "Daqui a pouco chegamos.",
+          "example_sv": "Om en liten stund är vi framme."
         },
         {
-          "pt": "ficheiro",
-          "sv": "fil",
-          "type": "substantiv",
-          "example_pt": "Enviou o ficheiro por email.",
-          "example_sv": "Han/hon skickade filen via e-post."
+          "pt": "anual",
+          "sv": "årlig",
+          "type": "adjektiv",
+          "example_pt": "O relatório anual está pronto.",
+          "example_sv": "Den årliga rapporten är klar."
         },
         {
-          "pt": "écran",
-          "sv": "skärm",
+          "pt": "madrugada",
+          "sv": "tidig morgon/de små timmarna",
           "type": "substantiv",
-          "example_pt": "O écran do computador é muito grande.",
-          "example_sv": "Datorskärmen är mycket stor."
-        },
-        {
-          "pt": "instalar",
-          "sv": "installera",
-          "type": "verb",
-          "example_pt": "Preciso de instalar um novo programa.",
-          "example_sv": "Jag behöver installera ett nytt program."
-        },
-        {
-          "pt": "cópia de segurança",
-          "sv": "säkerhetskopia",
-          "type": "substantiv",
-          "example_pt": "Faço sempre uma cópia de segurança dos meus documentos.",
-          "example_sv": "Jag gör alltid en säkerhetskopia av mina dokument."
-        },
-        {
-          "pt": "autonomia",
-          "sv": "batteritid",
-          "type": "substantiv",
-          "example_pt": "A autonomia deste telemóvel é de dois dias.",
-          "example_sv": "Batteritiden på den här mobilen är två dagar."
+          "example_pt": "Ele trabalha de madrugada.",
+          "example_sv": "Han arbetar tidigt på morgonen."
         }
       ]
     }

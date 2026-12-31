@@ -1,0 +1,188 @@
+{
+  "date": "2026-12-31",
+  "sets": [
+    {
+      "theme": "Hem och möbler",
+      "words": [
+        {
+          "pt": "gaveta",
+          "sv": "låda",
+          "type": "substantiv",
+          "example_pt": "Eu guardo as meias na gaveta.",
+          "example_sv": "Jag förvarar strumporna i lådan."
+        },
+        {
+          "pt": "prateleira",
+          "sv": "hylla",
+          "type": "substantiv",
+          "example_pt": "Os livros estão na prateleira.",
+          "example_sv": "Böckerna står på hyllan."
+        },
+        {
+          "pt": "sofá",
+          "sv": "soffa",
+          "type": "substantiv",
+          "example_pt": "Ele adormeceu no sofá.",
+          "example_sv": "Han somnade på soffan."
+        },
+        {
+          "pt": "armário",
+          "sv": "garderob/skåp",
+          "type": "substantiv",
+          "example_pt": "O armário está cheio de roupa.",
+          "example_sv": "Garderoben är full av kläder."
+        },
+        {
+          "pt": "frigorífico",
+          "sv": "kylskåp",
+          "type": "substantiv",
+          "example_pt": "O leite está no frigorífico.",
+          "example_sv": "Mjölken är i kylskåpet."
+        },
+        {
+          "pt": "espelho",
+          "sv": "spegel",
+          "type": "substantiv",
+          "example_pt": "Ela olhou-se no espelho.",
+          "example_sv": "Hon tittade på sig i spegeln."
+        },
+        {
+          "pt": "cortina",
+          "sv": "gardin",
+          "type": "substantiv",
+          "example_pt": "Fecha a cortina, por favor.",
+          "example_sv": "Stäng gardinen, tack."
+        },
+        {
+          "pt": "lavatório",
+          "sv": "handfat",
+          "type": "substantiv",
+          "example_pt": "Lava as mãos no lavatório.",
+          "example_sv": "Tvätta händerna i handfatet."
+        }
+      ]
+    },
+    {
+      "theme": "Djur",
+      "words": [
+        {
+          "pt": "texugo",
+          "sv": "grävling",
+          "type": "substantiv",
+          "example_pt": "O texugo é um animal noturno.",
+          "example_sv": "Grävlingen är ett nattdjur."
+        },
+        {
+          "pt": "andorinha",
+          "sv": "svala",
+          "type": "substantiv",
+          "example_pt": "As andorinhas voltam na primavera.",
+          "example_sv": "Svalorna återvänder på våren."
+        },
+        {
+          "pt": "lince",
+          "sv": "lodjur",
+          "type": "substantiv",
+          "example_pt": "O lince ibérico está em perigo de extinção.",
+          "example_sv": "Det iberiska lodjuret är utrotningshotat."
+        },
+        {
+          "pt": "javardo",
+          "sv": "vildsvin",
+          "type": "substantiv",
+          "example_pt": "Vimos um javardo na floresta.",
+          "example_sv": "Vi såg ett vildsvin i skogen."
+        },
+        {
+          "pt": "cegonha-preta",
+          "sv": "svart stork",
+          "type": "substantiv",
+          "example_pt": "A cegonha-preta é rara em Portugal.",
+          "example_sv": "Den svarta storken är sällsynt i Portugal."
+        },
+        {
+          "pt": "marmota",
+          "sv": "murmeldjur",
+          "type": "substantiv",
+          "example_pt": "A marmota hiberna no inverno.",
+          "example_sv": "Murmeldjuret övervintrar på vintern."
+        },
+        {
+          "pt": "doninha",
+          "sv": "vessla",
+          "type": "substantiv",
+          "example_pt": "A doninha é um animal muito ágil.",
+          "example_sv": "Vesslan är ett mycket rörligt djur."
+        },
+        {
+          "pt": "pica-pau",
+          "sv": "hackspett",
+          "type": "substantiv",
+          "example_pt": "Ouço o pica-pau na árvore.",
+          "example_sv": "Jag hör hackspetten i trädet."
+        }
+      ]
+    },
+    {
+      "theme": "Tid och datum",
+      "words": [
+        {
+          "pt": "quinzena",
+          "sv": "fjortondagarsperiod/två veckor",
+          "type": "substantiv",
+          "example_pt": "Recebo o salário de quinzena em quinzena.",
+          "example_sv": "Jag får lön varannan vecka."
+        },
+        {
+          "pt": "lusco-fusco",
+          "sv": "skymning",
+          "type": "substantiv",
+          "example_pt": "Demos um passeio ao lusco-fusco.",
+          "example_sv": "Vi tog en promenad i skymningen."
+        },
+        {
+          "pt": "amanhecer",
+          "sv": "gryning",
+          "type": "substantiv",
+          "example_pt": "Acordei ao amanhecer para ver o sol nascer.",
+          "example_sv": "Jag vaknade i gryningen för att se soluppgången."
+        },
+        {
+          "pt": "iminente",
+          "sv": "förestående/nära förestående",
+          "type": "adjektiv",
+          "example_pt": "A chegada deles é iminente.",
+          "example_sv": "Deras ankomst är förestående."
+        },
+        {
+          "pt": "semanal",
+          "sv": "veckovis/varje vecka",
+          "type": "adjektiv",
+          "example_pt": "Temos uma reunião semanal.",
+          "example_sv": "Vi har ett möte varje vecka."
+        },
+        {
+          "pt": "daqui a pouco",
+          "sv": "om en liten stund",
+          "type": "fras",
+          "example_pt": "Daqui a pouco chegamos.",
+          "example_sv": "Om en liten stund är vi framme."
+        },
+        {
+          "pt": "anual",
+          "sv": "årlig",
+          "type": "adjektiv",
+          "example_pt": "O relatório anual está pronto.",
+          "example_sv": "Den årliga rapporten är klar."
+        },
+        {
+          "pt": "madrugada",
+          "sv": "tidig morgon/de små timmarna",
+          "type": "substantiv",
+          "example_pt": "Ele trabalha de madrugada.",
+          "example_sv": "Han arbetar tidigt på morgonen."
+        }
+      ]
+    }
+  ]
+}
