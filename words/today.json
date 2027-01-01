@@ -1,186 +1,186 @@
 {
-  "date": "2026-12-31",
+  "date": "2027-01-01",
   "sets": [
     {
-      "theme": "Hem och möbler",
+      "theme": "vardagliga fraser",
       "words": [
         {
-          "pt": "gaveta",
-          "sv": "låda",
-          "type": "substantiv",
-          "example_pt": "Eu guardo as meias na gaveta.",
-          "example_sv": "Jag förvarar strumporna i lådan."
-        },
-        {
-          "pt": "prateleira",
-          "sv": "hylla",
-          "type": "substantiv",
-          "example_pt": "Os livros estão na prateleira.",
-          "example_sv": "Böckerna står på hyllan."
-        },
-        {
-          "pt": "sofá",
-          "sv": "soffa",
-          "type": "substantiv",
-          "example_pt": "Ele adormeceu no sofá.",
-          "example_sv": "Han somnade på soffan."
-        },
-        {
-          "pt": "armário",
-          "sv": "garderob/skåp",
-          "type": "substantiv",
-          "example_pt": "O armário está cheio de roupa.",
-          "example_sv": "Garderoben är full av kläder."
-        },
-        {
-          "pt": "frigorífico",
-          "sv": "kylskåp",
-          "type": "substantiv",
-          "example_pt": "O leite está no frigorífico.",
-          "example_sv": "Mjölken är i kylskåpet."
-        },
-        {
-          "pt": "espelho",
-          "sv": "spegel",
-          "type": "substantiv",
-          "example_pt": "Ela olhou-se no espelho.",
-          "example_sv": "Hon tittade på sig i spegeln."
-        },
-        {
-          "pt": "cortina",
-          "sv": "gardin",
-          "type": "substantiv",
-          "example_pt": "Fecha a cortina, por favor.",
-          "example_sv": "Stäng gardinen, tack."
-        },
-        {
-          "pt": "lavatório",
-          "sv": "handfat",
-          "type": "substantiv",
-          "example_pt": "Lava as mãos no lavatório.",
-          "example_sv": "Tvätta händerna i handfatet."
-        }
-      ]
-    },
-    {
-      "theme": "Djur",
-      "words": [
-        {
-          "pt": "texugo",
-          "sv": "grävling",
-          "type": "substantiv",
-          "example_pt": "O texugo é um animal noturno.",
-          "example_sv": "Grävlingen är ett nattdjur."
-        },
-        {
-          "pt": "andorinha",
-          "sv": "svala",
-          "type": "substantiv",
-          "example_pt": "As andorinhas voltam na primavera.",
-          "example_sv": "Svalorna återvänder på våren."
-        },
-        {
-          "pt": "lince",
-          "sv": "lodjur",
-          "type": "substantiv",
-          "example_pt": "O lince ibérico está em perigo de extinção.",
-          "example_sv": "Det iberiska lodjuret är utrotningshotat."
-        },
-        {
-          "pt": "javardo",
-          "sv": "vildsvin",
-          "type": "substantiv",
-          "example_pt": "Vimos um javardo na floresta.",
-          "example_sv": "Vi såg ett vildsvin i skogen."
-        },
-        {
-          "pt": "cegonha-preta",
-          "sv": "svart stork",
-          "type": "substantiv",
-          "example_pt": "A cegonha-preta é rara em Portugal.",
-          "example_sv": "Den svarta storken är sällsynt i Portugal."
-        },
-        {
-          "pt": "marmota",
-          "sv": "murmeldjur",
-          "type": "substantiv",
-          "example_pt": "A marmota hiberna no inverno.",
-          "example_sv": "Murmeldjuret övervintrar på vintern."
-        },
-        {
-          "pt": "doninha",
-          "sv": "vessla",
-          "type": "substantiv",
-          "example_pt": "A doninha é um animal muito ágil.",
-          "example_sv": "Vesslan är ett mycket rörligt djur."
-        },
-        {
-          "pt": "pica-pau",
-          "sv": "hackspett",
-          "type": "substantiv",
-          "example_pt": "Ouço o pica-pau na árvore.",
-          "example_sv": "Jag hör hackspetten i trädet."
-        }
-      ]
-    },
-    {
-      "theme": "Tid och datum",
-      "words": [
-        {
-          "pt": "quinzena",
-          "sv": "fjortondagarsperiod/två veckor",
-          "type": "substantiv",
-          "example_pt": "Recebo o salário de quinzena em quinzena.",
-          "example_sv": "Jag får lön varannan vecka."
-        },
-        {
-          "pt": "lusco-fusco",
-          "sv": "skymning",
-          "type": "substantiv",
-          "example_pt": "Demos um passeio ao lusco-fusco.",
-          "example_sv": "Vi tog en promenad i skymningen."
-        },
-        {
-          "pt": "amanhecer",
-          "sv": "gryning",
-          "type": "substantiv",
-          "example_pt": "Acordei ao amanhecer para ver o sol nascer.",
-          "example_sv": "Jag vaknade i gryningen för att se soluppgången."
-        },
-        {
-          "pt": "iminente",
-          "sv": "förestående/nära förestående",
-          "type": "adjektiv",
-          "example_pt": "A chegada deles é iminente.",
-          "example_sv": "Deras ankomst är förestående."
-        },
-        {
-          "pt": "semanal",
-          "sv": "veckovis/varje vecka",
-          "type": "adjektiv",
-          "example_pt": "Temos uma reunião semanal.",
-          "example_sv": "Vi har ett möte varje vecka."
-        },
-        {
-          "pt": "daqui a pouco",
-          "sv": "om en liten stund",
+          "pt": "com licença",
+          "sv": "ursäkta mig",
           "type": "fras",
-          "example_pt": "Daqui a pouco chegamos.",
-          "example_sv": "Om en liten stund är vi framme."
+          "example_pt": "Com licença, pode ajudar-me?",
+          "example_sv": "Ursäkta mig, kan du hjälpa mig?"
         },
         {
-          "pt": "anual",
-          "sv": "årlig",
-          "type": "adjektiv",
-          "example_pt": "O relatório anual está pronto.",
-          "example_sv": "Den årliga rapporten är klar."
+          "pt": "de nada",
+          "sv": "ingen orsak / varsågod",
+          "type": "fras",
+          "example_pt": "Obrigado! — De nada!",
+          "example_sv": "Tack! — Ingen orsak!"
         },
         {
-          "pt": "madrugada",
-          "sv": "tidig morgon/de små timmarna",
+          "pt": "faz favor",
+          "sv": "snälla / om du är snäll",
+          "type": "fras",
+          "example_pt": "Faz favor, onde fica o banco?",
+          "example_sv": "Snälla, var ligger banken?"
+        },
+        {
+          "pt": "com certeza",
+          "sv": "absolut / självklart",
+          "type": "fras",
+          "example_pt": "Posso sentar aqui? — Com certeza!",
+          "example_sv": "Får jag sitta här? — Absolut!"
+        },
+        {
+          "pt": "até logo",
+          "sv": "vi ses snart / hej då",
+          "type": "fras",
+          "example_pt": "Tenho de ir. Até logo!",
+          "example_sv": "Jag måste gå. Vi ses snart!"
+        },
+        {
+          "pt": "boa sorte",
+          "sv": "lycka till",
+          "type": "fras",
+          "example_pt": "Boa sorte no exame amanhã!",
+          "example_sv": "Lycka till på provet imorgon!"
+        },
+        {
+          "pt": "não faz mal",
+          "sv": "det gör ingenting / ingen fara",
+          "type": "fras",
+          "example_pt": "Esqueci-me do livro. — Não faz mal.",
+          "example_sv": "Jag glömde boken. — Det gör ingenting."
+        },
+        {
+          "pt": "esteja à vontade",
+          "sv": "känn dig hemma / var som du är",
+          "type": "fras",
+          "example_pt": "Entre, esteja à vontade!",
+          "example_sv": "Kom in, känn dig hemma!"
+        }
+      ]
+    },
+    {
+      "theme": "kropp och hälsa",
+      "words": [
+        {
+          "pt": "bochechas",
+          "sv": "kinder",
           "type": "substantiv",
-          "example_pt": "Ele trabalha de madrugada.",
-          "example_sv": "Han arbetar tidigt på morgonen."
+          "example_pt": "As bochechas dela ficaram vermelhas de frio.",
+          "example_sv": "Hennes kinder blev röda av kyla."
+        },
+        {
+          "pt": "pescoço",
+          "sv": "hals / nacke",
+          "type": "substantiv",
+          "example_pt": "Tenho uma dor no pescoço desde ontem.",
+          "example_sv": "Jag har haft ont i nacken sedan igår."
+        },
+        {
+          "pt": "costelas",
+          "sv": "revben",
+          "type": "substantiv",
+          "example_pt": "Ele partiu duas costelas no acidente.",
+          "example_sv": "Han bröt två revben i olyckan."
+        },
+        {
+          "pt": "pálpebra",
+          "sv": "ögonlock",
+          "type": "substantiv",
+          "example_pt": "A pálpebra dele treme quando está cansado.",
+          "example_sv": "Hans ögonlock darrar när han är trött."
+        },
+        {
+          "pt": "enxaqueca",
+          "sv": "migrän",
+          "type": "substantiv",
+          "example_pt": "Ela sofre de enxaquecas frequentes.",
+          "example_sv": "Hon lider av frekventa migrän."
+        },
+        {
+          "pt": "sangrar",
+          "sv": "blöda",
+          "type": "verb",
+          "example_pt": "O corte começou a sangrar muito.",
+          "example_sv": "Såret började blöda mycket."
+        },
+        {
+          "pt": "tontura",
+          "sv": "yrsel",
+          "type": "substantiv",
+          "example_pt": "Sinto tontura quando me levanto depressa.",
+          "example_sv": "Jag känner yrsel när jag reser mig snabbt."
+        },
+        {
+          "pt": "ligadura",
+          "sv": "bandage / förband",
+          "type": "substantiv",
+          "example_pt": "O enfermeiro colocou uma ligadura no braço.",
+          "example_sv": "Sjuksköterskan lade ett förband på armen."
+        }
+      ]
+    },
+    {
+      "theme": "resor och transport",
+      "words": [
+        {
+          "pt": "embarque",
+          "sv": "ombordstigning / boarding",
+          "type": "substantiv",
+          "example_pt": "O embarque começa às dez horas.",
+          "example_sv": "Ombordstigningen börjar klockan tio."
+        },
+        {
+          "pt": "alfândega",
+          "sv": "tull / tullen",
+          "type": "substantiv",
+          "example_pt": "Tivemos de passar pela alfândega ao chegar.",
+          "example_sv": "Vi var tvungna att gå igenom tullen när vi anlände."
+        },
+        {
+          "pt": "bilhete de identidade",
+          "sv": "identitetskort / ID-kort",
+          "type": "substantiv",
+          "example_pt": "Não se esqueça do bilhete de identidade na viagem.",
+          "example_sv": "Glöm inte ID-kortet på resan."
+        },
+        {
+          "pt": "atraso",
+          "sv": "försening",
+          "type": "substantiv",
+          "example_pt": "O comboio tem um atraso de trinta minutos.",
+          "example_sv": "Tåget har en försening på trettio minuter."
+        },
+        {
+          "pt": "ida e volta",
+          "sv": "tur och retur",
+          "type": "fras",
+          "example_pt": "Quero um bilhete de ida e volta para o Porto.",
+          "example_sv": "Jag vill ha en tur och retur-biljett till Porto."
+        },
+        {
+          "pt": "paragem",
+          "sv": "hållplats / stopp",
+          "type": "substantiv",
+          "example_pt": "A próxima paragem é a praça central.",
+          "example_sv": "Nästa hållplats är centraltorget."
+        },
+        {
+          "pt": "seguro de viagem",
+          "sv": "reseförsäkring",
+          "type": "substantiv",
+          "example_pt": "É importante ter seguro de viagem no estrangeiro.",
+          "example_sv": "Det är viktigt att ha reseförsäkring utomlands."
+        },
+        {
+          "pt": "mala",
+          "sv": "resväska / koffert",
+          "type": "substantiv",
+          "example_pt": "A minha mala é muito pesada com todos os livros.",
+          "example_sv": "Min resväska är väldigt tung med alla böckerna."
         }
       ]
     }
