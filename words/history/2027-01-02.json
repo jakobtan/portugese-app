@@ -1,0 +1,188 @@
+{
+  "date": "2027-01-02",
+  "sets": [
+    {
+      "theme": "mat och dryck",
+      "words": [
+        {
+          "pt": "alho",
+          "sv": "vitlök",
+          "type": "substantiv",
+          "example_pt": "Eu uso muito alho na cozinha.",
+          "example_sv": "Jag använder mycket vitlök i köket."
+        },
+        {
+          "pt": "manteiga",
+          "sv": "smör",
+          "type": "substantiv",
+          "example_pt": "Coloca manteiga no pão.",
+          "example_sv": "Lägg smör på brödet."
+        },
+        {
+          "pt": "mel",
+          "sv": "honung",
+          "type": "substantiv",
+          "example_pt": "O mel é muito doce.",
+          "example_sv": "Honung är mycket söt."
+        },
+        {
+          "pt": "atum",
+          "sv": "tonfisk",
+          "type": "substantiv",
+          "example_pt": "Comprei uma lata de atum.",
+          "example_sv": "Jag köpte en burk tonfisk."
+        },
+        {
+          "pt": "cereja",
+          "sv": "körsbär",
+          "type": "substantiv",
+          "example_pt": "As cerejas estão maduras em junho.",
+          "example_sv": "Körsbären är mogna i juni."
+        },
+        {
+          "pt": "iogurte",
+          "sv": "yoghurt",
+          "type": "substantiv",
+          "example_pt": "Ela come iogurte ao pequeno-almoço.",
+          "example_sv": "Hon äter yoghurt till frukost."
+        },
+        {
+          "pt": "camarão",
+          "sv": "räka",
+          "type": "substantiv",
+          "example_pt": "O camarão grelhado é delicioso.",
+          "example_sv": "Den grillade räkan är läcker."
+        },
+        {
+          "pt": "caldo",
+          "sv": "buljong",
+          "type": "substantiv",
+          "example_pt": "O caldo de galinha aquece no inverno.",
+          "example_sv": "Hönsbuljong värmer på vintern."
+        }
+      ]
+    },
+    {
+      "theme": "arbete och karriär",
+      "words": [
+        {
+          "pt": "salário",
+          "sv": "lön",
+          "type": "substantiv",
+          "example_pt": "O salário foi aumentado este ano.",
+          "example_sv": "Lönen höjdes i år."
+        },
+        {
+          "pt": "chefe",
+          "sv": "chef",
+          "type": "substantiv",
+          "example_pt": "O meu chefe é muito exigente.",
+          "example_sv": "Min chef är mycket krävande."
+        },
+        {
+          "pt": "demissão",
+          "sv": "uppsägning",
+          "type": "substantiv",
+          "example_pt": "Ele pediu a demissão ontem.",
+          "example_sv": "Han lämnade in sin uppsägning igår."
+        },
+        {
+          "pt": "escritório",
+          "sv": "kontor",
+          "type": "substantiv",
+          "example_pt": "Trabalho num escritório no centro.",
+          "example_sv": "Jag jobbar på ett kontor i centrum."
+        },
+        {
+          "pt": "empregar",
+          "sv": "anställa",
+          "type": "verb",
+          "example_pt": "A empresa vai empregar mais pessoas.",
+          "example_sv": "Företaget ska anställa fler personer."
+        },
+        {
+          "pt": "projeto",
+          "sv": "projekt",
+          "type": "substantiv",
+          "example_pt": "Estamos a trabalhar num projeto novo.",
+          "example_sv": "Vi arbetar med ett nytt projekt."
+        },
+        {
+          "pt": "negociar",
+          "sv": "förhandla",
+          "type": "verb",
+          "example_pt": "Precisamos de negociar melhores condições.",
+          "example_sv": "Vi måste förhandla fram bättre villkor."
+        },
+        {
+          "pt": "autónomo",
+          "sv": "frilansare",
+          "type": "substantiv",
+          "example_pt": "Ela trabalha como autónoma há anos.",
+          "example_sv": "Hon har arbetat som frilansare i flera år."
+        }
+      ]
+    },
+    {
+      "theme": "stad och platser",
+      "words": [
+        {
+          "pt": "museu",
+          "sv": "museum",
+          "type": "substantiv",
+          "example_pt": "O museu abre às dez horas.",
+          "example_sv": "Museet öppnar klockan tio."
+        },
+        {
+          "pt": "mercado",
+          "sv": "marknad",
+          "type": "substantiv",
+          "example_pt": "Compro legumes no mercado local.",
+          "example_sv": "Jag köper grönsaker på den lokala marknaden."
+        },
+        {
+          "pt": "porto",
+          "sv": "hamn",
+          "type": "substantiv",
+          "example_pt": "O porto está cheio de barcos.",
+          "example_sv": "Hamnen är full med båtar."
+        },
+        {
+          "pt": "bairro",
+          "sv": "stadsdel",
+          "type": "substantiv",
+          "example_pt": "Moro num bairro tranquilo.",
+          "example_sv": "Jag bor i en lugn stadsdel."
+        },
+        {
+          "pt": "avenida",
+          "sv": "allé",
+          "type": "substantiv",
+          "example_pt": "A avenida principal está sempre movimentada.",
+          "example_sv": "Huvudallén är alltid livlig."
+        },
+        {
+          "pt": "galeria",
+          "sv": "galleri",
+          "type": "substantiv",
+          "example_pt": "Há uma exposição nova na galeria.",
+          "example_sv": "Det finns en ny utställning på galleriet."
+        },
+        {
+          "pt": "parque",
+          "sv": "park",
+          "type": "substantiv",
+          "example_pt": "As crianças brincam no parque.",
+          "example_sv": "Barnen leker i parken."
+        },
+        {
+          "pt": "rua",
+          "sv": "gata",
+          "type": "substantiv",
+          "example_pt": "A rua está fechada ao trânsito.",
+          "example_sv": "Gatan är stängd för trafik."
+        }
+      ]
+    }
+  ]
+}
